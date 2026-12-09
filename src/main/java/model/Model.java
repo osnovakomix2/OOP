@@ -33,4 +33,11 @@ public final class Model {
     public void createReport(FuelStation station, Map<FuelType, Boolean> data) {
         stationStorage.saveReport(station, new UserReport(LocalDateTime.now(), data));
     }
+    public List<District> getDistricts() {
+        return List.of(District.values());
+    }
+
+    public List<FuelType> getFuelTypes() {
+        return List.of(FuelType.values());
+    }
 }
