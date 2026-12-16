@@ -6,6 +6,7 @@ import java.util.List;
 import static org.junit.jupiter.api.Assertions.*;
 
 class FuelStationTest {
+    private final City ekb = new City("0", "Екатеринбург");
 
     @Test
     void constructor_shouldCopyFuelTypesList() {
@@ -13,8 +14,8 @@ class FuelStationTest {
         fuels.add(FuelType.AI_92);
         fuels.add(FuelType.AI_95);
 
-        Address address = new Address(District.LENIN, "Мира", "1");
-        FuelStation station = new FuelStation(address, fuels, "Лукойл", 1);
+        Address address = new Address(new District(ekb, "Ленинский"), "Мира", "1");
+        FuelStation station = new FuelStation(address, fuels, "Лукойл", "1");
 
         fuels.add(FuelType.DT);
 
@@ -26,12 +27,12 @@ class FuelStationTest {
 
     @Test
     void toString_shouldContainBrandAddressAndFuels() {
-        Address address = new Address(District.KIROV, "Свободы", "5");
+        Address address = new Address(new District(ekb, "Кировский"), "Свободы", "5");
         FuelStation station = new FuelStation(
                 address,
                 List.of(FuelType.AI_100, FuelType.DT),
                 "Газпром",
-                42
+                "42"
         );
 
         String result = station.toString();

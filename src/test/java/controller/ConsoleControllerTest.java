@@ -50,13 +50,13 @@ class ConsoleControllerTest {
 
     @BeforeEach
     void setUp() {
-        District district = District.values()[0];
+        District district = new District(new City("0", "Екатеринбург"), "Академический");
 
         station = new FuelStation(
                 new Address(district, "Ленина", "1"),
                 List.of(FuelType.AI_95),
                 "Лукойл",
-                1
+                "1"
         );
 
         storage = new FuelStationStorage(List.of(station));

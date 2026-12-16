@@ -8,8 +8,8 @@ import java.util.*;
 
 public final class  FuelStationStorage implements Storage{
     private final List<FuelStation> stations;
-    private final Map<Integer, FuelStation> stationsById;
-    private final Map<Integer, ArrayDeque<UserReport>> reportsByStationId;
+    private final Map<String, FuelStation> stationsById;
+    private final Map<String, ArrayDeque<UserReport>> reportsByStationId;
 
     public FuelStationStorage(List<FuelStation> cityStations) {
         stations = List.copyOf(cityStations);
@@ -32,12 +32,21 @@ public final class  FuelStationStorage implements Storage{
     @Override
     public List<FuelStation> getStationsByDistrict(District district) {
         return stations.stream()
-                .filter(x -> x.address().district() == district)
+                .filter(x -> x.address().district().equals(district))
                 .toList();
     }
 
     @Override
-    public FuelStation getStationById(int id) {
+    public List<District> getCityDistricts() {
+        return stations.stream()
+                .map(st -> st.address().district())
+                .distinct()
+                .sorted(Comparator.comparing(District::name))
+                .toList();
+    }
+
+    @Override
+    public FuelStation getStationById(String id) {
         return stationsById.get(id);
     }
 

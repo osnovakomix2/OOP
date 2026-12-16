@@ -34,7 +34,7 @@ public final class Model {
         stationStorage.saveReport(station, new UserReport(LocalDateTime.now(), data));
     }
     public List<District> getDistricts() {
-        return List.of(District.values());
+        return stationStorage.getCityDistricts();
     }
 
     public List<FuelType> getFuelTypes() {

@@ -15,20 +15,24 @@ class FuelStationStorageTest {
     private FuelStation station1;
     private FuelStation station2;
     private FuelStationStorage storage;
+    private final City ekb = new City("0","Екатеринбург");
+    private final District distKirov = new District(ekb,"Кировский");
+    private final District distChkalov = new District(ekb,"Чкаловский");
+    private final District distLenin = new District(ekb,"Ленинский");
 
     @BeforeEach
     void setUp() {
         station1 = new FuelStation(
-                new Address(District.KIROV, "Ленина", "1"),
+                new Address(distKirov, "Ленина", "1"),
                 List.of(FuelType.AI_92, FuelType.AI_95),
                 "Лукойл",
-                1
+                "1"
         );
         station2 = new FuelStation(
-                new Address(District.KIROV, "Мира", "2"),
+                new Address(distKirov, "Мира", "2"),
                 List.of(FuelType.DT),
                 "Газпром",
-                2
+                "2"
         );
         storage = new FuelStationStorage(List.of(station1, station2));
     }
@@ -36,10 +40,10 @@ class FuelStationStorageTest {
     @Test
     void constructor_shouldThrowOnDuplicateIds() {
         FuelStation duplicate = new FuelStation(
-                new Address(District.LENIN, "Тест", "3"),
+                new Address(distLenin, "Тест", "3"),
                 List.of(FuelType.AI_100),
                 "Тест",
-                1
+                "1"
         );
 
         RuntimeException ex = assertThrows(RuntimeException.class, () ->
@@ -59,34 +63,34 @@ class FuelStationStorageTest {
     @Test
     void getStationsByDistrict_shouldFilterCorrectly() {
         FuelStation otherDistrict = new FuelStation(
-                new Address(District.LENIN, "Тест", "4"),
+                new Address(distLenin, "Тест", "4"),
                 List.of(FuelType.DT),
                 "Тест",
-                3
+                "3"
         );
         storage = new FuelStationStorage(List.of(station1, station2, otherDistrict));
 
-        List<FuelStation> kirov = storage.getStationsByDistrict(District.KIROV);
+        List<FuelStation> kirov = storage.getStationsByDistrict(distKirov);
         assertEquals(2, kirov.size());
         assertTrue(kirov.contains(station1));
         assertTrue(kirov.contains(station2));
 
-        List<FuelStation> lenin = storage.getStationsByDistrict(District.LENIN);
+        List<FuelStation> lenin = storage.getStationsByDistrict(distLenin);
         assertEquals(1, lenin.size());
         assertTrue(lenin.contains(otherDistrict));
     }
 
     @Test
     void getStationsByDistrict_shouldReturnEmptyForUnknownDistrict() {
-        List<FuelStation> result = storage.getStationsByDistrict(District.CHKALOV);
+        List<FuelStation> result = storage.getStationsByDistrict(distChkalov);
         assertTrue(result.isEmpty());
     }
 
     @Test
     void getStationById_shouldReturnStationOrNull() {
-        assertEquals(station1, storage.getStationById(1));
-        assertEquals(station2, storage.getStationById(2));
-        assertNull(storage.getStationById(999));
+        assertEquals(station1, storage.getStationById("1"));
+        assertEquals(station2, storage.getStationById("2"));
+        assertNull(storage.getStationById("999"));
     }
 
     @Test
@@ -103,10 +107,10 @@ class FuelStationStorageTest {
     @Test
     void saveReport_shouldIgnoreUnknownStation() {
         FuelStation unknown = new FuelStation(
-                new Address(District.CHKALOV, "Неизвестная", "0"),
+                new Address(distChkalov, "Неизвестная", "0"),
                 List.of(FuelType.DT),
                 "Unknown",
-                999
+                "999"
         );
         UserReport report = new UserReport(
                 LocalDateTime.now(),

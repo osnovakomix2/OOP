@@ -18,26 +18,29 @@ class ModelTest {
     private FuelStation noReport;
     private FuelStationStorage storage;
     private Model model;
+    private final City ekb = new City("0","Екатеринбург");
+    private final District distKirov = new District(ekb,"Кировский");
+    private final District distChkalov = new District(ekb,"Чкаловский");
 
     @BeforeEach
     void setUp() {
         withFuel = new FuelStation(
-                new Address(District.KIROV, "Ленина", "1"),
+                new Address(distKirov, "Ленина", "1"),
                 List.of(FuelType.AI_95),
                 "Лукойл",
-                1
+                "1"
         );
         withoutFuel = new FuelStation(
-                new Address(District.KIROV, "Мира", "2"),
+                new Address(distKirov, "Мира", "2"),
                 List.of(FuelType.AI_95),
                 "Газпром",
-                2
+                "2"
         );
         noReport = new FuelStation(
-                new Address(District.KIROV, "Свободы", "3"),
+                new Address(distKirov, "Свободы", "3"),
                 List.of(FuelType.AI_95),
                 "Роснефть",
-                3
+                "3"
         );
 
         storage = new FuelStationStorage(List.of(withFuel, withoutFuel, noReport));
@@ -51,7 +54,7 @@ class ModelTest {
 
     @Test
     void findFuelInDistrict_shouldReturnOnlyStationsWithFuel() {
-        List<FuelStation> result = model.findFuelInDistrict(District.KIROV, FuelType.AI_95);
+        List<FuelStation> result = model.findFuelInDistrict(distKirov, FuelType.AI_95);
 
         assertEquals(1, result.size());
         assertEquals(withFuel, result.get(0));
@@ -59,7 +62,7 @@ class ModelTest {
 
     @Test
     void findFuelInDistrict_shouldIgnoreStationsWithoutReports() {
-        List<FuelStation> result = model.findFuelInDistrict(District.KIROV, FuelType.AI_95);
+        List<FuelStation> result = model.findFuelInDistrict(distKirov, FuelType.AI_95);
 
         assertFalse(result.contains(noReport));
         assertFalse(result.contains(withoutFuel));
@@ -67,19 +70,19 @@ class ModelTest {
 
     @Test
     void findFuelInDistrict_shouldReturnEmptyForUnknownDistrict() {
-        List<FuelStation> result = model.findFuelInDistrict(District.CHKALOV, FuelType.AI_95);
+        List<FuelStation> result = model.findFuelInDistrict(distChkalov, FuelType.AI_95);
         assertTrue(result.isEmpty());
     }
 
     @Test
     void findFuelInDistrict_shouldReturnEmptyWhenNoStationHasFuel() {
-        List<FuelStation> result = model.findFuelInDistrict(District.KIROV, FuelType.AI_100);
+        List<FuelStation> result = model.findFuelInDistrict(distKirov, FuelType.AI_100);
         assertTrue(result.isEmpty());
     }
 
     @Test
     void findStationInDistrict_shouldReturnAllStationsOfDistrict() {
-        List<FuelStation> result = model.findStationInDistrict(District.KIROV);
+        List<FuelStation> result = model.findStationInDistrict(distKirov);
 
         assertEquals(3, result.size());
         assertTrue(result.contains(withFuel));
@@ -99,12 +102,12 @@ class ModelTest {
 
     @Test
     void createReport_shouldBeVisibleInFindFuel() {
-        List<FuelStation> before = model.findFuelInDistrict(District.KIROV, FuelType.AI_95);
+        List<FuelStation> before = model.findFuelInDistrict(distKirov, FuelType.AI_95);
         assertFalse(before.contains(noReport));
 
         model.createReport(noReport, Map.of(FuelType.AI_95, true));
 
-        List<FuelStation> after = model.findFuelInDistrict(District.KIROV, FuelType.AI_95);
+        List<FuelStation> after = model.findFuelInDistrict(distKirov, FuelType.AI_95);
         assertTrue(after.contains(noReport));
     }
 }

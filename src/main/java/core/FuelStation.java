@@ -3,7 +3,7 @@ package core;
 import java.util.List;
 import java.util.stream.Collectors;
 
-public record FuelStation(Address address, List<FuelType> fuelTypes, String brand, Integer id) {
+public record FuelStation(Address address, List<FuelType> fuelTypes, String brand, String id) {
     public FuelStation {
         fuelTypes = List.copyOf(fuelTypes);
     }

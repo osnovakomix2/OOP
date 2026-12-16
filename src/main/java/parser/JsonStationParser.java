@@ -2,10 +2,7 @@ package parser;
 
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
-import core.Address;
-import core.District;
-import core.FuelStation;
-import core.FuelType;
+import core.*;
 
 import java.io.InputStream;
 import java.io.InputStreamReader;
@@ -13,6 +10,10 @@ import java.nio.charset.StandardCharsets;
 import java.util.*;
 
 public class JsonStationParser implements StationParser {
+    private final City city;
+    public JsonStationParser(City c) {
+        city = c;
+    }
     private final Map<String, FuelType> jsonFuelToEnum =
             Map.of(
             "fuel:octane_100", FuelType.AI_100,
@@ -42,10 +43,10 @@ public class JsonStationParser implements StationParser {
             String street = getValue(properties, "addr:street");
             String house = getValue(properties, "addr:housenumber");
 
-            if(street.isBlank() || street.equals("Не указана") || district.isBlank() || district.equals("Не указан")){
+            if (street.isBlank() || street.equals("Не указана") || district.isBlank() || district.equals("Не указан")){
                 continue;
             }
-            if(brand.isBlank()){
+            if (brand.isBlank()){
                 brand = "АЗС";
             }
 
@@ -68,33 +69,28 @@ public class JsonStationParser implements StationParser {
                 fuels = List.of(FuelType.AI_92, FuelType.AI_95, FuelType.DT);
             }
 
-            District dist = getDistrict(district);
-            if(dist == null) {
+            String normalizedDistrict = normalizeDistrict(district);
+            if (normalizedDistrict.isBlank()) {
                 continue;
             }
+            District dist = new District(city, normalizedDistrict);
 
-            FuelStation st = new FuelStation(new Address(dist, street, house), fuels, brand, id);
+            String stationId = city.id() + "_" + id;
+            FuelStation st = new FuelStation(new Address(dist, street, house), fuels, brand, stationId);
             id++;
             stations.add(st);
         }
         return stations;
     }
-
-    private District getDistrict(String district) {
-        if(district == null || district.isBlank()) {
-            return null;
+    private String normalizeDistrict(String district) {
+        if (district == null || district.isBlank()) {
+            return "";
         }
-        return switch (district.trim()) {
-            case "Академический район", "Академический" -> District.AKADEM;
-            case "Верх-Исетский район", "Верх-Исетский" -> District.ISETSKY;
-            case "Железнодорожный район", "Железнодорожный" -> District.RAILWAY;
-            case "Кировский район", "Кировский" -> District.KIROV;
-            case "Ленинский район", "Ленинский" -> District.LENIN;
-            case "Октябрьский район", "Октябрьский" -> District.OCTOBER;
-            case "Орджоникидзевский район", "Орджоникидзевский" -> District.ORDZHONIKIDZE;
-            case "Чкаловский район", "Чкаловский" -> District.CHKALOV;
-            default -> null;
-        };
+        String cleaned = district.trim();
+        if (cleaned.endsWith(" район")) {
+            cleaned = cleaned.substring(0, cleaned.length() - " район".length()).trim();
+        }
+        return cleaned;
     }
 
     private String getValue(JsonObject properties, String member) {

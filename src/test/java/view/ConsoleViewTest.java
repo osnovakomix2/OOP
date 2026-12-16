@@ -16,6 +16,9 @@ class ConsoleViewTest {
     private ByteArrayOutputStream buffer;
     private PrintStream originalOut;
     private ConsoleView view;
+    private final City ekb = new City("0","Екатеринбург");
+    private final District distKirov = new District(ekb,"Кировский");
+    private final District distLenin = new District(ekb,"Ленинский");
 
     @BeforeEach
     void setUp() {
@@ -58,7 +61,7 @@ class ConsoleViewTest {
 
     @Test
     void showDistricts_shouldPrintAllDistricts() {
-        view.showDistricts(List.of(District.KIROV, District.LENIN));
+        view.showDistricts(List.of(distKirov, distLenin));
         String out = output();
         assertTrue(out.contains("Кировский"), "Нет Кировского: " + out);
         assertTrue(out.contains("Ленинский"), "Нет Ленинского: " + out);
@@ -75,10 +78,10 @@ class ConsoleViewTest {
     @Test
     void showStations_shouldPrintBrands() {
         FuelStation station = new FuelStation(
-                new Address(District.KIROV, "Ленина", "1"),
+                new Address(distKirov, "Ленина", "1"),
                 List.of(FuelType.AI_95),
                 "Лукойл",
-                1
+                "1"
         );
         view.showStations(List.of(station));
         assertTrue(output().contains("Лукойл"));
