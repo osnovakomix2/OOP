@@ -1,3 +1,7 @@
+tasks.named<JavaExec>("run") {
+    standardInput = System.`in`
+}
+
 plugins {
     id("java")
     application
@@ -15,10 +19,14 @@ dependencies {
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
     implementation("com.google.code.gson:gson:2.14.0")
+
+
+    implementation("org.telegram:telegrambots-longpolling:7.9.0")
+    implementation("org.telegram:telegrambots-client:7.9.0")
 }
 
 application {
-    mainClass.set("Main")
+    mainClass.set("bot.TelegramBotMain")
 }
 
 tasks.test {
