@@ -47,6 +47,6 @@ public final class ReportAnswerFuelState extends StateIntRange {
         }
         service.model().createReport(station, answers);
         service.view().showMessage("Задача выполнена");
-        return new MainMenuState();
+        return new MainMenuState(station.address().district().city());
     }
 }

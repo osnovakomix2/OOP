@@ -1,0 +1,3214 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-16T23:08:54Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/54489672",
+      "properties": {
+        "@id": "way/54489672",
+        "addr:city": "Тюмень",
+        "addr:housenumber": "13А",
+        "addr:street": "Ялуторовский тракт 11 км",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "building": "yes",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "toilets": "yes",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6870675,
+          57.0907006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/54608807",
+      "properties": {
+        "@id": "way/54608807",
+        "addr:housenumber": "2",
+        "addr:street": "Старый Тобольский тракт, 2-й километр",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "building": "yes",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "407",
+        "shop": "yes",
+        "toilets": "yes",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6811388,
+          57.1031572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/56257133",
+      "properties": {
+        "@id": "way/56257133",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "building": "yes",
+        "cafe": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "304",
+        "shop": "yes",
+        "toilets": "yes",
+        "@geometry": "center",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Авторемонтная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4685865,
+          57.154866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/86599145",
+      "properties": {
+        "@id": "way/86599145",
+        "addr:housenumber": "2А/1",
+        "addr:street": "улица Пермякова",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "cafe": "yes",
+        "car_wash": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "347",
+        "toilets": "yes",
+        "was:building": "yes",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6044542,
+          57.1355701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/86721822",
+      "properties": {
+        "@id": "way/86721822",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "building": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "ref": "12",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "улица 50 лет Октября",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6137093,
+          57.1263551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/86721878",
+      "properties": {
+        "@id": "way/86721878",
+        "addr:housenumber": "77",
+        "addr:street": "улица 50 лет Октября",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "inscription": "АГЗС",
+        "name": "Новый Поток",
+        "operator": "Новый Поток",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6118801,
+          57.1301555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/90124168",
+      "properties": {
+        "@id": "way/90124168",
+        "amenity": "fuel",
+        "building": "commercial",
+        "name": "Kondor",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "Тобольская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6065156,
+          57.154103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/91557825",
+      "properties": {
+        "@id": "way/91557825",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Н1",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "улица Республики",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6115862,
+          57.1203338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/93236622",
+      "properties": {
+        "@id": "way/93236622",
+        "addr:housenumber": "6",
+        "addr:street": "улица Ветеранов Труда",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "building": "yes",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:HGV_diesel": "yes",
+        "fuel:octane_92": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Центральный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5930621,
+          57.1835223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/93904311",
+      "properties": {
+        "@id": "way/93904311",
+        "addr:city": "Тюмень",
+        "addr:housenumber": "118",
+        "addr:street": "улица Дружбы",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "commercial",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "ref": "4",
+        "@geometry": "center",
+        "addr:district": "Центральный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5746315,
+          57.1800102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/95203196",
+      "properties": {
+        "@id": "way/95203196",
+        "addr:city": "Тюмень",
+        "addr:housenumber": "7",
+        "addr:street": "Аккумуляторная улица",
+        "amenity": "fuel",
+        "building": "commercial",
+        "@geometry": "center",
+        "addr:district": "Калининский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4766202,
+          57.1591093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/101691381",
+      "properties": {
+        "@id": "way/101691381",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72308",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "улица Республики",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6383107,
+          57.1116357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/105300658",
+      "properties": {
+        "@id": "way/105300658",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "building": "yes",
+        "cafe": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "310",
+        "shop": "yes",
+        "toilets": "yes",
+        "@geometry": "center",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "Алебашевская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5681041,
+          57.159157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/105755233",
+      "properties": {
+        "@id": "way/105755233",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "building": "yes",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "Северная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5629693,
+          57.1539851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/106093574",
+      "properties": {
+        "@id": "way/106093574",
+        "addr:housenumber": "10",
+        "addr:street": "Авторемонтная улица",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "building": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "ref": "8",
+        "@geometry": "center",
+        "addr:district": "Калининский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4710329,
+          57.1550748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/112016777",
+      "properties": {
+        "@id": "way/112016777",
+        "addr:housenumber": "9",
+        "addr:place": "11 км Окружной дороги",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "building": "yes",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Ликард",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "shop": "convenience",
+        "website": "https://www.lukoil.ru/",
+        "@geometry": "center",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Не указана"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4600751,
+          57.1351251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/114228389",
+      "properties": {
+        "@id": "way/114228389",
+        "addr:housenumber": "49",
+        "addr:street": "Дамбовская улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "yes",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:lpg": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "358",
+        "toilets": "yes",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.614198,
+          57.1524701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/154825549",
+      "properties": {
+        "@id": "way/154825549",
+        "addr:housenumber": "37",
+        "addr:street": "улица 30 лет Победы",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "building": "yes",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:lpg": "yes",
+        "inscription": "АГЗС",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Восточный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5793381,
+          57.1221659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/169562160",
+      "properties": {
+        "@id": "way/169562160",
+        "addr:city": "Тюмень",
+        "addr:country": "RU",
+        "addr:housenumber": "146 с1",
+        "addr:street": "улица Щербакова",
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Н-1",
+        "@geometry": "center",
+        "addr:district": "Центральный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5753387,
+          57.190798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/238393235",
+      "properties": {
+        "@id": "way/238393235",
+        "addr:housenumber": "45",
+        "addr:street": "улица Беляева",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Новый поток",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6561827,
+          57.1741959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255973",
+      "properties": {
+        "@id": "node/244255973",
+        "amenity": "fuel",
+        "name": "Н1",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "Таймырская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5594924,
+          57.1342361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255975",
+      "properties": {
+        "@id": "node/244255975",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "inscription": "Лукойл",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "ref": "2",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "улица 50 лет ВЛКСМ",
+        "addr:housenumber": "46"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5529188,
+          57.13574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255978",
+      "properties": {
+        "@id": "node/244255978",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "350",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "Широтная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5504374,
+          57.1194153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255980",
+      "properties": {
+        "@id": "node/244255980",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "inscription": "Лукойл",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "ref": "3",
+        "shop": "convenience",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Калужская улица",
+        "addr:housenumber": "86"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4963839,
+          57.1268598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255981",
+      "properties": {
+        "@id": "node/244255981",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72303",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Московский тракт",
+        "addr:housenumber": "132Б"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.486142,
+          57.1322296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255982",
+      "properties": {
+        "@id": "node/244255982",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "71Н-1706",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4719463,
+          57.1326786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255985",
+      "properties": {
+        "@id": "node/244255985",
+        "addr:housenumber": "83",
+        "addr:street": "Барнаульская улица",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "cafe": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "355",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Калининский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4419051,
+          57.1714852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255986",
+      "properties": {
+        "@id": "node/244255986",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "cafe": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "404",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Ямская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4532734,
+          57.1607471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255989",
+      "properties": {
+        "@id": "node/244255989",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "cafe": "yes",
+        "check_date": "2025-05-09",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "325",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Щербакова",
+        "addr:housenumber": "221"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.599748,
+          57.2009974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255991",
+      "properties": {
+        "@id": "node/244255991",
+        "amenity": "fuel",
+        "name": "Н1",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Муравленко",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5703453,
+          57.1738291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255992",
+      "properties": {
+        "@id": "node/244255992",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "ref": "6",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Щербакова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5405054,
+          57.1750771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255993",
+      "properties": {
+        "@id": "node/244255993",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "ref": "7",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Полевая улица",
+        "addr:housenumber": "104/1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4950753,
+          57.1698394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255994",
+      "properties": {
+        "@id": "node/244255994",
+        "amenity": "fuel",
+        "check_date": "2026-07-08",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Signal",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Товарное шоссе",
+        "addr:housenumber": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5078828,
+          57.1507162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255998",
+      "properties": {
+        "@id": "node/244255998",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "357",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "13 км Тобольского тракта",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.7071571,
+          57.1697732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244255999",
+      "properties": {
+        "@id": "node/244255999",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "314",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Мельникайте",
+        "addr:housenumber": "12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5991137,
+          57.164401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244256057",
+      "properties": {
+        "@id": "node/244256057",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "check_date": "2024-07-05",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72307",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "улица Пермякова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5950701,
+          57.1294102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244256059",
+      "properties": {
+        "@id": "node/244256059",
+        "addr:housenumber": "182",
+        "addr:street": "Широтная улица",
+        "amenity": "fuel",
+        "brand": "Tatneft",
+        "check_date": "2024-12-01",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "inscription": "Tatneft",
+        "opening_hours": "24/7",
+        "addr:district": "Восточный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5975822,
+          57.1047866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244256063",
+      "properties": {
+        "@id": "node/244256063",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Ликард",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72314",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "71Н-1706",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6222302,
+          57.0833469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/262070670",
+      "properties": {
+        "@id": "way/262070670",
+        "amenity": "fuel",
+        "building": "commercial",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "operator": "СибНефтеПродукт",
+        "@geometry": "center",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "Магистральная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5475457,
+          57.1938911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/275540504",
+      "properties": {
+        "@id": "way/275540504",
+        "addr:housenumber": "210 с1",
+        "addr:street": "улица Республики",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Кондор-2",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6059513,
+          57.1220366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/313914961",
+      "properties": {
+        "@id": "way/313914961",
+        "addr:housenumber": "1А/1",
+        "addr:street": "Трактовая улица",
+        "amenity": "fuel",
+        "building": "yes",
+        "@geometry": "center",
+        "addr:district": "Калининский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5229301,
+          57.0931537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/317470845",
+      "properties": {
+        "@id": "way/317470845",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "opening_hours": "24/7",
+        "operator": "ООО «Триэс»",
+        "ref": "АЗС-2",
+        "@geometry": "center",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "улица 30 лет Победы",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6119314,
+          57.1091541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/379343346",
+      "properties": {
+        "@id": "way/379343346",
+        "addr:housenumber": "17",
+        "addr:street": "улица Домостроителей",
+        "amenity": "fuel",
+        "building": "yes",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6470434,
+          57.155214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/379343356",
+      "properties": {
+        "@id": "way/379343356",
+        "addr:housenumber": "25",
+        "addr:street": "улица Домостроителей",
+        "amenity": "fuel",
+        "building": "roof",
+        "fuel:lpg": "yes",
+        "inscription": "АГЗС",
+        "layer": "1",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6527728,
+          57.1564187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/412078478",
+      "properties": {
+        "@id": "node/412078478",
+        "addr:housenumber": "11",
+        "addr:postcode": "625041",
+        "addr:street": "Институтская улица",
+        "amenity": "fuel",
+        "name": "Н1",
+        "opening_hours": "24/7",
+        "phone": "+73452490437",
+        "website": "http://azs-n1.ru",
+        "addr:district": "Калининский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4405458,
+          57.1636031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/529602220",
+      "properties": {
+        "@id": "way/529602220",
+        "addr:housenumber": "5",
+        "addr:street": "улица Домостроителей",
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:lpg": "yes",
+        "inscription": "АГЗС",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6373148,
+          57.1544841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/533345743",
+      "properties": {
+        "@id": "way/533345743",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Кондор-2",
+        "@geometry": "center",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Щербакова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6196292,
+          57.2082007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/540995442",
+      "properties": {
+        "@id": "way/540995442",
+        "addr:housenumber": "15",
+        "addr:street": "Ялуторовский тракт 11-й км",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "АГНКС Газпромтрансгазсургут",
+        "opening_hours": "24/7",
+        "operator": "ООО Газпром газомоторное топливо",
+        "website": "https://gazprom-agnks.ru/",
+        "@geometry": "center",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6885855,
+          57.088325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543257185",
+      "properties": {
+        "@id": "way/543257185",
+        "addr:housenumber": "4",
+        "addr:street": "Товарное шоссе",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "ref": "11",
+        "@geometry": "center",
+        "addr:district": "Калининский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5159606,
+          57.1493746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/559405200",
+      "properties": {
+        "@id": "way/559405200",
+        "addr:housenumber": "168",
+        "addr:street": "улица Щербакова",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "check_date": "2025-05-10",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Кондор",
+        "@geometry": "center",
+        "addr:district": "Центральный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.598595,
+          57.1990383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/613340204",
+      "properties": {
+        "@id": "node/613340204",
+        "amenity": "fuel",
+        "compressed_air": "yes",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Signal",
+        "ref": "17",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Щербакова",
+        "addr:housenumber": "84"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.540005,
+          57.1730411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/635095284",
+      "properties": {
+        "@id": "node/635095284",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72315",
+        "shop": "yes",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "Тобольский тракт",
+        "addr:housenumber": "с2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6776029,
+          57.1716817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/641797037",
+      "properties": {
+        "@id": "node/641797037",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "inscription": "АГЗС",
+        "name": "Новый поток Тюмень",
+        "name:en": "New stream Tyumen",
+        "opening_hours": "24/7",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "улица Республики",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6457488,
+          57.1083921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/641798127",
+      "properties": {
+        "@id": "node/641798127",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "inscription": "АГЗС",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Товарное шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.512064,
+          57.1502314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/715293767",
+      "properties": {
+        "@id": "way/715293767",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72311",
+        "shop": "yes",
+        "toilets": "yes",
+        "@geometry": "center",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "улица 30 лет Победы",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5653251,
+          57.1265188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/748725263",
+      "properties": {
+        "@id": "node/748725263",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "ru:Газпром нефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "owner": "ПАО \"Газпром нефть\"",
+        "ref": "324",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "улица Олега Антонова",
+        "addr:housenumber": "18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.3607844,
+          57.1870024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/760178775",
+      "properties": {
+        "@id": "node/760178775",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72305",
+        "shop": "yes",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "Магистральная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5495348,
+          57.2051004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1026309491",
+      "properties": {
+        "@id": "way/1026309491",
+        "amenity": "fuel",
+        "brand": "ТПК",
+        "building": "construction",
+        "@geometry": "center",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "улица Космонавтов",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6241849,
+          57.1030555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1032779192",
+      "properties": {
+        "@id": "node/1032779192",
+        "amenity": "fuel",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Муравленко",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5690177,
+          57.1728293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1282821665",
+      "properties": {
+        "@id": "node/1282821665",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 345 2403052;+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:octane_92": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "ref": "1",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица 50 лет ВЛКСМ",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5435599,
+          57.1399688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1313794919",
+      "properties": {
+        "@id": "node/1313794919",
+        "amenity": "fuel",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "inscription": "АЗС",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "71Н-1706",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4522874,
+          57.1948424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1403262878",
+      "properties": {
+        "@id": "node/1403262878",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "Магистральная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5497498,
+          57.20393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1411938553",
+      "properties": {
+        "@id": "node/1411938553",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "description": "По карте Ликард предоставляется скидка без зачисления баллов на карту",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Ликард",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "inscription": "Лукойл",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "ref": "15",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "улица 50 лет ВЛКСМ",
+        "addr:housenumber": "111"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.588998,
+          57.1225074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1420001539",
+      "properties": {
+        "@id": "way/1420001539",
+        "addr:city": "Тюмень",
+        "addr:housenumber": "4",
+        "addr:street": "Березняковская улица",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "building": "retail",
+        "email": "tpkgaz@mail.ru",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "phone": "+7 345 2500744",
+        "toilets": "yes",
+        "website": "https://tpkgaz.ru",
+        "@geometry": "center",
+        "addr:district": "Центральный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5305017,
+          57.2144801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1436599100",
+      "properties": {
+        "@id": "way/1436599100",
+        "amenity": "fuel",
+        "building": "commercial",
+        "@geometry": "center",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Щербакова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5897313,
+          57.1972544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1445373487",
+      "properties": {
+        "@id": "node/1445373487",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "car_wash": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "Mo-Su 08:10-07:50",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72318",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "71Н-1706",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4409004,
+          57.1575746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1461752989",
+      "properties": {
+        "@id": "way/1461752989",
+        "amenity": "fuel",
+        "landuse": "industrial",
+        "@geometry": "center",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Ямская улица",
+        "addr:housenumber": "121"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4532373,
+          57.160797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1497605982",
+      "properties": {
+        "@id": "way/1497605982",
+        "amenity": "fuel",
+        "building": "commercial",
+        "@geometry": "center",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "Народная улица",
+        "addr:housenumber": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6091552,
+          57.1013374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1502807240",
+      "properties": {
+        "@id": "node/1502807240",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "МК7",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "71Н-1706",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4530021,
+          57.1454642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1950248012",
+      "properties": {
+        "@id": "node/1950248012",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ЗАО «Нефтегазстройсервис»",
+        "owner": "ПАО \"Лукойл\"",
+        "ref": "9",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Молодёжная улица",
+        "addr:housenumber": "82"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5520568,
+          57.1319757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2172836963",
+      "properties": {
+        "@id": "node/2172836963",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "улица Дружбы",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6526857,
+          57.1742806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2231969006",
+      "properties": {
+        "@id": "node/2231969006",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Signal",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "улица Михаила Лермонтова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5230026,
+          57.0931261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2274131860",
+      "properties": {
+        "@id": "node/2274131860",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Мельникайте",
+        "addr:housenumber": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6005017,
+          57.1687939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2406018222",
+      "properties": {
+        "@id": "node/2406018222",
+        "addr:postcode": "625025",
+        "amenity": "fuel",
+        "name": "H1",
+        "opening_hours": "24/7",
+        "phone": "+73452490437",
+        "website": "http://azs-n1.ru",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Амурская улица",
+        "addr:housenumber": "181"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4785024,
+          57.1502202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2519911085",
+      "properties": {
+        "@id": "node/2519911085",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72326",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "71Н-1709",
+        "addr:housenumber": "159 с1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4105124,
+          57.1627538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2593482764",
+      "properties": {
+        "@id": "node/2593482764",
+        "amenity": "fuel",
+        "brand": "Independent",
+        "name": "Полевая",
+        "payment:cash": "yes",
+        "payment:coins": "yes",
+        "payment:cryptocurrencies": "no",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "улица Чернышевского",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5116373,
+          57.156284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2677118733",
+      "properties": {
+        "@id": "node/2677118733",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "СНП",
+        "operator": "СибНефтеПродукт",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "Магистральная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5478392,
+          57.1938876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2801822368",
+      "properties": {
+        "@id": "node/2801822368",
+        "amenity": "fuel",
+        "name": "Кондор-2",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "улица Воровского",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6058857,
+          57.1221128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2842100090",
+      "properties": {
+        "@id": "node/2842100090",
+        "addr:housenumber": "37",
+        "addr:street": "Западносибирская улица",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "385",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6599835,
+          57.139927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2842111954",
+      "properties": {
+        "@id": "node/2842111954",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72312",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "улица Чекистов",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6492377,
+          57.1173718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2845551401",
+      "properties": {
+        "@id": "node/2845551401",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "toilets": "yes",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Полевая улица",
+        "addr:housenumber": "106"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4859793,
+          57.1742082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3248019540",
+      "properties": {
+        "@id": "node/3248019540",
+        "addr:city": "Тюмень",
+        "addr:housenumber": "207",
+        "addr:street": "улица Щербакова",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Центральный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5865147,
+          57.1959906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3248027052",
+      "properties": {
+        "@id": "node/3248027052",
+        "addr:city": "Тюмень",
+        "addr:street": "улица Щербакова",
+        "amenity": "fuel",
+        "name": "МТК",
+        "addr:district": "Центральный административный округ",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5894801,
+          57.1970984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3277878377",
+      "properties": {
+        "@id": "node/3277878377",
+        "addr:city": "Тюмень",
+        "addr:housenumber": "41/1",
+        "addr:street": "Червишевский тракт",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Калининский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5235057,
+          57.1160293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3318237274",
+      "properties": {
+        "@id": "node/3318237274",
+        "amenity": "fuel",
+        "name": "Н-3",
+        "name:ru": "Н-3",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Интернациональная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4587197,
+          57.1498851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4617038496",
+      "properties": {
+        "@id": "node/4617038496",
+        "amenity": "fuel",
+        "check_date": "2026-07-08",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Signal",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "улица 30 лет Победы",
+        "addr:housenumber": "87Г с1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5877524,
+          57.1208279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4903867280",
+      "properties": {
+        "@id": "node/4903867280",
+        "addr:city": "Тюмень",
+        "addr:housenumber": "4А",
+        "addr:street": "улица Мельникайте",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:lpg": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Центральный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6007156,
+          57.1693687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5189141293",
+      "properties": {
+        "@id": "node/5189141293",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Простор",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "Варшавская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6090314,
+          57.0884966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5269313316",
+      "properties": {
+        "@id": "node/5269313316",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikipedia": "ru:Газпром нефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "owner": "ПАО \"Газпром нефть\"",
+        "ref": "307",
+        "toilets": "yes",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "71Н-1706",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4842435,
+          57.2177156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5269313317",
+      "properties": {
+        "@id": "node/5269313317",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "ru:Газпром нефть",
+        "cafe": "yes",
+        "car_wash": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "owner": "ПАО \"Газпром нефть\"",
+        "ref": "302",
+        "toilets": "yes",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Щербакова",
+        "addr:housenumber": "113 к1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5619837,
+          57.1869763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5269702648",
+      "properties": {
+        "@id": "node/5269702648",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikipedia": "ru:Газпром нефть",
+        "cafe": "yes",
+        "car_wash": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:lpg": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "owner": "ПАО \"Газпром нефть\"",
+        "ref": "311",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "Широтная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6150993,
+          57.0990013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5269702649",
+      "properties": {
+        "@id": "node/5269702649",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikipedia": "ru:Газпром нефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "owner": "ПАО \"Газпром нефть\"",
+        "ref": "303",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "улица Республики",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6326936,
+          57.1136464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5269713823",
+      "properties": {
+        "@id": "node/5269713823",
+        "addr:housenumber": "73",
+        "addr:street": "Таллинская улица",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikipedia": "ru:Газпром нефть",
+        "cafe": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "owner": "ПАО \"Газпром нефть\"",
+        "ref": "400",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Восточный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6203357,
+          57.1059295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5269713824",
+      "properties": {
+        "@id": "node/5269713824",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "улица 30 лет Победы",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5691865,
+          57.1261099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5269713825",
+      "properties": {
+        "@id": "node/5269713825",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikipedia": "ru:Газпром нефть",
+        "cafe": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "owner": "ПАО \"Газпром нефть\"",
+        "ref": "330",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Не указана",
+        "addr:housenumber": "200"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4635637,
+          57.13352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5269713826",
+      "properties": {
+        "@id": "node/5269713826",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "Широтная улица",
+        "addr:housenumber": "104Б"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5836801,
+          57.109436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5269721480",
+      "properties": {
+        "@id": "node/5269721480",
+        "addr:housenumber": "104",
+        "addr:street": "улица 50 лет ВЛКСМ",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5859861,
+          57.1231689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6353773774",
+      "properties": {
+        "@id": "node/6353773774",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "улица Мельникайте",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5469798,
+          57.1194405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6353773777",
+      "properties": {
+        "@id": "node/6353773777",
+        "addr:city": "Тюмень",
+        "addr:housenumber": "181",
+        "addr:street": "Амурская улица",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:lpg": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Калининский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.4782574,
+          57.1506847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6353773779",
+      "properties": {
+        "@id": "node/6353773779",
+        "addr:city": "Тюмень",
+        "addr:housenumber": "53/1 с2",
+        "addr:street": "улица Мусы Джалиля",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:lpg": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Центральный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5477524,
+          57.1941223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7040121213",
+      "properties": {
+        "@id": "node/7040121213",
+        "amenity": "fuel",
+        "brand": "Газпром",
+        "fuel:cng": "yes",
+        "name": "Газпром АГНКС",
+        "operator": "Газпром",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Щербакова",
+        "addr:housenumber": "178"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.613648,
+          57.2033998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7049334578",
+      "properties": {
+        "@id": "node/7049334578",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "улица Федюнинского",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5647299,
+          57.1045049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7051512051",
+      "properties": {
+        "@id": "node/7051512051",
+        "amenity": "fuel",
+        "brand": "Independent",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Транстопливо",
+        "opening_hours": "24/7",
+        "ref": "4",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "улица Федюнинского",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6004381,
+          57.0912711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8001413583",
+      "properties": {
+        "@id": "node/8001413583",
+        "amenity": "fuel",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "улица Конституции",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.533796,
+          57.1405196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9156968805",
+      "properties": {
+        "@id": "node/9156968805",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72300",
+        "addr:district": "Восточный административный округ",
+        "addr:street": "улица Дмитрия Менделеева",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.5452052,
+          57.1169668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9320130317",
+      "properties": {
+        "@id": "node/9320130317",
+        "addr:housenumber": "7 к1",
+        "addr:street": "Дамбовская улица",
+        "amenity": "fuel",
+        "brand": "SmartOil",
+        "fuel:octane_92": "yes",
+        "self_service": "yes",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.604838,
+          57.1538573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9452101278",
+      "properties": {
+        "@id": "node/9452101278",
+        "addr:city": "Тюмень",
+        "addr:housenumber": "21",
+        "addr:street": "6 км Старого Тобольского тракта",
+        "amenity": "fuel",
+        "brand": "Новый поток",
+        "contact:vk": "noviy_potok",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Новый поток",
+        "name:en": "New stream",
+        "opening_hours": "24/7",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "phone": "+7(3452)54-08-08",
+        "website": "http://newstream.ru",
+        "addr:district": "Ленинский административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.7527004,
+          57.1032274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10126124813",
+      "properties": {
+        "@id": "node/10126124813",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "72325",
+        "shop": "yes",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "Дамбовская улица",
+        "addr:housenumber": "45А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6196397,
+          57.1530733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10126591392",
+      "properties": {
+        "@id": "node/10126591392",
+        "addr:city": "Тюмень",
+        "addr:street": "Старый Тобольский тракт 1-й километр",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "373",
+        "addr:district": "Ленинский административный округ",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6789061,
+          57.1102527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10126591400",
+      "properties": {
+        "@id": "node/10126591400",
+        "addr:city": "Тюмень",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "372",
+        "addr:district": "Ленинский административный округ",
+        "addr:street": "71Н-1706",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6766853,
+          57.1103037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10865190098",
+      "properties": {
+        "@id": "node/10865190098",
+        "amenity": "fuel",
+        "check_date": "2025-02-09",
+        "name": "Signal",
+        "addr:district": "Калининский административный округ",
+        "addr:street": "Аккумуляторная улица",
+        "addr:housenumber": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.47662,
+          57.1591098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12886682615",
+      "properties": {
+        "@id": "node/12886682615",
+        "amenity": "fuel",
+        "brand": "ТПК ГАЗ",
+        "contact:email": "tpkgaz@mail.ru",
+        "contact:phone": "+7 345 2500744",
+        "contact:website": "https://tpkgaz.ru",
+        "name": "ТПК",
+        "opening_hours": "24/7",
+        "addr:district": "Центральный административный округ",
+        "addr:street": "улица Щербакова",
+        "addr:housenumber": "146 к4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.575428,
+          57.1905139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13715602564",
+      "properties": {
+        "@id": "node/13715602564",
+        "addr:city": "Тюмень",
+        "addr:housenumber": "11",
+        "addr:street": "Народная улица",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Кондор",
+        "addr:district": "Восточный административный округ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          65.6091494,
+          57.1013383
+        ]
+      }
+    }
+  ]
+}

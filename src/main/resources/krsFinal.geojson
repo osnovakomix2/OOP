@@ -1,0 +1,5934 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-16T22:39:18Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/59536787",
+      "properties": {
+        "@id": "way/59536787",
+        "addr:housenumber": "67Г",
+        "addr:street": "Свердловская улица",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "не помешал бы ref:source\u003d",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "366",
+        "@geometry": "center",
+        "addr:district": "Свердловский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8373448,
+          55.9778109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/59536806",
+      "properties": {
+        "@id": "way/59536806",
+        "addr:housenumber": "65Г",
+        "addr:street": "Свердловская улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "не помешал бы ref:source\u003d",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "348",
+        "@geometry": "center",
+        "addr:district": "Свердловский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.836961,
+          55.9788983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/60262961",
+      "properties": {
+        "@id": "way/60262961",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "yes",
+        "building:levels": "1",
+        "check_date": "2024-12-29",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Красной Армии",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.811452,
+          56.0120908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/61025671",
+      "properties": {
+        "@id": "way/61025671",
+        "addr:housenumber": "48А",
+        "addr:street": "Свободный проспект",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "location": "surface",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "wheelchair": "limited",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7958043,
+          56.0200103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/96351534",
+      "properties": {
+        "@id": "way/96351534",
+        "addr:housenumber": "2/4",
+        "addr:postcode": "660093",
+        "addr:street": "улица Академика Вавилова",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_95": "yes",
+        "name": "АГЗС Терминалнефтегаз",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Свердловский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9132571,
+          55.9946413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/108686743",
+      "properties": {
+        "@id": "way/108686743",
+        "addr:housenumber": "26А",
+        "addr:postcode": "660130",
+        "addr:street": "улица Елены Стасовой",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "shop": "supermarket",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7555108,
+          56.0242271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/109737150",
+      "properties": {
+        "@id": "way/109737150",
+        "addr:housenumber": "3Г",
+        "addr:postcode": "660055",
+        "addr:street": "проспект Металлургов",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "25 часов",
+        "self_service": "no",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9726985,
+          56.0617501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/123934908",
+      "properties": {
+        "@id": "way/123934908",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Столица",
+        "payment:cards": "yes",
+        "@geometry": "center",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Ленина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8392726,
+          56.0126767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/123934911",
+      "properties": {
+        "@id": "way/123934911",
+        "addr:housenumber": "49Д",
+        "addr:street": "улица Республики",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "@geometry": "center",
+        "addr:district": "Железнодорожный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.841062,
+          56.0160361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/132311081",
+      "properties": {
+        "@id": "way/132311081",
+        "addr:housenumber": "111",
+        "addr:street": "улица Маерчака",
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Опти",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8334745,
+          56.0480334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/132311082",
+      "properties": {
+        "@id": "way/132311082",
+        "addr:housenumber": "103/1",
+        "addr:street": "улица Маерчака",
+        "amenity": "fuel",
+        "brand": "Benzo",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Benzo",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8361048,
+          56.0433166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/162681857",
+      "properties": {
+        "@id": "way/162681857",
+        "addr:housenumber": "111А",
+        "addr:street": "улица Маерчака",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "name": "КНП",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8318375,
+          56.0479036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172730142",
+      "properties": {
+        "@id": "way/172730142",
+        "addr:housenumber": "65А с5",
+        "addr:street": "Брянская улица",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Регион24",
+        "@geometry": "center",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8601212,
+          56.0194951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/173406060",
+      "properties": {
+        "@id": "way/173406060",
+        "addr:housenumber": "271Г",
+        "addr:postcode": "660025",
+        "addr:street": "Семафорная улица",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Кировский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9253575,
+          55.9933056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/173416670",
+      "properties": {
+        "@id": "way/173416670",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица 60 лет Октября",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9204363,
+          55.9879575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/173423530",
+      "properties": {
+        "@id": "way/173423530",
+        "addr:housenumber": "105И",
+        "addr:street": "улица 60 лет Октября",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:lpg": "yes",
+        "name": "Терминалнефтегаз",
+        "operator": "Терминалнефтегаз",
+        "@geometry": "center",
+        "addr:district": "Свердловский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8958036,
+          55.982821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/173456586",
+      "properties": {
+        "@id": "way/173456586",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "source": "Яндекс Панорамы",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "Столбовая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9102342,
+          55.9979285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/175546020",
+      "properties": {
+        "@id": "way/175546020",
+        "addr:housenumber": "5",
+        "addr:street": "Сибирский переулок",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "не помешало бы source:ref\u003d",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "355",
+        "@geometry": "center",
+        "addr:district": "Ленинский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9530913,
+          56.0145563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/177078025",
+      "properties": {
+        "@id": "way/177078025",
+        "addr:housenumber": "2",
+        "addr:street": "Октябрьская улица",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "office",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "КНП",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9205976,
+          56.0349525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/194859137",
+      "properties": {
+        "@id": "way/194859137",
+        "amenity": "fuel",
+        "name": "КНП",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "4-я Шинная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0444992,
+          56.0023068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/199433044",
+      "properties": {
+        "@id": "way/199433044",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "Грунтовая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9538945,
+          55.9855656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/199498649",
+      "properties": {
+        "@id": "way/199498649",
+        "addr:housenumber": "75А/5",
+        "addr:street": "улица Мичурина",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "opening_hours": "24/7",
+        "roof:shape": "flat",
+        "toilets": "yes",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Кировский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9763951,
+          55.9869851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/202996023",
+      "properties": {
+        "@id": "way/202996023",
+        "addr:housenumber": "40",
+        "addr:street": "улица Партизана Железняка",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Ачинск нефть",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9243393,
+          56.0346958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/204773238",
+      "properties": {
+        "@id": "way/204773238",
+        "addr:housenumber": "1",
+        "addr:street": "Караульная улица",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "yes",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "PH,Mo-Su 00:00-24:00",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8565167,
+          56.0413205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/205673365",
+      "properties": {
+        "@id": "way/205673365",
+        "addr:housenumber": "43Ж",
+        "addr:street": "улица Калинина",
+        "amenity": "fuel",
+        "brand": "СибОйл",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "layer": "1",
+        "name": "СибОйл",
+        "@geometry": "center",
+        "addr:district": "Железнодорожный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8070025,
+          56.0318395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/216570328",
+      "properties": {
+        "@id": "way/216570328",
+        "addr:housenumber": "18",
+        "addr:street": "улица Шахтёров",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:lpg": "yes",
+        "name": "Терминалнефтегаз",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8917592,
+          56.0326892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/222587856",
+      "properties": {
+        "@id": "way/222587856",
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "building": "yes",
+        "compressed_air": "no",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "name": "Опти",
+        "opening_hours": "24/7",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "Верхняя улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.1015287,
+          56.0234227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/237792331",
+      "properties": {
+        "@id": "way/237792331",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "name:ru": "25 часов",
+        "ref": "37",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "проспект имени газеты Красноярский Рабочий",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0117035,
+          56.0223835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/243745723",
+      "properties": {
+        "@id": "way/243745723",
+        "addr:housenumber": "2",
+        "addr:street": "улица 9 Мая",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "yes",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "PH,Mo-Su 00:00-24:00",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9367209,
+          56.0707283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/245448703",
+      "properties": {
+        "@id": "way/245448703",
+        "amenity": "fuel",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Стандарт 24",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Калинина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7783653,
+          56.0440235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/254294669",
+      "properties": {
+        "@id": "way/254294669",
+        "addr:housenumber": "4Г",
+        "addr:street": "улица 9 Мая",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "yes",
+        "building:levels": "1",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "217",
+        "roof:shape": "flat",
+        "self_service": "no",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9321914,
+          56.06867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274211407",
+      "properties": {
+        "@id": "way/274211407",
+        "addr:housenumber": "57Г",
+        "addr:street": "Рейдовая улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "220",
+        "@geometry": "center",
+        "addr:district": "Ленинский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0219436,
+          56.0443886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274224643",
+      "properties": {
+        "@id": "way/274224643",
+        "addr:housenumber": "7Д",
+        "addr:street": "Одесская улица",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Ленинский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0252617,
+          56.0615822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274714217",
+      "properties": {
+        "@id": "way/274714217",
+        "addr:housenumber": "12А",
+        "addr:street": "Джамбульская улица",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.984429,
+          56.0653359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274717011",
+      "properties": {
+        "@id": "way/274717011",
+        "addr:housenumber": "1",
+        "addr:street": "улица Пограничников",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0326946,
+          56.0904079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274717021",
+      "properties": {
+        "@id": "way/274717021",
+        "addr:housenumber": "5/3",
+        "addr:street": "улица Пограничников",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"РН-Красноярскнефтепродукт\"",
+        "ref": "16",
+        "shop": "yes",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0740409,
+          56.1054933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274730372",
+      "properties": {
+        "@id": "way/274730372",
+        "addr:housenumber": "10",
+        "addr:street": "Енисейский тракт",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "КНП",
+        "source": "Bing",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9370126,
+          56.0864911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274730395",
+      "properties": {
+        "@id": "way/274730395",
+        "addr:housenumber": "9А",
+        "addr:street": "Северное шоссе",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "343",
+        "self_service": "no",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9361152,
+          56.0806916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274733920",
+      "properties": {
+        "@id": "way/274733920",
+        "addr:housenumber": "17Ж",
+        "addr:street": "Северное шоссе",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Ачинск Нефть",
+        "@geometry": "center",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9219025,
+          56.0751525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274738071",
+      "properties": {
+        "@id": "way/274738071",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Северное шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9018258,
+          56.0677312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274760606",
+      "properties": {
+        "@id": "way/274760606",
+        "addr:housenumber": "79/2",
+        "addr:street": "улица Калинина",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7729093,
+          56.0453849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274910964",
+      "properties": {
+        "@id": "way/274910964",
+        "addr:housenumber": "6Г",
+        "addr:street": "2-я Брянская улица",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "2",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "@geometry": "center",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8413712,
+          56.0386855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/290710221",
+      "properties": {
+        "@id": "node/290710221",
+        "addr:housenumber": "2Г",
+        "addr:street": "улица Глинки",
+        "amenity": "fuel",
+        "brand": "Терминалнефтегаз",
+        "fuel:lpg": "yes",
+        "name": "АГЗС Терминалнефтегаз",
+        "addr:district": "Ленинский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0618986,
+          56.0249037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/305680087",
+      "properties": {
+        "@id": "way/305680087",
+        "access": "private",
+        "amenity": "fuel",
+        "building": "retail",
+        "source": "Bing",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "улица Дмитрия Мартынова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8848117,
+          56.0382008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/321444156",
+      "properties": {
+        "@id": "way/321444156",
+        "addr:housenumber": "25А",
+        "addr:street": "улица Шахтёров",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "building": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "source:ref\u003d?",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "481",
+        "@geometry": "center",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.890456,
+          56.035415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/322424243",
+      "properties": {
+        "@id": "way/322424243",
+        "addr:housenumber": "72",
+        "addr:street": "улица Молокова",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8933726,
+          56.0360249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/331010942",
+      "properties": {
+        "@id": "way/331010942",
+        "addr:housenumber": "20/1",
+        "addr:street": "2-я Брянская улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "215",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8542555,
+          56.0403019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/346244725",
+      "properties": {
+        "@id": "node/346244725",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Регион24",
+        "self_service": "yes",
+        "addr:district": "Октябрьский район",
+        "addr:street": "Норильская улица",
+        "addr:housenumber": "2Г"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7226936,
+          56.0596569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/375255072",
+      "properties": {
+        "@id": "way/375255072",
+        "addr:housenumber": "54",
+        "addr:street": "улица Маерчака",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "yes",
+        "building:levels": "1",
+        "check_date": "2025-02-23",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "@geometry": "center",
+        "addr:district": "Железнодорожный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8320079,
+          56.0338769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/377977402",
+      "properties": {
+        "@id": "way/377977402",
+        "addr:housenumber": "17Г",
+        "addr:street": "улица 9 Мая",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "yes",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "203",
+        "self_service": "yes",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9405835,
+          56.0711486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/402477375",
+      "properties": {
+        "@id": "way/402477375",
+        "addr:housenumber": "98",
+        "addr:postcode": "660054",
+        "addr:street": "Свердловская улица",
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Висмут",
+        "@geometry": "center",
+        "addr:district": "Свердловский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.773394,
+          55.9712141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/406522263",
+      "properties": {
+        "@id": "way/406522263",
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Ачинск Нефть",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Авиаторов",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9184814,
+          56.0472751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/422946586",
+      "properties": {
+        "@id": "way/422946586",
+        "addr:housenumber": "44Г",
+        "addr:street": "Краснодарская улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "202",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9408696,
+          56.0559807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/426835726",
+      "properties": {
+        "@id": "node/426835726",
+        "amenity": "fuel",
+        "addr:district": "Кировский район",
+        "addr:street": "Волжская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9984551,
+          55.9927579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/426835731",
+      "properties": {
+        "@id": "node/426835731",
+        "amenity": "fuel",
+        "brand": "Олмал",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Олмал",
+        "opening_hours": "24/7",
+        "addr:district": "Кировский район",
+        "addr:street": "Волжская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9779778,
+          55.988586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/430034682",
+      "properties": {
+        "@id": "node/430034682",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "addr:district": "Центральный район",
+        "addr:street": "Брянская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8677922,
+          56.0210069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/433985480",
+      "properties": {
+        "@id": "node/433985480",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "351",
+        "addr:district": "Ленинский район",
+        "addr:street": "Тамбовская улица",
+        "addr:housenumber": "2Ж"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0335487,
+          56.0073005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457367553",
+      "properties": {
+        "@id": "way/457367553",
+        "addr:housenumber": "471А",
+        "addr:street": "Семафорная улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "357",
+        "@geometry": "center",
+        "addr:district": "Ленинский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9780162,
+          56.0049285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523000119",
+      "properties": {
+        "@id": "way/523000119",
+        "amenity": "fuel",
+        "area:highway": "service",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "210",
+        "surface": "asphalt",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Гусарова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7658575,
+          56.027187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/526167683",
+      "properties": {
+        "@id": "way/526167683",
+        "amenity": "fuel",
+        "area:highway": "service",
+        "brand": "25 часов",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "surface": "asphalt",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "Высотная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7887727,
+          56.0221291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/632648396",
+      "properties": {
+        "@id": "way/632648396",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "216",
+        "self_service": "no",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Енисейский тракт",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9340699,
+          56.0795044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/633635925",
+      "properties": {
+        "@id": "way/633635925",
+        "addr:housenumber": "8Г",
+        "addr:street": "улица Гайдашовка",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "205",
+        "self_service": "no",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9527001,
+          56.067099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/757237402",
+      "properties": {
+        "@id": "way/757237402",
+        "addr:housenumber": "65",
+        "addr:street": "Волжская улица",
+        "amenity": "fuel",
+        "building": "yes",
+        "@geometry": "center",
+        "addr:district": "Кировский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9947056,
+          55.992185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/866762360",
+      "properties": {
+        "@id": "way/866762360",
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "Кразовская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0328453,
+          56.0915945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/968889868",
+      "properties": {
+        "@id": "way/968889868",
+        "amenity": "fuel",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "internet_access": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "toilets": "yes",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "Рязанская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0638883,
+          56.0232544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1039808237",
+      "properties": {
+        "@id": "way/1039808237",
+        "addr:housenumber": "30Г",
+        "addr:street": "улица Мичурина",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "building": "retail",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "201",
+        "@geometry": "center",
+        "addr:district": "Кировский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9716169,
+          55.9959604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1180662852",
+      "properties": {
+        "@id": "way/1180662852",
+        "addr:housenumber": "25Д",
+        "addr:street": "Северное шоссе",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "building": "yes",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"РН-Красноярскнефтепродукт\"",
+        "ref": "9",
+        "@geometry": "center",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.91082,
+          56.0715529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1249660199",
+      "properties": {
+        "@id": "way/1249660199",
+        "addr:city": "Красноярск",
+        "addr:housenumber": "74",
+        "addr:postcode": "660131",
+        "addr:street": "Ястынская улица",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "building": "retail",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"РН-Красноярскнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "6",
+        "shop": "yes",
+        "toilets": "yes",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9813254,
+          56.0717329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1250874617",
+      "properties": {
+        "@id": "way/1250874617",
+        "addr:housenumber": "36А/1",
+        "addr:street": "Затонская улица",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "building": "retail",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "344",
+        "@geometry": "center",
+        "addr:district": "Свердловский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9316027,
+          55.9846502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1253338395",
+      "properties": {
+        "@id": "way/1253338395",
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "building": "retail",
+        "compressed_air": "no",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Опти",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "Телевизорный переулок",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7879086,
+          56.0247368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1254715517",
+      "properties": {
+        "@id": "way/1254715517",
+        "addr:housenumber": "1А",
+        "addr:street": "улица Академика Павлова",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Кировский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.970468,
+          55.9994712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1254972198",
+      "properties": {
+        "@id": "way/1254972198",
+        "addr:housenumber": "11Д",
+        "addr:postcode": "660025",
+        "addr:street": "Затонская улица",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "operator": "ОАО Красноярскнефтепродукт",
+        "@geometry": "center",
+        "addr:district": "Кировский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.926063,
+          55.9948052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1255370334",
+      "properties": {
+        "@id": "way/1255370334",
+        "addr:housenumber": "77",
+        "addr:street": "Свободный проспект",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "changing_table": "no",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "365",
+        "roof:levels": "1",
+        "roof:shape": "flat",
+        "wheelchair": "limited",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7842469,
+          56.0125174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1255702397",
+      "properties": {
+        "@id": "way/1255702397",
+        "addr:housenumber": "17Д",
+        "addr:street": "Свердловская улица",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "@geometry": "center",
+        "addr:district": "Свердловский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8637746,
+          55.9812757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1255721532",
+      "properties": {
+        "@id": "way/1255721532",
+        "addr:housenumber": "280/1",
+        "addr:street": "Брянская улица",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "yes",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8345748,
+          56.0338471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1273033483",
+      "properties": {
+        "@id": "way/1273033483",
+        "addr:housenumber": "185",
+        "addr:street": "улица 9 Мая",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "check_date": "2024-12-11",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "self_service": "no",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8942145,
+          56.0478393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1273896214",
+      "properties": {
+        "@id": "way/1273896214",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "346",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Брянская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8494479,
+          56.0220609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1284425429",
+      "properties": {
+        "@id": "way/1284425429",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "Тамбовская улица",
+        "addr:housenumber": "13А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0324148,
+          56.0090201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1294910284",
+      "properties": {
+        "@id": "way/1294910284",
+        "addr:housenumber": "44Б",
+        "addr:postcode": "660028",
+        "addr:street": "Свободный проспект",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "check_date": "2026-03-31",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazprom Neft",
+        "name:ru": "Газпром Нефть",
+        "opening_hours": "24/7",
+        "roof:colour": "#a3a5a0",
+        "@geometry": "center",
+        "addr:district": "Железнодорожный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8033779,
+          56.0237056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1305288779",
+      "properties": {
+        "@id": "way/1305288779",
+        "addr:housenumber": "2А/1",
+        "addr:street": "улица Авиаторов",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "source:ref\u003d?",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "204",
+        "shop": "convenience",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9285697,
+          56.0412135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1307792757",
+      "properties": {
+        "@id": "way/1307792757",
+        "addr:housenumber": "4",
+        "addr:street": "Брянская улица",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "yes",
+        "check_date": "2025-05-07",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "PH,Mo-Su 00:05-23:45",
+        "operator": "Лукойл",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8751246,
+          56.0203863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1324181027",
+      "properties": {
+        "@id": "way/1324181027",
+        "addr:housenumber": "90Г",
+        "addr:street": "улица Калинина",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7717715,
+          56.0475089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1337729888",
+      "properties": {
+        "@id": "way/1337729888",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Утренняя улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8781733,
+          56.0621193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560841",
+      "properties": {
+        "@id": "way/1341560841",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "source": "Яндекс Панорамы",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "Сибирский переулок",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9510738,
+          56.0127616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560842",
+      "properties": {
+        "@id": "way/1341560842",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "не помешал бы тег source:ref\u003d",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "345",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Мичурина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.959316,
+          56.0133373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560847",
+      "properties": {
+        "@id": "way/1341560847",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "25 часов",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "проспект имени газеты Красноярский Рабочий",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9648331,
+          56.0111723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560848",
+      "properties": {
+        "@id": "way/1341560848",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "check_date": "2024-12-22",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "source": "Яндекс Панорамы",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "проспект имени газеты Красноярский Рабочий",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9234334,
+          56.0011352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560849",
+      "properties": {
+        "@id": "way/1341560849",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "363",
+        "self_service": "yes",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица Анатолия Гладкова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8768903,
+          55.9840652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560850",
+      "properties": {
+        "@id": "way/1341560850",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "КНП",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "Свердловская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8596916,
+          55.9800543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560853",
+      "properties": {
+        "@id": "way/1341560853",
+        "addr:housenumber": "15Г",
+        "addr:postcode": "660074",
+        "addr:street": "улица Академика Киренского",
+        "amenity": "fuel",
+        "building": "retail",
+        "check_date": "2024-12-29",
+        "compressed_air": "no",
+        "email": "25h@gloster.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "name:en": "25 hours",
+        "name:ru": "25 часов",
+        "opening_hours": "24/7",
+        "phone": "+73912402346",
+        "website": "https://vk.com/25chasov_krsk",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7932366,
+          55.996811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560854",
+      "properties": {
+        "@id": "way/1341560854",
+        "addr:housenumber": "140",
+        "addr:street": "улица Бограда",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Железнодорожный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8340228,
+          56.0061911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560856",
+      "properties": {
+        "@id": "way/1341560856",
+        "addr:housenumber": "55",
+        "addr:street": "Взлётная улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "check_date": "2026-03-05",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazprom Neft",
+        "name:ru": "Газпром Нефть",
+        "opening_hours": "24/7",
+        "wheelchair": "limited",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8919199,
+          56.0331616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560858",
+      "properties": {
+        "@id": "way/1341560858",
+        "amenity": "fuel",
+        "brand": "НТС",
+        "building": "retail",
+        "compressed_air": "fixme",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "НТС",
+        "wheelchair": "fixme",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "улица Шахтёров",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8918647,
+          56.0375179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341850317",
+      "properties": {
+        "@id": "way/1341850317",
+        "addr:housenumber": "49",
+        "addr:street": "улица Партизана Железняка",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9367415,
+          56.0395023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341850320",
+      "properties": {
+        "@id": "way/1341850320",
+        "addr:city": "Красноярск",
+        "addr:housenumber": "48",
+        "addr:postcode": "660133",
+        "addr:street": "улица Партизана Железняка",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "self_service": "no",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.935653,
+          56.0402713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341850322",
+      "properties": {
+        "@id": "way/1341850322",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Партизана Железняка",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9283267,
+          56.0352458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341850324",
+      "properties": {
+        "@id": "way/1341850324",
+        "addr:housenumber": "1А",
+        "addr:street": "Дудинская улица",
+        "amenity": "fuel",
+        "brand": "Регион 24",
+        "building": "retail",
+        "check_date": "2025-05-07",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Регион 24",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9030768,
+          56.0256283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360670092",
+      "properties": {
+        "@id": "way/1360670092",
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Сибойл",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "Спортивная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9897629,
+          55.9900376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1361127508",
+      "properties": {
+        "@id": "way/1361127508",
+        "addr:housenumber": "59",
+        "addr:street": "улица Пограничников",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0092445,
+          56.0799806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1367610385",
+      "properties": {
+        "@id": "way/1367610385",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "retail",
+        "check_date": "2024-12-29",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Красной Армии",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8130338,
+          56.0113223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383299031",
+      "properties": {
+        "@id": "way/1383299031",
+        "addr:housenumber": "50",
+        "addr:street": "улица Пограничников",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "25 часов",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0017873,
+          56.0774737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383299033",
+      "properties": {
+        "@id": "way/1383299033",
+        "addr:housenumber": "82Г",
+        "addr:street": "улица Березина",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Сольвент",
+        "@geometry": "center",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8842204,
+          56.0312033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383299035",
+      "properties": {
+        "@id": "way/1383299035",
+        "addr:housenumber": "3",
+        "addr:street": "Северное шоссе",
+        "amenity": "fuel",
+        "brand": "Фортуна плюс",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Фортуна плюс",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9764242,
+          56.0732198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383299039",
+      "properties": {
+        "@id": "way/1383299039",
+        "addr:housenumber": "1Г/3",
+        "addr:street": "проспект Металлургов",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "changing_table": "no",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "wheelchair": "yes",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9906457,
+          56.0693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383299040",
+      "properties": {
+        "@id": "way/1383299040",
+        "addr:housenumber": "121",
+        "addr:street": "улица Пограничников",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "changing_table": "no",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "wheelchair": "no",
+        "@geometry": "center",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9918476,
+          56.0695585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383503612",
+      "properties": {
+        "@id": "way/1383503612",
+        "addr:housenumber": "171Г",
+        "addr:street": "улица 60 лет Октября",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "209",
+        "@geometry": "center",
+        "addr:district": "Свердловский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9273192,
+          55.9893602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383503614",
+      "properties": {
+        "@id": "way/1383503614",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица 60 лет Октября",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9216475,
+          55.9874151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383503620",
+      "properties": {
+        "@id": "way/1383503620",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "улица Монтажников",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9486164,
+          55.9827525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383503622",
+      "properties": {
+        "@id": "way/1383503622",
+        "addr:housenumber": "3 с1",
+        "addr:street": "Новая улица",
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Сибнефть",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Кировский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9738397,
+          55.9882107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383730671",
+      "properties": {
+        "@id": "way/1383730671",
+        "addr:housenumber": "14",
+        "addr:street": "улица 26 Бакинских Комиссаров",
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "building": "retail",
+        "building:levels": "1",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Опти",
+        "opening_hours": "24/7",
+        "@geometry": "center",
+        "addr:district": "Ленинский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0224398,
+          56.0311176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383730675",
+      "properties": {
+        "@id": "way/1383730675",
+        "addr:housenumber": "13/2",
+        "addr:street": "улица 26 Бакинских Комиссаров",
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "РСН",
+        "@geometry": "center",
+        "addr:district": "Ленинский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0241861,
+          56.0297628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383730678",
+      "properties": {
+        "@id": "way/1383730678",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "25 часов",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Глинки",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0332447,
+          56.0193126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383730679",
+      "properties": {
+        "@id": "way/1383730679",
+        "addr:housenumber": "57А/1",
+        "addr:street": "улица Айвазовского",
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Позитив",
+        "@geometry": "center",
+        "addr:district": "Ленинский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0407355,
+          56.0217253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383799190",
+      "properties": {
+        "@id": "way/1383799190",
+        "amenity": "fuel",
+        "building": "retail",
+        "check_date": "2024",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Октан Маркет",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "Академгородок",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.769131,
+          55.9879112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383799191",
+      "properties": {
+        "@id": "way/1383799191",
+        "addr:housenumber": "65Г",
+        "addr:street": "улица Елены Стасовой",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7269725,
+          56.0195121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383799195",
+      "properties": {
+        "@id": "way/1383799195",
+        "addr:housenumber": "116",
+        "addr:postcode": "660054",
+        "addr:street": "Туристская улица",
+        "amenity": "fuel",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Регион24",
+        "opening_hours": "24/7",
+        "wheelchair": "limited",
+        "@geometry": "center",
+        "addr:district": "Свердловский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7343263,
+          55.9678403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1452390143",
+      "properties": {
+        "@id": "way/1452390143",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Профсоюзов",
+        "addr:housenumber": "64"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8378312,
+          56.015186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1540935056",
+      "properties": {
+        "@id": "way/1540935056",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица 60 лет Октября",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8968353,
+          55.983081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1540935058",
+      "properties": {
+        "@id": "way/1540935058",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица 60 лет Октября",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8961317,
+          55.9828055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1540935061",
+      "properties": {
+        "@id": "way/1540935061",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица 60 лет Октября",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9082241,
+          55.9846241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541422623",
+      "properties": {
+        "@id": "way/1541422623",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "Рязанская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0641717,
+          56.0232924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1542819509",
+      "properties": {
+        "@id": "way/1542819509",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Глинки",
+        "addr:housenumber": "52А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0243449,
+          56.0228399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1542819519",
+      "properties": {
+        "@id": "way/1542819519",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица 26 Бакинских Комиссаров",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0247156,
+          56.0316479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1542880102",
+      "properties": {
+        "@id": "way/1542880102",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "Ястынская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9589215,
+          56.0670592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543147914",
+      "properties": {
+        "@id": "way/1543147914",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "Комсомольский проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9386347,
+          56.0594379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543193910",
+      "properties": {
+        "@id": "way/1543193910",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Партизана Железняка",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9365456,
+          56.0395392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543244248",
+      "properties": {
+        "@id": "way/1543244248",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "Норильская улица",
+        "addr:housenumber": "2Г"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.722641,
+          56.0596257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020330",
+      "properties": {
+        "@id": "way/1544020330",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Гусарова",
+        "addr:housenumber": "35/1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7547675,
+          56.0312159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020409",
+      "properties": {
+        "@id": "way/1544020409",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Попова",
+        "addr:housenumber": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7636015,
+          56.0399982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1545104936",
+      "properties": {
+        "@id": "way/1545104936",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "Грунтовая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9740335,
+          55.9881843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1545987595",
+      "properties": {
+        "@id": "way/1545987595",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "Тамбовская улица",
+        "addr:housenumber": "2Ж"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0337156,
+          56.0073572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546077962",
+      "properties": {
+        "@id": "way/1546077962",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "Даурская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0242779,
+          55.988468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546319673",
+      "properties": {
+        "@id": "way/1546319673",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "Спортивная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.989727,
+          55.9900955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546319791",
+      "properties": {
+        "@id": "way/1546319791",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "улица Мичурина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9765893,
+          55.9870326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546661217",
+      "properties": {
+        "@id": "way/1546661217",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "Волжская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9984912,
+          55.9927105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546661230",
+      "properties": {
+        "@id": "way/1546661230",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "Семафорная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9776827,
+          56.0048414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546661335",
+      "properties": {
+        "@id": "way/1546661335",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Мичурина",
+        "addr:housenumber": "2Е"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9591958,
+          56.0132419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547041673",
+      "properties": {
+        "@id": "way/1547041673",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица 9 Мая",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9403547,
+          56.0711843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547138542",
+      "properties": {
+        "@id": "way/1547138542",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "проспект Металлургов",
+        "addr:housenumber": "51А/3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9528503,
+          56.0490748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404803",
+      "properties": {
+        "@id": "way/1547404803",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Северное шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9104351,
+          56.0714631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404857",
+      "properties": {
+        "@id": "way/1547404857",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Северное шоссе",
+        "addr:housenumber": "35/3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.891225,
+          56.0645291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404869",
+      "properties": {
+        "@id": "way/1547404869",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Промысловая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8840016,
+          56.0552814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404887",
+      "properties": {
+        "@id": "way/1547404887",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Караульная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8567555,
+          56.041227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404889",
+      "properties": {
+        "@id": "way/1547404889",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "2-я Брянская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8539142,
+          56.0402838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404907",
+      "properties": {
+        "@id": "way/1547404907",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "2-я Брянская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.841306,
+          56.0388488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547436889",
+      "properties": {
+        "@id": "way/1547436889",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Северное шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9013208,
+          56.0678286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547500394",
+      "properties": {
+        "@id": "way/1547500394",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "улица Березина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8843136,
+          56.0311382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547683987",
+      "properties": {
+        "@id": "way/1547683987",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Партизана Железняка",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9327377,
+          56.0385869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547708384",
+      "properties": {
+        "@id": "way/1547708384",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Авиаторов",
+        "addr:housenumber": "8А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9184296,
+          56.0472147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547764795",
+      "properties": {
+        "@id": "way/1547764795",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "Ястынская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9764083,
+          56.0731652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547764796",
+      "properties": {
+        "@id": "way/1547764796",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "Ястынская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9809736,
+          56.0718337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547909755",
+      "properties": {
+        "@id": "way/1547909755",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица 9 Мая",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9323639,
+          56.0688108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547909760",
+      "properties": {
+        "@id": "way/1547909760",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица 9 Мая",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9370719,
+          56.070656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548071536",
+      "properties": {
+        "@id": "way/1548071536",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "7-я Полярная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8916717,
+          56.032273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548071538",
+      "properties": {
+        "@id": "way/1548071538",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "7-я Полярная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8916954,
+          56.0331851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548071619",
+      "properties": {
+        "@id": "way/1548071619",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "Дудинская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9028918,
+          56.0256783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548356529",
+      "properties": {
+        "@id": "way/1548356529",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "проспект Металлургов",
+        "addr:housenumber": "1Е/1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9876658,
+          56.0693464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548356534",
+      "properties": {
+        "@id": "way/1548356534",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Пограничников",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9907139,
+          56.0693211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548356555",
+      "properties": {
+        "@id": "way/1548356555",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "проспект Металлургов",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9725356,
+          56.0618424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548520614",
+      "properties": {
+        "@id": "way/1548520614",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Пограничников",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0120919,
+          56.0811116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548520669",
+      "properties": {
+        "@id": "way/1548520669",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Пограничников",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0323563,
+          56.0905449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549275072",
+      "properties": {
+        "@id": "way/1549275072",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Брянская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8600838,
+          56.0196676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549275073",
+      "properties": {
+        "@id": "way/1549275073",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Брянская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8680366,
+          56.0210701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549275077",
+      "properties": {
+        "@id": "way/1549275077",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Брянская улица",
+        "addr:housenumber": "130"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8493065,
+          56.0220444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549348685",
+      "properties": {
+        "@id": "way/1549348685",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица Академика Вавилова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9134842,
+          55.9945993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549348701",
+      "properties": {
+        "@id": "way/1549348701",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "Семафорная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9256053,
+          55.993292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549533163",
+      "properties": {
+        "@id": "way/1549533163",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица 60 лет Октября",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8925317,
+          55.9821986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549533165",
+      "properties": {
+        "@id": "way/1549533165",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "Свердловская улица",
+        "addr:housenumber": "17Д"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8637621,
+          55.9812921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549533167",
+      "properties": {
+        "@id": "way/1549533167",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "Свердловская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.859576,
+          55.9801858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549623040",
+      "properties": {
+        "@id": "way/1549623040",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "Академгородок",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7694402,
+          55.987888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549748556",
+      "properties": {
+        "@id": "way/1549748556",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Академика Киренского",
+        "addr:housenumber": "15Г"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7934278,
+          55.9968442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549805997",
+      "properties": {
+        "@id": "way/1549805997",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Маерчака",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8319317,
+          56.0335839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549825660",
+      "properties": {
+        "@id": "way/1549825660",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "Свободный проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7958237,
+          56.0199099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549825673",
+      "properties": {
+        "@id": "way/1549825673",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "Телевизорный переулок",
+        "addr:housenumber": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.787754,
+          56.0248447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549838258",
+      "properties": {
+        "@id": "way/1549838258",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Красной Армии",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8131733,
+          56.0112663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549920046",
+      "properties": {
+        "@id": "way/1549920046",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "Свободный проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7840699,
+          56.0126965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550080329",
+      "properties": {
+        "@id": "way/1550080329",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "Ястынская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9538969,
+          56.0652963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550080336",
+      "properties": {
+        "@id": "way/1550080336",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Гайдашовка",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9527792,
+          56.0669525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550102883",
+      "properties": {
+        "@id": "way/1550102883",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "Комсомольский проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9406752,
+          56.0561784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550102961",
+      "properties": {
+        "@id": "way/1550102961",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "улица Дмитрия Мартынова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8844462,
+          56.0381318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550102969",
+      "properties": {
+        "@id": "way/1550102969",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "2-я Брянская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8511496,
+          56.0399422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550288900",
+      "properties": {
+        "@id": "way/1550288900",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица 26 Бакинских Комиссаров",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0226073,
+          56.0310765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550315990",
+      "properties": {
+        "@id": "way/1550315990",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "улица Академика Павлова",
+        "addr:housenumber": "1А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9703579,
+          55.9994791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550347370",
+      "properties": {
+        "@id": "way/1550347370",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "Волжская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.978143,
+          55.9885606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550374813",
+      "properties": {
+        "@id": "way/1550374813",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "Свободный проспект",
+        "addr:housenumber": "44Б"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8034536,
+          56.0237744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550960454",
+      "properties": {
+        "@id": "way/1550960454",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Калинина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.77323,
+          56.0455262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550960472",
+      "properties": {
+        "@id": "way/1550960472",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Калинина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7714175,
+          56.047675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550960498",
+      "properties": {
+        "@id": "way/1550960498",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Калинина",
+        "addr:housenumber": "82Г/2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7831667,
+          56.0413492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551059260",
+      "properties": {
+        "@id": "way/1551059260",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Калинина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7783405,
+          56.0440054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551231943",
+      "properties": {
+        "@id": "way/1551231943",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Калинина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8071678,
+          56.0319396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551243439",
+      "properties": {
+        "@id": "way/1551243439",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "Дорожная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8288919,
+          56.0299169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551256771",
+      "properties": {
+        "@id": "way/1551256771",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "2-я Красногорская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7581374,
+          56.050013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551256882",
+      "properties": {
+        "@id": "way/1551256882",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Калинина",
+        "addr:housenumber": "109"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7607949,
+          56.0497654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551465221",
+      "properties": {
+        "@id": "way/1551465221",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "Семафорная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9261053,
+          55.9946552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551655489",
+      "properties": {
+        "@id": "way/1551655489",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Не указан",
+        "addr:street": "Не указана",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8412752,
+          56.0160137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1552790224",
+      "properties": {
+        "@id": "way/1552790224",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Глинки",
+        "addr:housenumber": "43"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0334624,
+          56.0194242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1552790416",
+      "properties": {
+        "@id": "way/1552790416",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Ленинский район",
+        "addr:street": "Сибирский переулок",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9531416,
+          56.0144892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1576658009",
+      "properties": {
+        "@id": "way/1576658009",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица 60 лет Октября",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9206162,
+          55.9878908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1576658011",
+      "properties": {
+        "@id": "way/1576658011",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица 60 лет Октября",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9276541,
+          55.989391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1576709991",
+      "properties": {
+        "@id": "way/1576709991",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Кировский район",
+        "addr:street": "проспект имени газеты Красноярский Рабочий",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9101908,
+          55.9979146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047440",
+      "properties": {
+        "@id": "way/1577047440",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Славы",
+        "addr:housenumber": "2А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9243106,
+          56.1096436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047441",
+      "properties": {
+        "@id": "way/1577047441",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Славы",
+        "addr:housenumber": "1/1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9239843,
+          56.1093081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047449",
+      "properties": {
+        "@id": "way/1577047449",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "Енисейский тракт",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9366833,
+          56.0866327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047453",
+      "properties": {
+        "@id": "way/1577047453",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Северное шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9337548,
+          56.079596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047454",
+      "properties": {
+        "@id": "way/1577047454",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "Северное шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9359032,
+          56.0806094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047487",
+      "properties": {
+        "@id": "way/1577047487",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Центральный район",
+        "addr:street": "Караульная улица",
+        "addr:housenumber": "80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.882266,
+          56.0446431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047497",
+      "properties": {
+        "@id": "way/1577047497",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица 9 Мая",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8943306,
+          56.0478826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047534",
+      "properties": {
+        "@id": "way/1577047534",
+        "amenity": "fuel",
+        "@geometry": "center",
+        "addr:district": "Советский район",
+        "addr:street": "улица Молокова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8935531,
+          56.0361077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1727221690",
+      "properties": {
+        "@id": "node/1727221690",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "source": "Bing",
+        "wheelchair": "yes",
+        "addr:district": "Центральный район",
+        "addr:street": "Караульная улица",
+        "addr:housenumber": "80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8822343,
+          56.0448248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1778045072",
+      "properties": {
+        "@id": "node/1778045072",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "addr:district": "Центральный район",
+        "addr:street": "Караульная улица",
+        "addr:housenumber": "36"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.864011,
+          56.0414282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1852680685",
+      "properties": {
+        "@id": "node/1852680685",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "addr:district": "Свердловский район",
+        "addr:street": "Свердловская улица",
+        "addr:housenumber": "61Г"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.854263,
+          55.9806395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854158959",
+      "properties": {
+        "@id": "node/1854158959",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "compressed_air": "no",
+        "fixme": "на панорамах+аэрофото 2024 заправки нет. Существует ли?",
+        "name": "КНП",
+        "addr:district": "Советский район",
+        "addr:street": "улица Партизана Железняка",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9266576,
+          56.0344556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854158961",
+      "properties": {
+        "@id": "node/1854158961",
+        "amenity": "fuel",
+        "brand": "Терминалнефтегаз",
+        "fuel:lpg": "yes",
+        "name": "Терминалнефтегаз",
+        "addr:district": "Центральный район",
+        "addr:street": "2-я Брянская улица",
+        "addr:housenumber": "18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8513071,
+          56.0399318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854158964",
+      "properties": {
+        "@id": "node/1854158964",
+        "amenity": "fuel",
+        "brand": "Терминалнефтегаз",
+        "name": "Терминалнефтегаз",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Калинина",
+        "addr:housenumber": "109"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7612871,
+          56.0496309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854158989",
+      "properties": {
+        "@id": "node/1854158989",
+        "amenity": "fuel",
+        "brand": "Терминалнефтегаз",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Терминалнефтегаз",
+        "opening_hours": "24/7",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица 60 лет Октября",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9080134,
+          55.9844987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854158998",
+      "properties": {
+        "@id": "node/1854158998",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "352",
+        "addr:district": "Не указан",
+        "addr:street": "Не указана",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0243379,
+          56.0229751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854159000",
+      "properties": {
+        "@id": "node/1854159000",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "name": "25 часов",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Калинина",
+        "addr:housenumber": "82Г/2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7831258,
+          56.0414678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1867052766",
+      "properties": {
+        "@id": "node/1867052766",
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ОПТИ",
+        "name:en": "Opti",
+        "name:ru": "ОПТИ",
+        "opening_hours": "24/7",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Маерчака",
+        "addr:housenumber": "53Б/1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8289506,
+          56.0298289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2113157900",
+      "properties": {
+        "@id": "node/2113157900",
+        "amenity": "fuel",
+        "brand": "Терминалнефтегаз",
+        "compressed_air": "no",
+        "name": "Терминалнефтегаз",
+        "addr:district": "Советский район",
+        "addr:street": "проспект Металлургов",
+        "addr:housenumber": "1Е/1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9876406,
+          56.0693455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2176631222",
+      "properties": {
+        "@id": "node/2176631222",
+        "addr:housenumber": "35/3",
+        "addr:street": "Северное шоссе",
+        "amenity": "fuel",
+        "brand": "Нефтеком",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Нефтеком",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8914623,
+          56.0644295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2176631227",
+      "properties": {
+        "@id": "node/2176631227",
+        "amenity": "fuel",
+        "brand": "Мидас",
+        "name": "Мидас",
+        "opening_hours": "PH,Mo-Su 00:00-24:00",
+        "addr:district": "Октябрьский район",
+        "addr:street": "улица Попова",
+        "addr:housenumber": "11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7636281,
+          56.0399146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2335105160",
+      "properties": {
+        "@id": "node/2335105160",
+        "amenity": "fuel",
+        "name": "КНП",
+        "operator": "ОАО КНП",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Айвазовского",
+        "addr:housenumber": "1Г"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0618213,
+          56.0256822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2522812473",
+      "properties": {
+        "@id": "node/2522812473",
+        "amenity": "fuel",
+        "name": "ЕвроОйл",
+        "addr:district": "Центральный район",
+        "addr:street": "Караульная улица",
+        "addr:housenumber": "9А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8650238,
+          56.0456307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2791966983",
+      "properties": {
+        "@id": "node/2791966983",
+        "amenity": "fuel",
+        "name": "Аркадия",
+        "addr:district": "Советский район",
+        "addr:street": "Полигонная улица",
+        "addr:housenumber": "8/2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9500793,
+          56.0761696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3129280566",
+      "properties": {
+        "@id": "node/3129280566",
+        "addr:housenumber": "51А/3",
+        "addr:street": "проспект Металлургов",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Ачинск нефть",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9528116,
+          56.0491132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3130599592",
+      "properties": {
+        "@id": "node/3130599592",
+        "amenity": "fuel",
+        "name": "Регион24",
+        "addr:district": "Советский район",
+        "addr:street": "проспект 60 лет Образования СССР",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9115596,
+          56.1092748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3130599594",
+      "properties": {
+        "@id": "node/3130599594",
+        "amenity": "fuel",
+        "name": "Техно-союз",
+        "addr:district": "Советский район",
+        "addr:street": "улица Славы",
+        "addr:housenumber": "1/1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9238696,
+          56.1091919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3130599595",
+      "properties": {
+        "@id": "node/3130599595",
+        "amenity": "fuel",
+        "name": "Регион24",
+        "addr:district": "Советский район",
+        "addr:street": "улица Славы",
+        "addr:housenumber": "2А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9244245,
+          56.1096921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3369589494",
+      "properties": {
+        "@id": "node/3369589494",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Регион24",
+        "opening_hours": "24/7",
+        "self_service": "no",
+        "addr:district": "Советский район",
+        "addr:street": "Ястынская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9540502,
+          56.0652139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3517119633",
+      "properties": {
+        "@id": "node/3517119633",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Стандарт",
+        "addr:district": "Советский район",
+        "addr:street": "улица Березина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9104798,
+          56.0324912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3597754001",
+      "properties": {
+        "@id": "node/3597754001",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Красноярсккрайгаз",
+        "addr:district": "Ленинский район",
+        "addr:street": "проспект имени газеты Красноярский Рабочий",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.024935,
+          56.0224963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3632488587",
+      "properties": {
+        "@id": "node/3632488587",
+        "amenity": "fuel",
+        "addr:district": "Кировский район",
+        "addr:street": "улица Монтажников",
+        "addr:housenumber": "63"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9528289,
+          55.9708749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3699480139",
+      "properties": {
+        "@id": "node/3699480139",
+        "amenity": "fuel",
+        "brand": "Сольвент",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Сольвент",
+        "opening_hours": "PH,Mo-Su 12:00-24:00",
+        "addr:district": "Ленинский район",
+        "addr:street": "Верхняя улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.1103887,
+          56.0223265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5116381722",
+      "properties": {
+        "@id": "node/5116381722",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Регион24",
+        "addr:district": "Советский район",
+        "addr:street": "проспект 60 лет Образования СССР",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9137058,
+          56.100403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5321393638",
+      "properties": {
+        "@id": "node/5321393638",
+        "amenity": "fuel",
+        "name": "Регион24",
+        "addr:district": "Советский район",
+        "addr:street": "улица Пограничников",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0122577,
+          56.0811197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6433448941",
+      "properties": {
+        "@id": "node/6433448941",
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Нефтеком",
+        "toilets": "yes",
+        "addr:district": "Советский район",
+        "addr:street": "Комсомольский проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9389908,
+          56.0595643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7051113824",
+      "properties": {
+        "@id": "node/7051113824",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Столица",
+        "addr:district": "Кировский район",
+        "addr:street": "улица Академика Вавилова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9515526,
+          56.002951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9209967054",
+      "properties": {
+        "@id": "node/9209967054",
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Нефтеком",
+        "opening_hours": "24/7",
+        "self_service": "no",
+        "wheelchair": "yes",
+        "addr:district": "Центральный район",
+        "addr:street": "Промысловая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.883936,
+          56.055244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9960748720",
+      "properties": {
+        "@id": "node/9960748720",
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Опти",
+        "opening_hours": "24/7",
+        "addr:district": "Ленинский район",
+        "addr:street": "Даурская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0242631,
+          55.9883308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12003607169",
+      "properties": {
+        "@id": "node/12003607169",
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "fixme": "Перепроверить доступность fuel:octane_80, маппил по яндекс панорамам, там на табличке есть 80, однако нет цены. С учетом того что 80 встречается редко, есть все основания предполагать что табличка устарела",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "AutoБавария",
+        "addr:district": "Свердловский район",
+        "addr:street": "Семафорная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8916595,
+          55.9854358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13832916847",
+      "properties": {
+        "@id": "node/13832916847",
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "fuel:octane_95": "yes",
+        "name": "АЗС Автомат",
+        "opening_hours": "24/7",
+        "self_service": "yes",
+        "addr:district": "Свердловский район",
+        "addr:street": "улица Александра Матросова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8904588,
+          55.9753735
+        ]
+      }
+    }
+  ]
+}

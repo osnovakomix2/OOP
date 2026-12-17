@@ -3,7 +3,7 @@ package controller;
 import model.Model;
 import state.BotServices;
 import state.BotState;
-import state.MainMenuState;
+import state.SelectCityState;
 import view.View;
 
 import java.io.InputStream;
@@ -28,7 +28,12 @@ public final class ConsoleController implements Controller{
     public void start() {
         BotServices services = new BotServices(model, view);
         view.showGreeting();
-        BotState state = new MainMenuState();
+        var cities = model.getCities();
+        if (cities.isEmpty()) {
+            view.showMessage("Нет загруженных городов.");
+            return;
+        }
+        BotState state = new SelectCityState(cities);
         state.draw(services);
         while (!state.isTerminal() && scanner.hasNextLine()) {
             String input = scanner.nextLine();

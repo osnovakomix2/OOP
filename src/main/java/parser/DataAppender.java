@@ -13,8 +13,8 @@ import java.time.Duration;
 import java.util.Locale;
 
 public final class DataAppender {
-    private final String in = "src/main/resources/fuelEKB12.10.geojson";
-    private final String out = "src/main/resources/fuelEkbFinal.geojson";
+    private final String in = "src/main/resources/msk.geojson";
+    private final String out = "src/main/resources/mskFinal.geojson";
 
     private record Address(String district, String street, String house) {}
 

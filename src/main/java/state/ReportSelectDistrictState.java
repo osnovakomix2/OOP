@@ -36,7 +36,7 @@ public final class ReportSelectDistrictState extends StateIntRange {
         var stations = service.model().findStationInDistrict(chosenDistrict);
         if (stations.isEmpty()) {
             service.view().showMessage("В районе " + chosenDistrict + " заправки не найдены.");
-            return new MainMenuState();
+            return new MainMenuState(chosenDistrict.city());
         }
         return new ReportSelectStationState(stations);
     }

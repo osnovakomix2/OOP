@@ -1,5 +1,6 @@
 package storage;
 
+import core.City;
 import core.District;
 import core.FuelStation;
 import core.UserReport;
@@ -30,18 +31,28 @@ public final class  FuelStationStorage implements Storage{
     }
 
     @Override
-    public List<FuelStation> getStationsByDistrict(District district) {
+    public List<City> getCities() {
         return stations.stream()
-                .filter(x -> x.address().district().equals(district))
+                .map(st -> st.address().district().city())
+                .distinct()
+                .sorted(Comparator.comparing(City::name))
                 .toList();
     }
 
     @Override
-    public List<District> getCityDistricts() {
+    public List<District> getDistricts(City city) {
         return stations.stream()
                 .map(st -> st.address().district())
+                .filter(d -> d.city().equals(city))
                 .distinct()
                 .sorted(Comparator.comparing(District::name))
+                .toList();
+    }
+
+    @Override
+    public List<FuelStation> getStationsByDistrict(District district) {
+        return stations.stream()
+                .filter(x -> x.address().district().equals(district))
                 .toList();
     }
 

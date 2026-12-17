@@ -43,6 +43,6 @@ public final class SearchSelectFuelState extends StateIntRange {
             service.view().showStations(searchedStations);
         }
         service.view().showMessage("Задача выполнена");
-        return new MainMenuState();
+        return new MainMenuState(district.city());
     }
 }

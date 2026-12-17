@@ -1,5 +1,6 @@
 package view;
 
+import core.City;
 import core.District;
 import core.FuelStation;
 import core.FuelType;
@@ -37,6 +38,9 @@ public final class ConsoleView implements View {
     }
 
     @Override
+    public void showCities(List<City> cities) {showCollection(cities);}
+
+    @Override
     public void showFuelTypes(List<FuelType> fuel) {
         showCollection(fuel);
     }
@@ -52,6 +56,8 @@ public final class ConsoleView implements View {
                 Для этого выберете 2. Затем выберете нужный район и заправку.
                 Ответьте "1" если данный вид топлива в наличии, "0" если нет.
                 
+                Изменить город можно, выбрав 3.
+                
                 -1 для выхода
                 """;
         out.println(info);
@@ -64,6 +70,7 @@ public final class ConsoleView implements View {
                  0 Вызвать справку
                  1 Проверить наличие топлива в районе
                  2 Сообщить о ситуации на АЗС
+                 3 Сменить город
                 -1 Выйти
                 """;
         out.println(menu);
@@ -71,6 +78,6 @@ public final class ConsoleView implements View {
 
     @Override
     public void showGreeting() {
-        out.println("Добро пожаловать в OilBot Екатеринбурга!");
+        out.println("Добро пожаловать в OilBot!");
     }
 }

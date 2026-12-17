@@ -35,7 +35,7 @@ public final class ReportSelectStationState extends StateIntRange {
         FuelStation station = stations.get(value);
         if (station.fuelTypes().isEmpty()) {
             service.view().showMessage("У выбранной АЗС не указаны виды топлива");
-            return new MainMenuState();
+            return new MainMenuState(station.address().district().city());
         }
         return new ReportAnswerFuelState(station);
     }

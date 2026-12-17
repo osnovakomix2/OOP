@@ -1,9 +1,6 @@
 package model;
 
-import core.District;
-import core.FuelStation;
-import core.FuelType;
-import core.UserReport;
+import core.*;
 import storage.Storage;
 
 import java.time.LocalDateTime;
@@ -33,8 +30,12 @@ public final class Model {
     public void createReport(FuelStation station, Map<FuelType, Boolean> data) {
         stationStorage.saveReport(station, new UserReport(LocalDateTime.now(), data));
     }
-    public List<District> getDistricts() {
-        return stationStorage.getCityDistricts();
+    public List<City> getCities() {
+        return stationStorage.getCities();
+    }
+
+    public List<District> getDistricts(City city) {
+        return stationStorage.getDistricts(city);
     }
 
     public List<FuelType> getFuelTypes() {
