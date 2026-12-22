@@ -1,0 +1,1845 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/312232086",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Навигатор"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.23756,
+          56.8883926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/318676947",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "name": "Газпромнефть",
+        "operator": "Лукойл",
+        "website": "https://www.lukoil.ru/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2505393,
+          56.8713674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/318692357",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Shelco"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1367656,
+          56.8176043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/318745655",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18039",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.0938265,
+          56.8657626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/503896857",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18102",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2237723,
+          56.8632817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2967948911",
+      "properties": {
+        "addr:city": "Ижевск",
+        "addr:housenumber": "342",
+        "addr:street": "улица Азина",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18006",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1579177,
+          56.7922524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3035235520",
+      "properties": {
+        "addr:city": "Ижевск",
+        "addr:housenumber": "46",
+        "addr:street": "улица Маяковского",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18040",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2062458,
+          56.8104703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3035235527",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18062",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2080357,
+          56.8107195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6516135137",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2079126,
+          56.8095619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6661610187",
+      "properties": {
+        "addr:housenumber": "23В",
+        "addr:street": "улица Новоажимова",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "Мобиль-Газ",
+        "phone": "+7 (912) 857-09-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1647273,
+          56.8317752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6661610288",
+      "properties": {
+        "addr:housenumber": "180/1",
+        "addr:street": "Воткинское шоссе",
+        "amenity": "fuel",
+        "name": "Мобиль-Газ",
+        "opening_hours": "24/7",
+        "phone": "+7 (919) 917-16-59"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3092916,
+          56.8983371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8004107385",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "car_wash": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18103",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2588831,
+          56.8336323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9633270915",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС Центр\"",
+        "ref": "575",
+        "source:url": "https://azs.tatneft.ru/locator"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1698101,
+          56.8758915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9633287317",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС Центр\"",
+        "ref": "576",
+        "source:url": "https://azs.tatneft.ru/locator"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2298058,
+          56.8880166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9633287322",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "brand:en": "Tatneft",
+        "brand:ru": "Татнефть",
+        "brand:wikidata": "Q1616858",
+        "check_date": "2026-05-23",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС Центр\"",
+        "ref": "448",
+        "source:url": "https://azs.tatneft.ru/locator"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2367729,
+          56.8804464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9633287324",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС Центр\"",
+        "ref": "577",
+        "source:url": "https://azs.tatneft.ru/locator"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2815696,
+          56.8341898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9936745601",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "АГЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1963574,
+          56.8213708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9936745602",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "АГЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1864244,
+          56.8302068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9936745603",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "АГЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1459237,
+          56.8395079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9936745604",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "АГНКС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.378673,
+          56.910138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9936745605",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "АГЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3053781,
+          56.8460603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10981597082",
+      "properties": {
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:lpg": "yes",
+        "name": "Роснефть",
+        "opening_hours": "24/7",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3786882,
+          56.9103962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12600259536",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "brand:en": "Bashneft",
+        "brand:wikidata": "Q809985",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:en": "Bashneft",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-041",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2037831,
+          56.8140761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13152975206",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "brand:en": "Tatneft",
+        "brand:ru": "Татнефть",
+        "brand:wikidata": "Q1616858",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС Центр\"",
+        "ref": "322"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2865111,
+          56.8427735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13322090201",
+      "properties": {
+        "amenity": "fuel",
+        "name": "АГЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2541153,
+          56.8486084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/300615066",
+      "properties": {
+        "addr:city": "Ижевск",
+        "addr:housenumber": "17А",
+        "addr:street": "Воткинское шоссе",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "building": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18100",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2371797,
+          56.8891506
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/315418415",
+      "properties": {
+        "addr:housenumber": "168",
+        "addr:street": "Воткинское шоссе",
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "building": "yes",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-012",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2739889,
+          56.8928964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/315709237",
+      "properties": {
+        "addr:housenumber": "117",
+        "addr:street": "Колосковая улица",
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:lpg": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2136577,
+          56.9509716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/338998863",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "brand:en": "Tatneft",
+        "brand:ru": "Татнефть",
+        "brand:wikidata": "Q1616858",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС Центр\"",
+        "ref": "611",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3035395,
+          56.8630615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/339702539",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "brand:en": "Bashneft",
+        "brand:wikidata": "Q809985",
+        "brand:wikipedia": "en:Bashneft",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:en": "Bashneft",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-014",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2699993,
+          56.8692212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/339703023",
+      "properties": {
+        "addr:housenumber": "81",
+        "addr:street": "Салютовская улица",
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "brand:en": "Bashneft",
+        "brand:ru": "Башнефть",
+        "brand:wikidata": "Q809985",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:en": "Bashneft",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-001",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2590313,
+          56.8831246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/339705328",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "brand:en": "Bashneft",
+        "brand:wikidata": "Q809985",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:en": "Bashneft",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-005",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2093185,
+          56.8191401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/339705330",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-021",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1901419,
+          56.8158021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/339705331",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-035",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2341529,
+          56.8476567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/339705337",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "brand:en": "Bashneft",
+        "brand:wikidata": "Q809985",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:en": "Bashneft",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-008",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1772033,
+          56.8310924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/339705338",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-004",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1890917,
+          56.8324427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/339705339",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "brand:en": "Bashneft",
+        "brand:ru": "Башнефть",
+        "brand:wikidata": "Q809985",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:en": "Bashneft",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-003",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2069654,
+          56.8760347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/340171877",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18003",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3358278,
+          56.9034879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351395637",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпром",
+        "opening_hours": "24/7",
+        "ref": "292"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2811596,
+          56.8748315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/354191555",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Радиозавод",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "mobile": "+79127657198",
+        "phone": "+73412430588"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2872337,
+          56.8781974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/355404340",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2834761,
+          56.8763023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/356500165",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "owner": "ПАО \"Лукойл\"",
+        "ref": "18005",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1545703,
+          56.8930569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/356542659",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпром",
+        "name": "Газпром",
+        "ref": "296"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1889793,
+          56.8613687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/357315127",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-002",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2785203,
+          56.8496199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/357315129",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18002",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3010879,
+          56.8399155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/357315130",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-007",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2952863,
+          56.8565384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/357315131",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "brand:en": "Bashneft",
+        "brand:wikidata": "Q809985",
+        "brand:wikipedia": "en:Bashneft",
+        "cafe": "yes",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:en": "Bashneft",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-040",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3113515,
+          56.8403201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/359512927",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "АЗС № 111",
+        "operator": "Газпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.241771,
+          56.8724636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/360344160",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "owner": "ПАО \"Лукойл\"",
+        "ref": "18001",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2004008,
+          56.8171244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/372555043",
+      "properties": {
+        "amenity": "fuel",
+        "area:highway": "service",
+        "brand": "Газпром",
+        "operator": "Газпром",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2293382,
+          56.8928597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/394947533",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18070",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3071576,
+          56.8404855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/396805047",
+      "properties": {
+        "addr:city": "Ижевск",
+        "addr:housenumber": "1",
+        "addr:street": "Новоцентральная улица",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "operator": "Газпром",
+        "ref": "286",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1293004,
+          56.9447795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/400960370",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Petromax",
+        "name:ru": "Петромакс"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.196613,
+          56.8334819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/406188231",
+      "properties": {
+        "addr:city": "Ижевск",
+        "addr:housenumber": "16",
+        "addr:street": "улица 8 Марта",
+        "amenity": "fuel",
+        "fuel:octane_92": "yes",
+        "name": "Радиозавод",
+        "opening_hours": "24/7",
+        "phone": "+73412738068"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2398711,
+          56.8573631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/407848391",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.241626,
+          56.7853287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/482498801",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Legenda № 7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1750673,
+          56.7816542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/483720388",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18074",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1488192,
+          56.831159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/484169253",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "brand:en": "Bashneft",
+        "brand:wikidata": "Q809985",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:en": "Bashneft",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "operator:wikidata": "Q809985",
+        "operator:wikipedia": "ru:Башнефть",
+        "ref": "18-006",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1180942,
+          56.8428073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/484763388",
+      "properties": {
+        "addr:housenumber": "89",
+        "addr:street": "улица Баранова",
+        "amenity": "fuel",
+        "brand": "Газ-инвест",
+        "fuel:lpg": "yes",
+        "name": "АГЗС",
+        "operator": "Газ-инвест"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1219235,
+          56.8323205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/484766192",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "brand:en": "Tatneft",
+        "brand:ru": "Татнефть",
+        "brand:wikidata": "Q1616858",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС Центр\"",
+        "ref": "306"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1202025,
+          56.834566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523849533",
+      "properties": {
+        "addr:housenumber": "0/17",
+        "addr:postcode": "426030",
+        "addr:street": "Славянское шоссе",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18099",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.221814,
+          56.948026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/546436754",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "check_date": "2026-05-23",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18004",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2270874,
+          56.8828144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/547184175",
+      "properties": {
+        "addr:city": "Ижевск",
+        "addr:housenumber": "21А",
+        "addr:street": "Ботенёвский переулок",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "name": "Газпромнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.220334,
+          56.8322855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/547940351",
+      "properties": {
+        "addr:housenumber": "8А",
+        "addr:street": "улица Новоажимова",
+        "amenity": "fuel",
+        "name": "Legenda"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1740024,
+          56.831092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/552108609",
+      "properties": {
+        "addr:housenumber": "79А",
+        "addr:street": "Салютовская улица",
+        "amenity": "fuel",
+        "brand": "Газснаб",
+        "fuel:lpg": "yes",
+        "name": "Газснаб"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2601238,
+          56.8822199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/555752722",
+      "properties": {
+        "addr:city": "Ижевск",
+        "addr:housenumber": "2",
+        "addr:street": "улица Чапаева",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Газпром №294",
+        "operator": "Газпромнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2552404,
+          56.8487991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/620603520",
+      "properties": {
+        "addr:housenumber": "5А",
+        "addr:street": "улица Азина",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Газснаб"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1888074,
+          56.8263159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/624057910",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18105",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2288292,
+          56.8343437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/770015162",
+      "properties": {
+        "addr:city": "Ижевск",
+        "addr:housenumber": "3",
+        "addr:street": "улица Карла Либкнехта",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18101",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2023892,
+          56.8375486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/770015163",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "18098",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2043461,
+          56.8368388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/893727276",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2053756,
+          56.8047732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1022063321",
+      "properties": {
+        "addr:city": "Ижевск",
+        "addr:housenumber": "5А/3",
+        "addr:street": "Автозаводская улица",
+        "amenity": "fuel",
+        "name": "Пропан"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3095685,
+          56.8874701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1425208353",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "АГЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.2567441,
+          56.8707444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1448617468",
+      "properties": {
+        "amenity": "fuel",
+        "operator": "ООО\"Сельта\""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.3618579,
+          56.9075816
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3524 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/414196029",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Советский район",
+        "addr:street": "проспект Патриотов",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1197197,
+          51.6464827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/458718218",
+      "properties": {
+        "amenity": "fuel",
+        "addr:district": "Ленинский район",
+        "addr:street": "Электронный переулок",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1762098,
+          51.6634023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/483541927",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Калина-Ойл",
+        "addr:district": "Левобережный район",
+        "addr:street": "Просторная улица",
+        "addr:housenumber": "1А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2603114,
+          51.6218804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/559036584",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "Агнкс метан",
+        "name:en": "Methan cng",
+        "name:ru": "АГНКС Метан",
+        "addr:district": "Левобережный район",
+        "addr:street": "Балашовская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2192765,
+          51.6030694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/559726110",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Калина ойл",
+        "opening_hours": "24/7",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Дубровина",
+        "addr:housenumber": "26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.254468,
+          51.5864858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/559767756",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Корольковой",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2489443,
+          51.5950443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/582498089",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Донако",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Остужева",
+        "addr:housenumber": "52"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2809274,
+          51.6806017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/671182678",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Калина ойл",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Антонова-Овсеенко",
+        "addr:housenumber": "32"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1633547,
+          51.7262085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/836054402",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Shell",
+        "opening_hours": "24/7",
+        "addr:district": "Советский район",
+        "addr:street": "Острогожская улица",
+        "addr:housenumber": "103"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1780346,
+          51.6172039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/936899544",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Пит Стоп",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Ворошилова",
+        "addr:housenumber": "45А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1592197,
+          51.6464026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1027901481",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Донако",
+        "opening_hours": "24/7",
+        "operator": "Донако",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица 45-й Стрелковой Дивизии",
+        "addr:housenumber": "1Б"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2078365,
+          51.6919469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1156982220",
+      "properties": {
+        "addr:housenumber": "221Е",
+        "addr:postcode": "394019",
+        "addr:street": "улица 9 Января",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "Агнкс метан",
+        "name:ru": "АГНКС Метан",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпром трансгаз Москва\"",
+        "phone": "+7 (473) 2792006",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1278823,
+          51.675874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1372258946",
+      "properties": {
+        "amenity": "fuel",
+        "addr:district": "Левобережный район",
+        "addr:street": "1-я улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2358642,
+          51.6028938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1376590815",
+      "properties": {
+        "amenity": "fuel",
+        "name": "ТТК",
+        "addr:district": "Советский район",
+        "addr:street": "проспект Патриотов",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1232962,
+          51.6456102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1413096088",
+      "properties": {
+        "amenity": "fuel",
+        "name": "МВП",
+        "addr:district": "Центральный район",
+        "addr:street": "улица Урицкого",
+        "addr:housenumber": "4А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2135092,
+          51.6839557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1420782032",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "ГАЗС",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Антонова-Овсеенко",
+        "addr:housenumber": "31В"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1448482,
+          51.7157351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1432872377",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "Новгородская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1490784,
+          51.699329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1444550039",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "name": "ЭкстраГаз",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "Солнечная улица",
+        "addr:housenumber": "4А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1666695,
+          51.6800094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1519320340",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС-Запад\"",
+        "ref": "617",
+        "addr:district": "Советский район",
+        "addr:street": "улица Любы Шевцовой",
+        "addr:housenumber": "36А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1031161,
+          51.6590937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1534910701",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Донако",
+        "opening_hours": "24/7",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Героев Хасана",
+        "addr:housenumber": "1Б"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.270066,
+          51.6589264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1641514214",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Калина ойл",
+        "addr:district": "Советский район",
+        "addr:street": "проспект Патриотов",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1300771,
+          51.645511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1674577296",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "intransgaz@mail.ru",
+        "contact:instagram": "https://www.instagram.com/intransgas/",
+        "contact:phone": "+7 473 2349645;+7 800 2508877",
+        "contact:vk": "https://vk.com/intransgaz",
+        "contact:website": "http://intransgaz.ru/",
+        "fuel:lpg": "yes",
+        "name": "Интрансгаз",
+        "opening_hours": "24/7",
+        "operator": "ИП Косякин Геннадий Иванович",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Дубровина",
+        "addr:housenumber": "19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2541658,
+          51.6020527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1684808449",
+      "properties": {
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "contact:email": "intransgaz@mail.ru",
+        "contact:instagram": "https://www.instagram.com/intransgas/",
+        "contact:phone": "+7 473 2349645;+7 800 2508877",
+        "contact:vk": "https://vk.com/intransgaz",
+        "contact:website": "http://intransgaz.ru/",
+        "fuel:lpg": "yes",
+        "name": "Интрансгаз",
+        "opening_hours": "24/7",
+        "operator": "ИП Косякин Геннадий Иванович",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Ильюшина",
+        "addr:housenumber": "7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2921529,
+          51.6367798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1719173958",
+      "properties": {
+        "amenity": "fuel",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Ильюшина",
+        "addr:housenumber": "28"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2860223,
+          51.6301341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1762448663",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "name": "Cлавнефть",
+        "addr:district": "Ленинский район",
+        "addr:street": "Острогожская улица",
+        "addr:housenumber": "73Б"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1782735,
+          51.6234107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1817640292",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Газпром",
+        "addr:district": "Советский район",
+        "addr:street": "Р-298",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.0939102,
+          51.6491224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1823201295",
+      "properties": {
+        "alt_name": "АЗК Калина Ойл № 11",
+        "amenity": "fuel",
+        "name": "Калина Ойл",
+        "addr:district": "Советский район",
+        "addr:street": "улица 9 Января",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.088411,
+          51.6960227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1933840717",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "intransgaz@mail.ru",
+        "contact:instagram": "intransgas",
+        "contact:phone": "+7 473 2349645;+7 800 2508877",
+        "contact:vk": "intransgaz",
+        "contact:website": "http://intransgaz.ru/",
+        "fuel:lpg": "yes",
+        "fuel:octane": "no",
+        "name": "Интрансгаз",
+        "opening_hours": "24/7",
+        "operator": "ИП Фомин Евгений Андреевич",
+        "addr:district": "Советский район",
+        "addr:street": "улица 9 Января",
+        "addr:housenumber": "234Б"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1177036,
+          51.6819255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2112903477",
+      "properties": {
+        "addr:city": "Воронеж",
+        "addr:housenumber": "140А",
+        "addr:street": "улица Шишкова",
+        "amenity": "fuel",
+        "brand": "Юкон",
+        "contact:website": "http://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Башнефть",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Юкон",
+        "name:ru": "Юкон",
+        "opening_hours": "24/7",
+        "operator": "ООО ЮКОН",
+        "payment:fuel_cards": "yes",
+        "ref": "7",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.195478,
+          51.711553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2133439393",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Aris",
+        "name:en": "Aris",
+        "name:ru": "Арис",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Ильюшина",
+        "addr:housenumber": "10Г"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2940804,
+          51.6425395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2141077824",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "100",
+        "shop": "yes",
+        "addr:district": "Советский район",
+        "addr:street": "улица 9 Января",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.116422,
+          51.6804881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2141172594",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "was:amenity": "fuel",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "Новгородская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1487932,
+          51.6931635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2141173609",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "Ленинский проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2807,
+          51.7074167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2160888073",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Остужева",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2821918,
+          51.6805335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2163622547",
+      "properties": {
+        "amenity": "fuel",
+        "addr:district": "Центральный район",
+        "addr:street": "улица Дарвина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2217873,
+          51.7129758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2166466021",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "intransgaz@mail.ru",
+        "contact:phone": "+7 473 2349645;+7 800 2508877",
+        "contact:website": "http://intransgaz.ru/",
+        "fuel:lpg": "yes",
+        "name": "Интрансгаз",
+        "opening_hours": "24/7",
+        "payment:cash": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "payment:visa_debit": "yes",
+        "payment:visa_electron": "yes",
+        "addr:district": "Советский район",
+        "addr:street": "улица Героев Сибиряков",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1282628,
+          51.6636128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2195413379",
+      "properties": {
+        "amenity": "fuel",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Землячки",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2935013,
+          51.7168279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2246386956",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Дубровина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.252002,
+          51.5957315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2337909269",
+      "properties": {
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "payment:credit_cards": "no",
+        "addr:district": "Советский район",
+        "addr:street": "проспект Патриотов",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1120923,
+          51.6470056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2462474044",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Корольковой",
+        "addr:housenumber": "9А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2489009,
+          51.59439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2579003766",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Алмаз",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Антонова-Овсеенко",
+        "addr:housenumber": "8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1216656,
+          51.6868773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2666705723",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Интрансгаз",
+        "addr:district": "Советский район",
+        "addr:street": "улица Героев Сибиряков",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.130877,
+          51.6620217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2788586693",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Советский район",
+        "addr:street": "Холмистая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.115528,
+          51.6747851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3734077100",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица 9 Января",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1223768,
+          51.6856337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4268276519",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Teboil",
+        "brand:wikidata": "Q7692079",
+        "contact:phone": "+7 920 4371212",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Остужева",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2849636,
+          51.6810354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4271870020",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Teboil",
+        "contact:phone": "+7 930 0119734",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Корольковой",
+        "addr:housenumber": "11Г"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2490615,
+          51.5913083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4727807492",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "Планетная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.3039647,
+          51.7413703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5052642410",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Shell",
+        "name": "Shell",
+        "addr:district": "Левобережный район",
+        "addr:street": "переулок Отличников",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.261387,
+          51.6283874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5114484572",
+      "properties": {
+        "amenity": "fuel",
+        "contact:phone": "+7 930 4087448",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "addr:district": "Левобережный район",
+        "addr:street": "переулок Отличников",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.261167,
+          51.627405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5123675283",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Левобережный район",
+        "addr:street": "Просторная улица",
+        "addr:housenumber": "1Б"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2606856,
+          51.6213555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5288347212",
+      "properties": {
+        "amenity": "fuel",
+        "contact:phone": "+7 930 4085915",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "addr:district": "Центральный район",
+        "addr:street": "улица Рылеева",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2189144,
+          51.6942134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5490872983",
+      "properties": {
+        "addr:housenumber": "1Л",
+        "addr:street": "Холмистая улица",
+        "amenity": "fuel",
+        "contact:phone": "+7 930 4090232",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1200422,
+          51.6725958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5616549330",
+      "properties": {
+        "amenity": "fuel",
+        "name": "ЛТК",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Дубровина",
+        "addr:housenumber": "11А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2562506,
+          51.6066888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5744932666",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Адмирала Чурсина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.307675,
+          51.6391875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6328550607",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Автобытгаз",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Лебедева",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2327107,
+          51.6237222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6720424300",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпром",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "«Дон»",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.3012277,
+          51.6839911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7033773315",
+      "properties": {
+        "amenity": "fuel",
+        "contact:phone": "+7 920 2150238",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "Солнечная улица",
+        "addr:housenumber": "31Л"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1649627,
+          51.685703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8006896648",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "intransgaz@mail.ru",
+        "contact:instagram": "https://www.instagram.com/intransgas/",
+        "contact:phone": "+7 473 2349645;+7 800 2508877",
+        "contact:vk": "https://vk.com/intransgaz",
+        "contact:website": "http://intransgaz.ru/",
+        "name": "Интрансгаз",
+        "opening_hours": "24/7",
+        "operator": "ИП Косякин Геннадий Иванович",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Антонова-Овсеенко",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1446238,
+          51.7158249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8047786224",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпром нефть",
+        "name": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "Газпром нефть",
+        "shop": "no",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Ворошилова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1531017,
+          51.6440841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8171188017",
+      "properties": {
+        "amenity": "fuel",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "Московский проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1832765,
+          51.6872913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8237624762",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "intransgaz@mail.ru",
+        "contact:facebook": "https://www.facebook.com/intransgas",
+        "contact:instagram": "https://www.instagram.com/intransgas/",
+        "contact:phone": "+7 473 2349645;+7 800 2508877",
+        "contact:vk": "https://vk.com/intransgaz",
+        "contact:website": "http://intransgaz.ru/",
+        "name": "Интрансгаз",
+        "opening_hours": "24/7",
+        "operator": "ИП Косякин Геннадий Иванович",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Корольковой",
+        "addr:housenumber": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2489006,
+          51.5952467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8237624763",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "intransgaz@mail.ru",
+        "contact:facebook": "https://www.facebook.com/intransgas",
+        "contact:instagram": "https://www.instagram.com/intransgas/",
+        "contact:phone": "+7 473 2349645;+7 800 2508877",
+        "contact:vk": "https://vk.com/intransgaz",
+        "contact:website": "http://intransgaz.ru/",
+        "name": "Интрансгаз",
+        "opening_hours": "24/7",
+        "operator": "ИП Баутин Александр Владимирович",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Остужева",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2822626,
+          51.6805204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9287622435",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "brand:en": "Tatneft",
+        "brand:ru": "Татнефть",
+        "brand:wikidata": "Q1616858",
+        "brand:wikipedia": "en:Tatneft",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС-Запад\"",
+        "ref": "618",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "Ленинский проспект",
+        "addr:housenumber": "154А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2660348,
+          51.6857798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9452309326",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "brand:en": "Tatneft",
+        "brand:ru": "Татнефть",
+        "brand:wikidata": "Q1616858",
+        "brand:wikipedia": "en:Tatneft",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС-Запад\"",
+        "ref": "625",
+        "addr:district": "Советский район",
+        "addr:street": "улица 9 Января",
+        "addr:housenumber": "223А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1259739,
+          51.6808468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9875980686",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Flash",
+        "addr:district": "Левобережный район",
+        "addr:street": "Р-298",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.240738,
+          51.6232847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10160883622",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:email": "hotline@lukoil.com",
+        "contact:phone": "+7 800 1000911;+7 960 1311357",
+        "contact:website": "https://www.lukoil.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "owner": "ПАО \"Лукойл\"",
+        "ref": "36721",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Хользунова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1373595,
+          51.7031531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10247041432",
+      "properties": {
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "Ленинский проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2744586,
+          51.7024002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10601235791",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "brand:en": "Tatneft",
+        "brand:ru": "Татнефть",
+        "brand:wikidata": "Q1616858",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС-Запад\"",
+        "ref": "624",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Хользунова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1642171,
+          51.7016324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10997232511",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС-Запад\"",
+        "ref": "621",
+        "addr:district": "Советский район",
+        "addr:street": "Дорожная улица",
+        "addr:housenumber": "19А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.132985,
+          51.66154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11459377175",
+      "properties": {
+        "amenity": "fuel",
+        "contact:phone": "+7 920 2189011",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "проспект Труда",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.183453,
+          51.682078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11459377176",
+      "properties": {
+        "amenity": "fuel",
+        "contact:phone": "+7 930 4129055",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "addr:district": "Советский район",
+        "addr:street": "Острогожская улица",
+        "addr:housenumber": "148/3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1777128,
+          51.6150141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/37785445",
+      "properties": {
+        "alt_name": "АЗС ВТК №15",
+        "amenity": "fuel",
+        "brand": "ВТК",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "15",
+        "self_service": "no",
+        "short_name": "АЗК №15",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "Московский проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1784019,
+          51.7190673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/41673462",
+      "properties": {
+        "alt_name": "АЗС №36",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "36",
+        "shop": "yes",
+        "addr:district": "Левобережный район",
+        "addr:street": "переулок Отличников",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2622055,
+          51.6363664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/49772088",
+      "properties": {
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Донако",
+        "opening_hours": "24/7",
+        "operator": "Донако",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Димитрова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2898818,
+          51.6549246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/65375136",
+      "properties": {
+        "addr:housenumber": "302А",
+        "addr:street": "улица 9 Января",
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Донако",
+        "opening_hours": "24/7",
+        "ref": "5",
+        "source": "local_knowledge;knowledge",
+        "source:position": "bing",
+        "website": "http://donako.org/",
+        "addr:district": "Коминтерновский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1204434,
+          51.6843882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/69796059",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "opening_hours": "24/7",
+        "ref": "7",
+        "addr:district": "Советский район",
+        "addr:street": "Холмистая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1253022,
+          51.6676266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/69796071",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "compressed_air": "yes",
+        "contact:email": "hotline@lukoil.com",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://www.lukoil.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "36701",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Советский район",
+        "addr:street": "Холмистая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1265459,
+          51.6678472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/69996980",
+      "properties": {
+        "alt_name": "АЗС №26",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:cng": "yes",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "26",
+        "shop": "yes",
+        "smoking": "no",
+        "addr:district": "Советский район",
+        "addr:street": "улица Космонавтов",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.151252,
+          51.6622455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/85550471",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №11",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "11",
+        "short_name": "АЗК №11",
+        "addr:district": "Советский район",
+        "addr:street": "улица Машиностроителей",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1498585,
+          51.6650441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/91057814",
+      "properties": {
+        "addr:housenumber": "36Б",
+        "addr:street": "улица Любы Шевцовой",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1045419,
+          51.6602115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/104179879",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Калина-Ойл",
+        "shop": "yes",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "Беговая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1391307,
+          51.6966464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/104194721",
+      "properties": {
+        "alt_name": "Многотопливный автозаправочный комплекс №31",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "31",
+        "short_name": "МТАЗК №31",
+        "addr:district": "Советский район",
+        "addr:street": "Холмистая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1243511,
+          51.6690404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/104416974",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №19",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Воронежская топливная компания\"",
+        "ref": "19",
+        "short_name": "АЗК №19",
+        "addr:district": "Советский район",
+        "addr:street": "Пеше-Стрелецкая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1578109,
+          51.6631999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/117886433",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "addr:district": "Советский район",
+        "addr:street": "Острогожская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.176294,
+          51.6165035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/118520775",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Калина-Ойл",
+        "addr:district": "Советский район",
+        "addr:street": "улица Героев-Сибиряков",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1368482,
+          51.6480927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/127725595",
+      "properties": {
+        "addr:housenumber": "149А",
+        "addr:street": "улица Димитрова",
+        "amenity": "fuel",
+        "building": "roof",
+        "addr:district": "Левобережный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.3017132,
+          51.656695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/130629403",
+      "properties": {
+        "addr:housenumber": "277Б",
+        "addr:street": "улица 45-й Стрелковой Дивизии",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Донако",
+        "addr:district": "Коминтерновский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1288416,
+          51.6919089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/235645787",
+      "properties": {
+        "amenity": "fuel",
+        "building": "yes",
+        "contact:email": "intransgaz@mail.ru",
+        "contact:instagram": "https://www.instagram.com/intransgas/",
+        "contact:phone": "+7 473 2349645;+7 800 2508877",
+        "contact:vk": "https://vk.com/intransgaz",
+        "contact:website": "http://intransgaz.ru/",
+        "name": "Интрансгаз",
+        "opening_hours": "24/7",
+        "operator": "ИП Фомин Евгений Андреевич",
+        "addr:district": "Советский район",
+        "addr:street": "улица Героев Сибиряков",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1308766,
+          51.6619653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288739646",
+      "properties": {
+        "addr:housenumber": "1",
+        "addr:street": "улица Степана Разина",
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "contact:email": "office@vtk-vrn.ru",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "shop": "yes",
+        "source": "knowledge;local_knowledge",
+        "addr:district": "Центральный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2190459,
+          51.6694597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351079049",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "2",
+        "shop": "yes",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "Ленинский проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2764808,
+          51.7046698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351090943",
+      "properties": {
+        "alt_name": "АЗК №1",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "1",
+        "shop": "yes",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Врубеля",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.175695,
+          51.6197381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351095065",
+      "properties": {
+        "alt_name": "АЗС №20",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "20",
+        "shop": "yes",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Свердлова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1860056,
+          51.6777497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351113241",
+      "properties": {
+        "alt_name": "АЗС Роснефть №37",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "37",
+        "shop": "yes",
+        "addr:district": "Советский район",
+        "addr:street": "улица Героев Сибиряков",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1441128,
+          51.6442306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351118671",
+      "properties": {
+        "alt_name": "АЗС №66",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "66",
+        "shop": "yes",
+        "addr:district": "Советский район",
+        "addr:street": "Р-298",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.0948091,
+          51.6480974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351119856",
+      "properties": {
+        "alt_name": "АЗС №38",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "38",
+        "shop": "yes",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Димитрова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.3077931,
+          51.6475871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351124838",
+      "properties": {
+        "alt_name": "АЗС Роснефть №52",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "52",
+        "shop": "yes",
+        "addr:district": "Советский район",
+        "addr:street": "улица 9 Января",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1301955,
+          51.6803781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351127940",
+      "properties": {
+        "alt_name": "АЗС №54",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "54",
+        "shop": "yes",
+        "addr:district": "Левобережный район",
+        "addr:street": "Новосибирская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2464659,
+          51.5991621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351128553",
+      "properties": {
+        "alt_name": "АЗС №57",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "57",
+        "shop": "yes",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "Вокзальная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.205517,
+          51.6879265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351129788",
+      "properties": {
+        "alt_name": "АЗС Роснефть №63",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "63",
+        "shop": "yes",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица 45-й Стрелковой Дивизии",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.129592,
+          51.6931276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351132801",
+      "properties": {
+        "alt_name": "АЗС Роснефть №67",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:cng": "yes",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "67",
+        "shop": "yes",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "Московский проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1813805,
+          51.733166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351135872",
+      "properties": {
+        "alt_name": "АЗС №73",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "73",
+        "shop": "yes",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Землячки",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2898045,
+          51.704127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351139834",
+      "properties": {
+        "alt_name": "АЗС Роснефть №165",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "165",
+        "shop": "yes",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Антонова-Овсеенко",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1491113,
+          51.7180076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/351143067",
+      "properties": {
+        "alt_name": "АЗС №181",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:cng": "yes",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "network": "Воронежнефтепродукт",
+        "opening_hours": "24/7",
+        "operator": "АО \"Воронежнефтепродукт\"",
+        "ref": "181",
+        "shop": "yes",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Ильюшина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2959974,
+          51.6427689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362722412",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №6",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "6",
+        "short_name": "АЗК №6",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "Ленинский проспект",
+        "addr:housenumber": "126А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2564175,
+          51.6750775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362725597",
+      "properties": {
+        "alt_name": "Многотопливный автозаправочный комплекс №3",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "3",
+        "short_name": "МТАЗК №3",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Брусилова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.25505,
+          51.6632584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362727842",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС-Запад\"",
+        "ref": "620",
+        "addr:district": "Левобережный район",
+        "addr:street": "Волгоградская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2682136,
+          51.6466118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362731950",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №17",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "17",
+        "short_name": "АЗК №17",
+        "addr:district": "Левобережный район",
+        "addr:street": "переулок Отличников",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2622043,
+          51.6284865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362735646",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС-Запад\"",
+        "ref": "619",
+        "addr:district": "Левобережный район",
+        "addr:street": "Новосибирская улица",
+        "addr:housenumber": "2А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2356994,
+          51.6199783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362736797",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС-Запад\"",
+        "ref": "623",
+        "addr:district": "Левобережный район",
+        "addr:street": "Новосибирская улица",
+        "addr:housenumber": "13Д"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2382258,
+          51.6108182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362738148",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №13",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "13",
+        "short_name": "АЗК №13",
+        "addr:district": "Левобережный район",
+        "addr:street": "Ленинский проспект",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.229464,
+          51.6286575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362742606",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №27",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "27",
+        "short_name": "АЗК №27",
+        "addr:district": "Центральный район",
+        "addr:street": "набережная Максима Горького",
+        "addr:housenumber": "33А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.229867,
+          51.6948129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362747244",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №8",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "8",
+        "short_name": "АЗК №8",
+        "addr:district": "Центральный район",
+        "addr:street": "улица Красной Работницы",
+        "addr:housenumber": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2228284,
+          51.6897039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362757350",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №9",
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Воронежская топливная компания\"",
+        "ref": "9",
+        "short_name": "АЗК №9",
+        "addr:district": "Центральный район",
+        "addr:street": "Кольцовская улица",
+        "addr:housenumber": "24Б/1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2012519,
+          51.6753303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362775238",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №9",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "9",
+        "short_name": "АЗК №9",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Урицкого",
+        "addr:housenumber": "58А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2045117,
+          51.6831614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362776200",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Шишкова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1974345,
+          51.6979688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362777759",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №14",
+        "amenity": "fuel",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "14",
+        "short_name": "АЗК №14",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "Московский проспект",
+        "addr:housenumber": "13А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1828929,
+          51.6903032
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362780907",
+      "properties": {
+        "alt_name": "АЗС ВТК №25",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "25",
+        "short_name": "АЗК №25",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "бульвар Победы",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.181393,
+          51.7120965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362885721",
+      "properties": {
+        "alt_name": "АЗС ВТК №2",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "2",
+        "short_name": "МТАЗК №2",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Антонова-Овсеенко",
+        "addr:housenumber": "7А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1298987,
+          51.6952226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362888428",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №1",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "1",
+        "short_name": "АЗК №1",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица 45-й Стрелковой Дивизии",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1481639,
+          51.6933616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362906127",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС-Запад\"",
+        "ref": "616",
+        "addr:district": "Советский район",
+        "addr:street": "проспект Патриотов",
+        "addr:housenumber": "42"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.116889,
+          51.6474618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362919258",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №5",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Воронежская топливная компания\"",
+        "ref": "5",
+        "short_name": "АЗК №5",
+        "addr:district": "Советский район",
+        "addr:street": "улица Ворошилова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1769621,
+          51.655236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362949378",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №21",
+        "amenity": "fuel",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "21",
+        "short_name": "АЗК №21",
+        "addr:district": "Советский район",
+        "addr:street": "улица Пирогова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1578494,
+          51.6578805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362976171",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №26",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "26",
+        "short_name": "АЗК №26",
+        "addr:district": "Советский район",
+        "addr:street": "улица Свободы",
+        "addr:housenumber": "79Б"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.175635,
+          51.6653795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362977716",
+      "properties": {
+        "alt_name": "Автозаправочный комплекс №20",
+        "amenity": "fuel",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "ref": "20",
+        "short_name": "АЗК №20",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "улица Еремеева",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1661444,
+          51.669525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/362979110",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Татнефть",
+        "brand:en": "Tatneft",
+        "brand:ru": "Татнефть",
+        "brand:wikidata": "Q1616858",
+        "brand:wikipedia": "en:Tatneft",
+        "contact:phone": "+7 800 5555911",
+        "contact:website": "https://azs.tatneft.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Татнефть",
+        "name:en": "Tatneft",
+        "name:ru": "Татнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Татнефть-АЗС-Запад\"",
+        "ref": "622",
+        "addr:district": "Коминтерновский район",
+        "addr:street": "проспект Труда",
+        "addr:housenumber": "107"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1709417,
+          51.6763095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/363082558",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "payment:credit_cards": "yes",
+        "ref": "36724",
+        "toilets": "yes",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Остужева",
+        "addr:housenumber": "37"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2863238,
+          51.6808282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/363085096",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "compressed_air": "yes",
+        "contact:email": "hotline@lukoil.com",
+        "contact:phone": "+7 800 1000911;+7 903 4206669",
+        "contact:website": "https://www.lukoil.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "36718",
+        "toilets": "yes",
+        "addr:district": "Левобережный район",
+        "addr:street": "Ленинградская улица",
+        "addr:housenumber": "29В"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2493555,
+          51.6572831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/363092302",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "payment:credit_cards": "yes",
+        "ref": "36726",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Степана Солодовникова",
+        "addr:housenumber": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2062211,
+          51.6349125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/363108482",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:email": "hotline@lukoil.com",
+        "contact:phone": "+7 800 1000911;+7 989 8201393",
+        "contact:website": "https://www.lukoil.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "36727",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Грамши",
+        "addr:housenumber": "2Г"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1825097,
+          51.6331869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/363138547",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "compressed_air": "yes",
+        "contact:email": "hotline@lukoil.com",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://www.lukoil.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "payment:credit_cards": "yes",
+        "ref": "36704",
+        "shop": "yes",
+        "addr:district": "Советский район",
+        "addr:street": "улица Героев Сибиряков",
+        "addr:housenumber": "20А"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1349905,
+          51.6561647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/363867733",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "36714",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Ильюшина",
+        "addr:housenumber": "17"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2859136,
+          51.6273444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/546009410",
+      "properties": {
+        "addr:housenumber": "2Е",
+        "addr:street": "улица Остужева",
+        "amenity": "fuel",
+        "building": "roof",
+        "check_date": "2023-06-05",
+        "contact:phone": "+7 800 7757885",
+        "contact:website": "https://vtk-vrn.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ВТК",
+        "opening_hours": "24/7",
+        "operator": "ЗАО \"Воронежская топливная компания\"",
+        "self_service": "yes",
+        "addr:district": "Железнодорожный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.254557,
+          51.6876233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/546907329",
+      "properties": {
+        "amenity": "fuel",
+        "addr:district": "Советский район",
+        "addr:street": "Острогожская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1103003,
+          51.5598198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/560148452",
+      "properties": {
+        "addr:housenumber": "166Е/2",
+        "addr:street": "Острогожская улица",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "АГЗС",
+        "opening_hours": "24/7",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:maestro": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1288409,
+          51.5684577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/560284361",
+      "properties": {
+        "addr:housenumber": "150",
+        "addr:street": "Острогожская улица",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "opening_hours": "24/7",
+        "addr:district": "Советский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1771835,
+          51.6159216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/575861854",
+      "properties": {
+        "addr:housenumber": "88А",
+        "addr:street": "Новосибирская улица",
+        "amenity": "fuel",
+        "addr:district": "Левобережный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2358787,
+          51.5988856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/762171004",
+      "properties": {
+        "amenity": "fuel",
+        "building": "roof",
+        "name": "Flash",
+        "website": "https://flash.ru/",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Димитрова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2929365,
+          51.6548781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/800127940",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Калина ойл",
+        "opening_hours": "24/7",
+        "addr:district": "Левобережный район",
+        "addr:street": "улица Дубровина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.251164,
+          51.590873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/808039258",
+      "properties": {
+        "addr:city": "Воронеж",
+        "addr:housenumber": "6/1",
+        "addr:postcode": "394029",
+        "addr:street": "улица Кулибина",
+        "amenity": "fuel",
+        "name": "ИП Попов А.П.",
+        "addr:district": "Левобережный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2403688,
+          51.6315634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/949792472",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "name": "Газпромнефть",
+        "addr:district": "Железнодорожный район",
+        "addr:street": "улица Землячки",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2758336,
+          51.7024052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1056135945",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "name": "Газпромнефть",
+        "addr:district": "Не указан",
+        "addr:street": "А-134",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.1943427,
+          51.7728117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1301378266",
+      "properties": {
+        "addr:housenumber": "140Д",
+        "addr:street": "улица Димитрова",
+        "amenity": "fuel",
+        "contact:phone": "+7 930 0119684",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "addr:district": "Левобережный район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.2955993,
+          51.6518763
+        ]
+      }
+    }
+  ]
+}

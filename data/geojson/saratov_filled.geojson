@@ -1,0 +1,1019 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/358421362",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "64577",
+        "toilets": "yes",
+        "addr:district": "Волжский район",
+        "addr:street": "Прудовая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.06353,
+          51.567986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/430740629",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ПАО \"Саратовнефтепродукт\"",
+        "ref": "44",
+        "shop": "yes",
+        "addr:district": "Ленинский район",
+        "addr:street": "Московское шоссе",
+        "addr:housenumber": "10Б"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9327069,
+          51.5973513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/455896109",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "64571",
+        "addr:district": "Волжский район",
+        "addr:street": "Усть-Курдюмская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.1045055,
+          51.5811875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/807563132",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ПАО \"Саратовнефтепродукт\"",
+        "ref": "24",
+        "shop": "yes",
+        "addr:district": "Волжский район",
+        "addr:street": "Усть-Курдюмская улица",
+        "addr:housenumber": "33Ю"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.087625,
+          51.5770362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1343574381",
+      "properties": {
+        "amenity": "fuel",
+        "addr:district": "Ленинский район",
+        "addr:street": "проспект Строителей",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.96768,
+          51.6028068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2999068681",
+      "properties": {
+        "addr:housenumber": "2",
+        "addr:street": "площадь Советско-Чехословацкой дружбы",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "Газпром АГНКС-2",
+        "opening_hours": "24/7",
+        "operator": "Газпром",
+        "phone": "+7 (8452) 92-34-96",
+        "website": "https://gazprom-agnks.ru/",
+        "addr:district": "Заводской район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9293915,
+          51.4451813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3029731184",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Нико",
+        "addr:district": "Ленинский район",
+        "addr:street": "Московское шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9368064,
+          51.59566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3341155899",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Ленинский район",
+        "addr:street": "Московское шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9368075,
+          51.595664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3401287636",
+      "properties": {
+        "amenity": "fuel",
+        "name": "АК-2",
+        "source": "Bing",
+        "addr:district": "Ленинский район",
+        "addr:street": "Автокомбинатовская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9278032,
+          51.6061459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6425104006",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Торэко",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "addr:district": "Волжский район",
+        "addr:street": "Усть-Курдюмская улица",
+        "addr:housenumber": "2Ю"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0645231,
+          51.5648739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6919620385",
+      "properties": {
+        "addr:housenumber": "22",
+        "addr:street": "Магистральная улица",
+        "amenity": "fuel",
+        "name": "Газпром АГНКС-3",
+        "opening_hours": "24/7",
+        "operator": "Газпром",
+        "website": "https://gazprom-agnks.ru/",
+        "addr:district": "Ленинский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9231567,
+          51.6086349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12561361153",
+      "properties": {
+        "addr:city": "Саратов",
+        "addr:housenumber": "5",
+        "addr:street": "проспект Энтузиастов",
+        "amenity": "fuel",
+        "check_date": "2025-02-06",
+        "fuel:diesel": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Залив",
+        "opening_hours": "24/7",
+        "addr:district": "Заводской район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9523946,
+          51.5049212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13142579850",
+      "properties": {
+        "amenity": "fuel",
+        "check_date": "2025-09-08",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Социальная",
+        "opening_hours": "24/7",
+        "addr:district": "Кировский район",
+        "addr:street": "Дачная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0008373,
+          51.5502093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13459638049",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "addr:district": "Кировский район",
+        "addr:street": "Техническая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0239652,
+          51.5747634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/149214528",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Toreko",
+        "building": "yes",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Toreko",
+        "name:ru": "Торэко",
+        "opening_hours": "24/7",
+        "shop": "yes",
+        "addr:district": "Кировский район",
+        "addr:street": "улица Шехурдина",
+        "addr:housenumber": "2/4В"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0001955,
+          51.5665741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/170424874",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Тореко",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Тореко",
+        "opening_hours": "24/7",
+        "operator": "Тореко",
+        "shop": "yes",
+        "addr:district": "Волжский район",
+        "addr:street": "Усть-Курдюмское шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.1289578,
+          51.5931395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/250173058",
+      "properties": {
+        "amenity": "fuel",
+        "building": "yes",
+        "addr:district": "Заводской район",
+        "addr:street": "улица Лопатина Гора",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9719972,
+          51.5183655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/305089248",
+      "properties": {
+        "amenity": "fuel",
+        "name": "GP vympel",
+        "opening_hours": "24/7",
+        "source:geometry": "bing",
+        "source:geometry:date": "2012-06-06",
+        "surface": "asphalt",
+        "wheelchair": "no",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Шехурдина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9569484,
+          51.5914274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/306502046",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "64554",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Ленинский район",
+        "addr:street": "Московское шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.8839031,
+          51.6146377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/306502246",
+      "properties": {
+        "amenity": "fuel",
+        "fixme": "проверить существование",
+        "addr:district": "Ленинский район",
+        "addr:street": "Московское шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.8868242,
+          51.6147842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/306502259",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:cng": "yes",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "landuse": "commercial",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ПАО \"Саратовнефтепродукт\"",
+        "ref": "60",
+        "shop": "yes",
+        "source:geometry": "bing",
+        "source:geometry:date": "2012-06-06",
+        "addr:district": "Ленинский район",
+        "addr:street": "Песчано-Умётская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.8957316,
+          51.6110661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/307137021",
+      "properties": {
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "РусОЙл",
+        "source:geometry": "Bing 2012-06-06",
+        "addr:district": "Заводской район",
+        "addr:street": "Ново-Астраханское шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9083318,
+          51.4880239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/307137114",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ПАО \"Саратовнефтепродукт\"",
+        "ref": "115",
+        "shop": "yes",
+        "addr:district": "Заводской район",
+        "addr:street": "Большая Лесопарковая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.8703912,
+          51.4885204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/318776188",
+      "properties": {
+        "amenity": "fuel",
+        "landuse": "commercial",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Академика Антонова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9717235,
+          51.6025422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/393029452",
+      "properties": {
+        "amenity": "fuel",
+        "building": "yes",
+        "addr:district": "Волжский район",
+        "addr:street": "Вознесенская улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0494228,
+          51.5348556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/454081246",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "brand:wikipedia": "ru:Башнефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Башнефть",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "ref": "64-008",
+        "shop": "yes",
+        "toilets": "yes",
+        "addr:district": "Ленинский район",
+        "addr:street": "Московское шоссе",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9095226,
+          51.6074486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/454538383",
+      "properties": {
+        "addr:city": "Саратов",
+        "addr:housenumber": "35/1А",
+        "addr:street": "Московское шоссе",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Торэко",
+        "addr:district": "Ленинский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9192659,
+          51.6012093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457963522",
+      "properties": {
+        "addr:housenumber": "10",
+        "addr:street": "Московское шоссе",
+        "amenity": "fuel",
+        "landuse": "retail",
+        "name": "Торэко",
+        "phone": "+7 (8452) 383475",
+        "website": "http://toreko.com/",
+        "addr:district": "Ленинский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.937295,
+          51.5953382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/480064193",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "landuse": "commercial",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "64573",
+        "shop": "yes",
+        "toilets": "yes",
+        "website": "https://www.lukoil.ru/",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Панфилова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9483302,
+          51.5915737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/480064198",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "landuse": "commercial",
+        "name": "АГЗС Автогаз",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Панфилова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9469004,
+          51.5918508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/484181140",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Авангард",
+        "addr:district": "Кировский район",
+        "addr:street": "Техническая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.024786,
+          51.5745535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/528329029",
+      "properties": {
+        "addr:housenumber": "25Ю",
+        "addr:street": "Большая Горная улица",
+        "amenity": "fuel",
+        "area:highway": "service",
+        "brand": "Лукойл",
+        "check_date": "2025-09-11",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "landuse": "commercial",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "payment:cash": "yes",
+        "ref": "64576",
+        "surface": "asphalt",
+        "addr:district": "Волжский район"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0593966,
+          51.5313621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/550397831",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "landuse": "commercial",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ПАО \"Саратовнефтепродукт\"",
+        "ref": "62",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Шехурдина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9844061,
+          51.5791384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/550397833",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "brand:en": "Bashneft",
+        "brand:ru": "Башнефть",
+        "brand:wikidata": "Q809985",
+        "brand:wikipedia": "en:Bashneft",
+        "contact:phone": "+7 800 7757588;+7 800 7757599",
+        "contact:website": "https://www.bashneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "landuse": "commercial",
+        "name": "Башнефть",
+        "name:en": "Bashneft",
+        "name:ru": "Башнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Башнефть-Розница\"",
+        "ref": "64-005",
+        "toilets": "yes",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Шехурдина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.982545,
+          51.5798289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/550920726",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "landuse": "commercial",
+        "source": "bing",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Шехурдина",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.996096,
+          51.5697534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/668134265",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ПАО \"Саратовнефтепродукт\"",
+        "ref": "46",
+        "shop": "yes",
+        "addr:district": "Ленинский район",
+        "addr:street": "Буровая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9043737,
+          51.6019153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/699084405",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "landuse": "commercial",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ПАО \"Саратовнефтепродукт\"",
+        "ref": "40",
+        "addr:district": "Кировский район",
+        "addr:street": "улица Рахова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0244235,
+          51.5492723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/700291588",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "landuse": "commercial",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ПАО \"Саратовнефтепродукт\"",
+        "ref": "38",
+        "shop": "yes",
+        "addr:district": "Кировский район",
+        "addr:street": "Большая Садовая улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0194681,
+          51.5516828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/715006609",
+      "properties": {
+        "amenity": "fuel",
+        "building": "roof",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Академика Антонова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9966717,
+          51.6022436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1447760227",
+      "properties": {
+        "amenity": "fuel",
+        "check_date": "2025-09-11",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "landuse": "commercial",
+        "name": "GP vympel",
+        "type": "multipolygon",
+        "addr:district": "Кировский район",
+        "addr:street": "Тракторная улица",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.0005338,
+          51.5551989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456471930",
+      "properties": {
+        "amenity": "fuel",
+        "addr:district": "Ленинский район",
+        "addr:street": "улица Академика Антонова",
+        "addr:housenumber": "-"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.9966397,
+          51.6022974
+        ]
+      }
+    }
+  ]
+}

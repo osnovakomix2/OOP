@@ -1,0 +1,4921 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/290710221",
+      "properties": {
+        "addr:housenumber": "2Г",
+        "addr:street": "улица Глинки",
+        "amenity": "fuel",
+        "brand": "Терминалнефтегаз",
+        "fuel:lpg": "yes",
+        "name": "АГЗС Терминалнефтегаз"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0618986,
+          56.0249037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/346244725",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Регион24",
+        "self_service": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7226936,
+          56.0596569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/426835726",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9984551,
+          55.9927579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/426835731",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Олмал",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Олмал",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9779778,
+          55.988586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/430034682",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8677922,
+          56.0210069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/433985480",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "351"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0335487,
+          56.0073005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1727221690",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "source": "Bing",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8822343,
+          56.0448248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1778045072",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.864011,
+          56.0414282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1852680685",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.854263,
+          55.9806395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854158959",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "КНП",
+        "compressed_air": "no",
+        "fixme": "на панорамах+аэрофото 2024 заправки нет. Существует ли?",
+        "name": "КНП"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9266576,
+          56.0344556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854158961",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Терминалнефтегаз",
+        "fuel:lpg": "yes",
+        "name": "Терминалнефтегаз"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8513071,
+          56.0399318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854158964",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Терминалнефтегаз",
+        "name": "Терминалнефтегаз"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7612871,
+          56.0496309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854158989",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Терминалнефтегаз",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Терминалнефтегаз",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9080134,
+          55.9844987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854158998",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "352"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0243379,
+          56.0229751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1854159000",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "name": "25 часов"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7831258,
+          56.0414678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1867052766",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ОПТИ",
+        "name:en": "Opti",
+        "name:ru": "ОПТИ",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8289506,
+          56.0298289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2113157900",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Терминалнефтегаз",
+        "compressed_air": "no",
+        "name": "Терминалнефтегаз"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9876406,
+          56.0693455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2176631222",
+      "properties": {
+        "addr:housenumber": "35/3",
+        "addr:street": "Северное шоссе",
+        "amenity": "fuel",
+        "brand": "Нефтеком",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Нефтеком"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8914623,
+          56.0644295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2176631227",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Мидас",
+        "name": "Мидас",
+        "opening_hours": "PH,Mo-Su 00:00-24:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7636281,
+          56.0399146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2335105160",
+      "properties": {
+        "amenity": "fuel",
+        "name": "КНП",
+        "operator": "ОАО КНП"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0618213,
+          56.0256822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2522812473",
+      "properties": {
+        "amenity": "fuel",
+        "name": "ЕвроОйл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8650238,
+          56.0456307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2791966983",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Аркадия"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9500793,
+          56.0761696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3129280566",
+      "properties": {
+        "addr:housenumber": "51А/3",
+        "addr:street": "проспект Металлургов",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Ачинск нефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9528116,
+          56.0491132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3130599592",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Регион24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9115596,
+          56.1092748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3130599594",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Техно-союз"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9238696,
+          56.1091919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3130599595",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Регион24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9244245,
+          56.1096921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3369589494",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Регион24",
+        "opening_hours": "24/7",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9540502,
+          56.0652139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3517119633",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Стандарт"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9104798,
+          56.0324912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3597754001",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Красноярсккрайгаз"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.024935,
+          56.0224963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3632488587",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9528289,
+          55.9708749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3699480139",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Сольвент",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Сольвент",
+        "opening_hours": "PH,Mo-Su 12:00-24:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.1103887,
+          56.0223265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5116381722",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Регион24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9137058,
+          56.100403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5321393638",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Регион24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0122577,
+          56.0811197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6433448941",
+      "properties": {
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Нефтеком",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9389908,
+          56.0595643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7051113824",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Столица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9515526,
+          56.002951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9209967054",
+      "properties": {
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Нефтеком",
+        "opening_hours": "24/7",
+        "self_service": "no",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.883936,
+          56.055244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9960748720",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Опти",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0242631,
+          55.9883308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12003607169",
+      "properties": {
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "fixme": "Перепроверить доступность fuel:octane_80, маппил по яндекс панорамам, там на табличке есть 80, однако нет цены. С учетом того что 80 встречается редко, есть все основания предполагать что табличка устарела",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "AutoБавария"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8916595,
+          55.9854358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13832916847",
+      "properties": {
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "fuel:octane_95": "yes",
+        "name": "АЗС Автомат",
+        "opening_hours": "24/7",
+        "self_service": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8904588,
+          55.9753735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/59536787",
+      "properties": {
+        "addr:housenumber": "67Г",
+        "addr:street": "Свердловская улица",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "не помешал бы ref:source\u003d",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "366"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8373448,
+          55.9778109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/59536806",
+      "properties": {
+        "addr:housenumber": "65Г",
+        "addr:street": "Свердловская улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "не помешал бы ref:source\u003d",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "348"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.836961,
+          55.9788983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/60262961",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "yes",
+        "building:levels": "1",
+        "check_date": "2024-12-29",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.811452,
+          56.0120908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/61025671",
+      "properties": {
+        "addr:housenumber": "48А",
+        "addr:street": "Свободный проспект",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "location": "surface",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7958043,
+          56.0200103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/96351534",
+      "properties": {
+        "addr:housenumber": "2/4",
+        "addr:postcode": "660093",
+        "addr:street": "улица Академика Вавилова",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_95": "yes",
+        "name": "АГЗС Терминалнефтегаз",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9132571,
+          55.9946413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/108686743",
+      "properties": {
+        "addr:housenumber": "26А",
+        "addr:postcode": "660130",
+        "addr:street": "улица Елены Стасовой",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "shop": "supermarket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7555108,
+          56.0242271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/109737150",
+      "properties": {
+        "addr:housenumber": "3Г",
+        "addr:postcode": "660055",
+        "addr:street": "проспект Металлургов",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "25 часов",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9726985,
+          56.0617501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/123934908",
+      "properties": {
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Столица",
+        "payment:cards": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8392726,
+          56.0126767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/123934911",
+      "properties": {
+        "addr:housenumber": "49Д",
+        "addr:street": "улица Республики",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.841062,
+          56.0160361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/132311081",
+      "properties": {
+        "addr:housenumber": "111",
+        "addr:street": "улица Маерчака",
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Опти",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8334745,
+          56.0480334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/132311082",
+      "properties": {
+        "addr:housenumber": "103/1",
+        "addr:street": "улица Маерчака",
+        "amenity": "fuel",
+        "brand": "Benzo",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Benzo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8361048,
+          56.0433166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/162681857",
+      "properties": {
+        "addr:housenumber": "111А",
+        "addr:street": "улица Маерчака",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "name": "КНП"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8318375,
+          56.0479036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172730142",
+      "properties": {
+        "addr:housenumber": "65А с5",
+        "addr:street": "Брянская улица",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Регион24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8601212,
+          56.0194951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/173406060",
+      "properties": {
+        "addr:housenumber": "271Г",
+        "addr:postcode": "660025",
+        "addr:street": "Семафорная улица",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9253575,
+          55.9933056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/173416670",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9204363,
+          55.9879575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/173423530",
+      "properties": {
+        "addr:housenumber": "105И",
+        "addr:street": "улица 60 лет Октября",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:lpg": "yes",
+        "name": "Терминалнефтегаз",
+        "operator": "Терминалнефтегаз"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8958036,
+          55.982821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/173456586",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "source": "Яндекс Панорамы"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9102342,
+          55.9979285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/175546020",
+      "properties": {
+        "addr:housenumber": "5",
+        "addr:street": "Сибирский переулок",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "не помешало бы source:ref\u003d",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "355"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9530913,
+          56.0145563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/177078025",
+      "properties": {
+        "addr:housenumber": "2",
+        "addr:street": "Октябрьская улица",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "office",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "КНП",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9205976,
+          56.0349525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/194859137",
+      "properties": {
+        "amenity": "fuel",
+        "name": "КНП"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0444992,
+          56.0023068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/199433044",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9538945,
+          55.9855656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/199498649",
+      "properties": {
+        "addr:housenumber": "75А/5",
+        "addr:street": "улица Мичурина",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "opening_hours": "24/7",
+        "roof:shape": "flat",
+        "toilets": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9763951,
+          55.9869851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/202996023",
+      "properties": {
+        "addr:housenumber": "40",
+        "addr:street": "улица Партизана Железняка",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Ачинск нефть",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9243393,
+          56.0346958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/204773238",
+      "properties": {
+        "addr:housenumber": "1",
+        "addr:street": "Караульная улица",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "yes",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "PH,Mo-Su 00:00-24:00",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8565167,
+          56.0413205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/205673365",
+      "properties": {
+        "addr:housenumber": "43Ж",
+        "addr:street": "улица Калинина",
+        "amenity": "fuel",
+        "brand": "СибОйл",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "layer": "1",
+        "name": "СибОйл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8070025,
+          56.0318395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/216570328",
+      "properties": {
+        "addr:housenumber": "18",
+        "addr:street": "улица Шахтёров",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:lpg": "yes",
+        "name": "Терминалнефтегаз",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8917592,
+          56.0326892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/222587856",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "building": "yes",
+        "compressed_air": "no",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "name": "Опти",
+        "opening_hours": "24/7",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.1015287,
+          56.0234227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/237792331",
+      "properties": {
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "name:ru": "25 часов",
+        "ref": "37"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0117035,
+          56.0223835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/243745723",
+      "properties": {
+        "addr:housenumber": "2",
+        "addr:street": "улица 9 Мая",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "yes",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "PH,Mo-Su 00:00-24:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9367209,
+          56.0707283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/245448703",
+      "properties": {
+        "amenity": "fuel",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Стандарт 24",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7783653,
+          56.0440235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/254294669",
+      "properties": {
+        "addr:housenumber": "4Г",
+        "addr:street": "улица 9 Мая",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "yes",
+        "building:levels": "1",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "217",
+        "roof:shape": "flat",
+        "self_service": "no",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9321914,
+          56.06867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274211407",
+      "properties": {
+        "addr:housenumber": "57Г",
+        "addr:street": "Рейдовая улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "220"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0219436,
+          56.0443886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274224643",
+      "properties": {
+        "addr:housenumber": "7Д",
+        "addr:street": "Одесская улица",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0252617,
+          56.0615822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274714217",
+      "properties": {
+        "addr:housenumber": "12А",
+        "addr:street": "Джамбульская улица",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.984429,
+          56.0653359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274717011",
+      "properties": {
+        "addr:housenumber": "1",
+        "addr:street": "улица Пограничников",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0326946,
+          56.0904079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274717021",
+      "properties": {
+        "addr:housenumber": "5/3",
+        "addr:street": "улица Пограничников",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"РН-Красноярскнефтепродукт\"",
+        "ref": "16",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0740409,
+          56.1054933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274730372",
+      "properties": {
+        "addr:housenumber": "10",
+        "addr:street": "Енисейский тракт",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "КНП",
+        "source": "Bing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9370126,
+          56.0864911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274730395",
+      "properties": {
+        "addr:housenumber": "9А",
+        "addr:street": "Северное шоссе",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "343",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9361152,
+          56.0806916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274733920",
+      "properties": {
+        "addr:housenumber": "17Ж",
+        "addr:street": "Северное шоссе",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Ачинск Нефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9219025,
+          56.0751525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274738071",
+      "properties": {
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9018258,
+          56.0677312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274760606",
+      "properties": {
+        "addr:housenumber": "79/2",
+        "addr:street": "улица Калинина",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7729093,
+          56.0453849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274910964",
+      "properties": {
+        "addr:housenumber": "6Г",
+        "addr:street": "2-я Брянская улица",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "2",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8413712,
+          56.0386855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/305680087",
+      "properties": {
+        "access": "private",
+        "amenity": "fuel",
+        "building": "retail",
+        "source": "Bing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8848117,
+          56.0382008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/321444156",
+      "properties": {
+        "addr:housenumber": "25А",
+        "addr:street": "улица Шахтёров",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "building": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "source:ref\u003d?",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "481"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.890456,
+          56.035415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/322424243",
+      "properties": {
+        "addr:housenumber": "72",
+        "addr:street": "улица Молокова",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8933726,
+          56.0360249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/331010942",
+      "properties": {
+        "addr:housenumber": "20/1",
+        "addr:street": "2-я Брянская улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "215",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8542555,
+          56.0403019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/375255072",
+      "properties": {
+        "addr:housenumber": "54",
+        "addr:street": "улица Маерчака",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "yes",
+        "building:levels": "1",
+        "check_date": "2025-02-23",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8320079,
+          56.0338769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/377977402",
+      "properties": {
+        "addr:housenumber": "17Г",
+        "addr:street": "улица 9 Мая",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "yes",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "203",
+        "self_service": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9405835,
+          56.0711486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/402477375",
+      "properties": {
+        "addr:housenumber": "98",
+        "addr:postcode": "660054",
+        "addr:street": "Свердловская улица",
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Висмут"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.773394,
+          55.9712141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/406522263",
+      "properties": {
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Ачинск Нефть",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9184814,
+          56.0472751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/422946586",
+      "properties": {
+        "addr:housenumber": "44Г",
+        "addr:street": "Краснодарская улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "202",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9408696,
+          56.0559807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/457367553",
+      "properties": {
+        "addr:housenumber": "471А",
+        "addr:street": "Семафорная улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "357"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9780162,
+          56.0049285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/523000119",
+      "properties": {
+        "amenity": "fuel",
+        "area:highway": "service",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "210",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7658575,
+          56.027187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/526167683",
+      "properties": {
+        "amenity": "fuel",
+        "area:highway": "service",
+        "brand": "25 часов",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7887727,
+          56.0221291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/632648396",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "216",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9340699,
+          56.0795044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/633635925",
+      "properties": {
+        "addr:housenumber": "8Г",
+        "addr:street": "улица Гайдашовка",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "205",
+        "self_service": "no",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9527001,
+          56.067099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/757237402",
+      "properties": {
+        "addr:housenumber": "65",
+        "addr:street": "Волжская улица",
+        "amenity": "fuel",
+        "building": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9947056,
+          55.992185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/866762360",
+      "properties": {
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0328453,
+          56.0915945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/968889868",
+      "properties": {
+        "amenity": "fuel",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "internet_access": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0638883,
+          56.0232544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1039808237",
+      "properties": {
+        "addr:housenumber": "30Г",
+        "addr:street": "улица Мичурина",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "building": "retail",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "201"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9716169,
+          55.9959604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1180662852",
+      "properties": {
+        "addr:housenumber": "25Д",
+        "addr:street": "Северное шоссе",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "building": "yes",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"РН-Красноярскнефтепродукт\"",
+        "ref": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.91082,
+          56.0715529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1249660199",
+      "properties": {
+        "addr:city": "Красноярск",
+        "addr:housenumber": "74",
+        "addr:postcode": "660131",
+        "addr:street": "Ястынская улица",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "building": "retail",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"РН-Красноярскнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "6",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9813254,
+          56.0717329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1250874617",
+      "properties": {
+        "addr:housenumber": "36А/1",
+        "addr:street": "Затонская улица",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "en:Gazprom Neft",
+        "building": "retail",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "344"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9316027,
+          55.9846502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1253338395",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "building": "retail",
+        "compressed_air": "no",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Опти",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7879086,
+          56.0247368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1254715517",
+      "properties": {
+        "addr:housenumber": "1А",
+        "addr:street": "улица Академика Павлова",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.970468,
+          55.9994712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1254972198",
+      "properties": {
+        "addr:housenumber": "11Д",
+        "addr:postcode": "660025",
+        "addr:street": "Затонская улица",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "operator": "ОАО Красноярскнефтепродукт"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.926063,
+          55.9948052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1255370334",
+      "properties": {
+        "addr:housenumber": "77",
+        "addr:street": "Свободный проспект",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "changing_table": "no",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "365",
+        "roof:levels": "1",
+        "roof:shape": "flat",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7842469,
+          56.0125174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1255702397",
+      "properties": {
+        "addr:housenumber": "17Д",
+        "addr:street": "Свердловская улица",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8637746,
+          55.9812757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1255721532",
+      "properties": {
+        "addr:housenumber": "280/1",
+        "addr:street": "Брянская улица",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "yes",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8345748,
+          56.0338471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1273033483",
+      "properties": {
+        "addr:housenumber": "185",
+        "addr:street": "улица 9 Мая",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "check_date": "2024-12-11",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "self_service": "no",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8942145,
+          56.0478393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1273896214",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "346"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8494479,
+          56.0220609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1284425429",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0324148,
+          56.0090201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1294910284",
+      "properties": {
+        "addr:housenumber": "44Б",
+        "addr:postcode": "660028",
+        "addr:street": "Свободный проспект",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "check_date": "2026-03-31",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazprom Neft",
+        "name:ru": "Газпром Нефть",
+        "opening_hours": "24/7",
+        "roof:colour": "#a3a5a0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8033779,
+          56.0237056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1305288779",
+      "properties": {
+        "addr:housenumber": "2А/1",
+        "addr:street": "улица Авиаторов",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "source:ref\u003d?",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "204",
+        "shop": "convenience"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9285697,
+          56.0412135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1307792757",
+      "properties": {
+        "addr:housenumber": "4",
+        "addr:street": "Брянская улица",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "yes",
+        "check_date": "2025-05-07",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "PH,Mo-Su 00:05-23:45",
+        "operator": "Лукойл",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8751246,
+          56.0203863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1324181027",
+      "properties": {
+        "addr:housenumber": "90Г",
+        "addr:street": "улица Калинина",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7717715,
+          56.0475089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1337729888",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8781733,
+          56.0621193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560841",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "source": "Яндекс Панорамы"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9510738,
+          56.0127616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560842",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fixme": "не помешал бы тег source:ref\u003d",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "345"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.959316,
+          56.0133373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560847",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "25 часов"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9648331,
+          56.0111723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560848",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "check_date": "2024-12-22",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "source": "Яндекс Панорамы"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9234334,
+          56.0011352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560849",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "363",
+        "self_service": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8768903,
+          55.9840652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560850",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "КНП",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8596916,
+          55.9800543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560853",
+      "properties": {
+        "addr:housenumber": "15Г",
+        "addr:postcode": "660074",
+        "addr:street": "улица Академика Киренского",
+        "amenity": "fuel",
+        "building": "retail",
+        "check_date": "2024-12-29",
+        "compressed_air": "no",
+        "email": "25h@gloster.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "name:en": "25 hours",
+        "name:ru": "25 часов",
+        "opening_hours": "24/7",
+        "phone": "+73912402346",
+        "website": "https://vk.com/25chasov_krsk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7932366,
+          55.996811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560854",
+      "properties": {
+        "addr:housenumber": "140",
+        "addr:street": "улица Бограда",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8340228,
+          56.0061911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560856",
+      "properties": {
+        "addr:housenumber": "55",
+        "addr:street": "Взлётная улица",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "check_date": "2026-03-05",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazprom Neft",
+        "name:ru": "Газпром Нефть",
+        "opening_hours": "24/7",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8919199,
+          56.0331616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341560858",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "НТС",
+        "building": "retail",
+        "compressed_air": "fixme",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "НТС",
+        "wheelchair": "fixme"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8918647,
+          56.0375179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341850317",
+      "properties": {
+        "addr:housenumber": "49",
+        "addr:street": "улица Партизана Железняка",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9367415,
+          56.0395023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341850320",
+      "properties": {
+        "addr:city": "Красноярск",
+        "addr:housenumber": "48",
+        "addr:postcode": "660133",
+        "addr:street": "улица Партизана Железняка",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.935653,
+          56.0402713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341850322",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9283267,
+          56.0352458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341850324",
+      "properties": {
+        "addr:housenumber": "1А",
+        "addr:street": "Дудинская улица",
+        "amenity": "fuel",
+        "brand": "Регион 24",
+        "building": "retail",
+        "check_date": "2025-05-07",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Регион 24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9030768,
+          56.0256283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1360670092",
+      "properties": {
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Сибойл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9897629,
+          55.9900376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1361127508",
+      "properties": {
+        "addr:housenumber": "59",
+        "addr:street": "улица Пограничников",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0092445,
+          56.0799806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1367610385",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "retail",
+        "check_date": "2024-12-29",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8130338,
+          56.0113223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383299031",
+      "properties": {
+        "addr:housenumber": "50",
+        "addr:street": "улица Пограничников",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "25 часов"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0017873,
+          56.0774737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383299033",
+      "properties": {
+        "addr:housenumber": "82Г",
+        "addr:street": "улица Березина",
+        "amenity": "fuel",
+        "building": "retail",
+        "building:levels": "1",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Сольвент"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8842204,
+          56.0312033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383299035",
+      "properties": {
+        "addr:housenumber": "3",
+        "addr:street": "Северное шоссе",
+        "amenity": "fuel",
+        "brand": "Фортуна плюс",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Фортуна плюс"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9764242,
+          56.0732198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383299039",
+      "properties": {
+        "addr:housenumber": "1Г/3",
+        "addr:street": "проспект Металлургов",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "changing_table": "no",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9906457,
+          56.0693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383299040",
+      "properties": {
+        "addr:housenumber": "121",
+        "addr:street": "улица Пограничников",
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "building:levels": "1",
+        "changing_table": "no",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов",
+        "opening_hours": "24/7",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9918476,
+          56.0695585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383503612",
+      "properties": {
+        "addr:housenumber": "171Г",
+        "addr:street": "улица 60 лет Октября",
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Газпромнефть - Центр\"",
+        "ref": "209"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9273192,
+          55.9893602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383503614",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "25 часов"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9216475,
+          55.9874151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383503620",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9486164,
+          55.9827525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383503622",
+      "properties": {
+        "addr:housenumber": "3 с1",
+        "addr:street": "Новая улица",
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Сибнефть",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9738397,
+          55.9882107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383730671",
+      "properties": {
+        "addr:housenumber": "14",
+        "addr:street": "улица 26 Бакинских Комиссаров",
+        "amenity": "fuel",
+        "brand": "ОПТИ",
+        "brand:wikidata": "Q109356512",
+        "building": "retail",
+        "building:levels": "1",
+        "contact:email": "opti-info@yandex.ru",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://www.azs-opti.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Опти",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0224398,
+          56.0311176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383730675",
+      "properties": {
+        "addr:housenumber": "13/2",
+        "addr:street": "улица 26 Бакинских Комиссаров",
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "РСН"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0241861,
+          56.0297628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383730678",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "25 часов",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "25 часов"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0332447,
+          56.0193126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383730679",
+      "properties": {
+        "addr:housenumber": "57А/1",
+        "addr:street": "улица Айвазовского",
+        "amenity": "fuel",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Позитив"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0407355,
+          56.0217253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383799190",
+      "properties": {
+        "amenity": "fuel",
+        "building": "retail",
+        "check_date": "2024",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Октан Маркет"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.769131,
+          55.9879112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383799191",
+      "properties": {
+        "addr:housenumber": "65Г",
+        "addr:street": "улица Елены Стасовой",
+        "amenity": "fuel",
+        "brand": "КНП",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "КНП"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7269725,
+          56.0195121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1383799195",
+      "properties": {
+        "addr:housenumber": "116",
+        "addr:postcode": "660054",
+        "addr:street": "Туристская улица",
+        "amenity": "fuel",
+        "building": "retail",
+        "compressed_air": "no",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Регион24",
+        "opening_hours": "24/7",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7343263,
+          55.9678403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1452390143",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8378312,
+          56.015186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1540935056",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8968353,
+          55.983081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1540935058",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8961317,
+          55.9828055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1540935061",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9082241,
+          55.9846241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541422623",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0641717,
+          56.0232924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1542819509",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0243449,
+          56.0228399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1542819519",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0247156,
+          56.0316479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1542880102",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9589215,
+          56.0670592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543147914",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9386347,
+          56.0594379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543193910",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9365456,
+          56.0395392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1543244248",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.722641,
+          56.0596257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020330",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7547675,
+          56.0312159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544020409",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7636015,
+          56.0399982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1545104936",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9740335,
+          55.9881843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1545987595",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0337156,
+          56.0073572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546077962",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0242779,
+          55.988468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546319673",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.989727,
+          55.9900955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546319791",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9765893,
+          55.9870326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546661217",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9984912,
+          55.9927105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546661230",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9776827,
+          56.0048414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546661335",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9591958,
+          56.0132419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547041673",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9403547,
+          56.0711843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547138542",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9528503,
+          56.0490748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404803",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9104351,
+          56.0714631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404857",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.891225,
+          56.0645291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404869",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8840016,
+          56.0552814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404887",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8567555,
+          56.041227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404889",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8539142,
+          56.0402838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547404907",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.841306,
+          56.0388488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547436889",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9013208,
+          56.0678286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547500394",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8843136,
+          56.0311382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547683987",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9327377,
+          56.0385869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547708384",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9184296,
+          56.0472147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547764795",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9764083,
+          56.0731652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547764796",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9809736,
+          56.0718337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547909755",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9323639,
+          56.0688108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1547909760",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9370719,
+          56.070656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548071536",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8916717,
+          56.032273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548071538",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8916954,
+          56.0331851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548071619",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9028918,
+          56.0256783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548356529",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9876658,
+          56.0693464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548356534",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9907139,
+          56.0693211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548356555",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9725356,
+          56.0618424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548520614",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0120919,
+          56.0811116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1548520669",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0323563,
+          56.0905449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549275072",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8600838,
+          56.0196676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549275073",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8680366,
+          56.0210701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549275077",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8493065,
+          56.0220444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549348685",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9134842,
+          55.9945993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549348701",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9256053,
+          55.993292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549533163",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8925317,
+          55.9821986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549533165",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8637621,
+          55.9812921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549533167",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.859576,
+          55.9801858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549623040",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7694402,
+          55.987888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549748556",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7934278,
+          55.9968442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549805997",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8319317,
+          56.0335839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549825660",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7958237,
+          56.0199099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549825673",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.787754,
+          56.0248447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549838258",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8131733,
+          56.0112663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1549920046",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7840699,
+          56.0126965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550080329",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9538969,
+          56.0652963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550080336",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9527792,
+          56.0669525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550102883",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9406752,
+          56.0561784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550102961",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8844462,
+          56.0381318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550102969",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8511496,
+          56.0399422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550288900",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0226073,
+          56.0310765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550315990",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9703579,
+          55.9994791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550347370",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.978143,
+          55.9885606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550374813",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8034536,
+          56.0237744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550960454",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.77323,
+          56.0455262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550960472",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7714175,
+          56.047675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1550960498",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7831667,
+          56.0413492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551059260",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7783405,
+          56.0440054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551231943",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8071678,
+          56.0319396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551243439",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8288919,
+          56.0299169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551256771",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7581374,
+          56.050013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551256882",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7607949,
+          56.0497654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551465221",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9261053,
+          55.9946552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1551655489",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8412752,
+          56.0160137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1552790224",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.0334624,
+          56.0194242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1552790416",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9531416,
+          56.0144892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1576658009",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9206162,
+          55.9878908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1576658011",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9276541,
+          55.989391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1576709991",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9101908,
+          55.9979146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047440",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9243106,
+          56.1096436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047441",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9239843,
+          56.1093081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047449",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9366833,
+          56.0866327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047453",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9337548,
+          56.079596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047454",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.9359032,
+          56.0806094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047487",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.882266,
+          56.0446431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047497",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8943306,
+          56.0478826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1577047534",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8935531,
+          56.0361077
+        ]
+      }
+    }
+  ]
+}

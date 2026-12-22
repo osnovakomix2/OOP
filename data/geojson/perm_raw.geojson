@@ -1,0 +1,3164 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/273322092",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 919 4400685",
+        "contact:website": "https://azs.teboil.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "payment:cards": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2960489,
+          58.029247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/274857232",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "otdelazs@mail.ru",
+        "contact:phone": "+7 342 2700068",
+        "contact:website": "https://azsvv.ru/",
+        "name": "V\u0026V",
+        "opening_hours": "24/7",
+        "operator": "Вес"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2848088,
+          58.0227587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/280226100",
+      "properties": {
+        "amenity": "fuel",
+        "name": "НефтеХимПром",
+        "operator": "НефтеХимПром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2002044,
+          58.0110991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/283574972",
+      "properties": {
+        "amenity": "fuel",
+        "operator": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2971119,
+          58.0091265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/283595669",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3189185,
+          58.0395186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/286156470",
+      "properties": {
+        "amenity": "fuel",
+        "name": "V\u0026V"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.093443,
+          58.0583907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/288071539",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Ликом"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3546139,
+          58.0653181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/290383109",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59153",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.4204893,
+          58.1444546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/291491561",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59125",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1968528,
+          58.0372599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/291491930",
+      "properties": {
+        "addr:housenumber": "96",
+        "addr:street": "улица Спешилова",
+        "amenity": "fuel",
+        "name": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2020693,
+          58.0351869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/291492235",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "automated": "yes",
+        "brand": "Лукойл",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59157"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1922447,
+          58.0373405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/291492253",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Арсенал"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1953375,
+          58.0362091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/291493841",
+      "properties": {
+        "amenity": "fuel",
+        "name": "V\u0026V"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2118196,
+          58.0316563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/299239253",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2597024,
+          58.0162412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/340006732",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Petrol"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2961685,
+          58.0005134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/411251056",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0539429,
+          58.0420597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/412352201",
+      "properties": {
+        "amenity": "fuel",
+        "name": "V\u0026V"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3478474,
+          58.0719201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/412352202",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "otdelazs@mail.ru",
+        "contact:phone": "+7 342 2700068",
+        "contact:website": "https://azsvv.ru/",
+        "name": "V\u0026V",
+        "opening_hours": "24/7",
+        "operator": "Вес"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3649378,
+          58.0668894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/471283746",
+      "properties": {
+        "addr:city": "Пермь",
+        "addr:housenumber": "147АА",
+        "addr:postcode": "614065",
+        "addr:street": "Верхне-Муллинская улица",
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "ref": "59113",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1593711,
+          57.9373124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/472591879",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.26639,
+          57.9585731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/472602780",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Teboil",
+        "brand:wikidata": "Q7692079",
+        "compressed_air": "no",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 982 4330595",
+        "contact:website": "https://azs.teboil.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "payment:cards": "yes",
+        "shop": "no",
+        "toilets": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2814366,
+          57.9821856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/475573878",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Газпром АГНКС",
+        "opening_hours": "24/7",
+        "operator": "ООО Газпром газомоторное топливо",
+        "phone": "+7 (800) 234-51-51",
+        "website": "https://gazprom-agnks.ru/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1500082,
+          57.9464327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/559664546",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "check_date": "2026-05-02",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59005",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2655967,
+          58.0097393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/560665500",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Арсенал"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2161232,
+          58.0269334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/601833254",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "V \u0026 V",
+        "contact:email": "otdelazs@mail.ru",
+        "contact:phone": "+7 342 2700068",
+        "contact:website": "https://azsvv.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "opening_hours": "24/7",
+        "operator": "Вес",
+        "payment:cash": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3905206,
+          58.0014345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/639631790",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3651953,
+          58.0676214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/703574820",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "car_wash": "yes",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 982 4330614",
+        "contact:website": "https://azs.teboil.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "payment:cards": "yes",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2190072,
+          58.0277177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/750469165",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3028156,
+          58.1102429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/812703448",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59122",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2638579,
+          57.9575207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/829903437",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59016",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3295725,
+          57.9752641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/829903574",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Нефтехимпром",
+        "operator": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3150971,
+          57.9760066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/829989665",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Ликом",
+        "operator": "Ликом"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1902794,
+          57.9719884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/829989667",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59124",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1855743,
+          57.9750631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/833690595",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59002",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2938425,
+          58.1269757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/837184726",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 982 4330356",
+        "contact:website": "https://azs.teboil.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "payment:cards": "yes",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1164151,
+          57.9533722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/837188383",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "skornot@mail.ru",
+        "contact:phone": "+7 800 5508322;+7 952 6439278",
+        "contact:website": "https://logazsv.ru",
+        "name": "Логаз Sv",
+        "opening_hours": "24/7",
+        "operator": "ДАН"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1345354,
+          57.9535245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/837188438",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59012",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1219057,
+          57.93353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/837188620",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Minol"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1865944,
+          57.956703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/837193731",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://auto.lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59004",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2596881,
+          57.980168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/837194582",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2635203,
+          57.9612632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/837195451",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "otdelazs@mail.ru",
+        "contact:phone": "+7 342 2700068",
+        "contact:website": "https://azsvv.ru/",
+        "name": "V \u0026 V",
+        "opening_hours": "24/7",
+        "operator": "Вес",
+        "phone": "+7 342 270-00-68",
+        "website": "https://azsvv.ru"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2634022,
+          57.9490169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/897277778",
+      "properties": {
+        "amenity": "fuel",
+        "name": "V\u0026V"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.4177969,
+          58.1499659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/897317519",
+      "properties": {
+        "addr:street": "шоссе Космонавтов",
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "car_wash": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59007",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1064685,
+          57.9507407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/915420185",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Нефтехимпром",
+        "fuel:diesel": "yes",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Нефтехимпром-Витимская"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0624105,
+          58.0483167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/923989470",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "car_wash": "yes",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:lpg": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59076",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3852316,
+          58.0989855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/923989573",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Экойл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3930137,
+          58.1032208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/932503554",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59001",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3572,
+          58.0992581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/932517075",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:lpg": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59033",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2084065,
+          58.0469206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/937617949",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Минол"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3171181,
+          58.0942055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/937619798",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Fonix"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2070784,
+          58.0117619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/999537309",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "ООО Прикамье-газ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3163153,
+          58.0924417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/999537350",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3197289,
+          58.0973582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/999537393",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "skornot@mail.ru",
+        "contact:phone": "+7 800 5508322;+7 952 6458250",
+        "contact:website": "https://logazsv.ru",
+        "fuel:lpg": "yes",
+        "name": "Логаз Sv",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.315072,
+          58.0422205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1005697049",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Нефтехимпром",
+        "opening_hours": "24/7",
+        "operator": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0168182,
+          58.0323494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1038216261",
+      "properties": {
+        "amenity": "fuel",
+        "name": "VOV"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.9224712,
+          58.0132834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1039737132",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59031",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1167741,
+          57.999452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1041299339",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59040",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1410904,
+          57.941592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1059548425",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 919 4400953",
+        "contact:website": "https://azs.teboil.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "payment:cards": "yes",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.9950963,
+          58.0235535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1075990441",
+      "properties": {
+        "amenity": "fuel",
+        "name": "ИП Зырянов Ю.П."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.9563765,
+          58.0133782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1174591057",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59070",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.618907,
+          58.0310334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1228981180",
+      "properties": {
+        "addr:city": "Пермь",
+        "addr:housenumber": "116",
+        "addr:street": "улица Спешилова",
+        "amenity": "fuel",
+        "contact:email": "office@pggperm.ru",
+        "contact:phone": "+7 800 5508322;+7 992 2093807",
+        "contact:vk": "https://vk.com/agzs_perm",
+        "contact:website": "https://logazsv.ru",
+        "fuel:lpg": "yes",
+        "name": "АГЗС на Спешилова",
+        "opening_hours": "24/7",
+        "operator": "АГЗС на Спешилова"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.189439,
+          58.037294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1274477958",
+      "properties": {
+        "addr:housenumber": "29",
+        "addr:street": "улица Липатова",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Газсервис",
+        "operator": "ООО Газсервис Пермь"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.9547625,
+          58.01491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1307841952",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "V\u0026V"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1663441,
+          57.9601932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1340889214",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "automated": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59131"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3061628,
+          58.0130778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1445317675",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Teboil",
+        "brand:wikidata": "Q7692079",
+        "car_wash": "yes",
+        "compressed_air": "yes",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 982 4330356",
+        "contact:website": "https://azs.teboil.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "payment:cards": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3939968,
+          58.1317838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1475719273",
+      "properties": {
+        "addr:city": "Пермь",
+        "addr:housenumber": "44",
+        "addr:postcode": "614068",
+        "addr:street": "шоссе Космонавтов",
+        "amenity": "fuel",
+        "brand": "ЛОГАЗ SV",
+        "check_date": "2026-05-01",
+        "contact:email": "skornot@mail.ru",
+        "contact:phone": "+7 800 5508322;+7 992 2196810",
+        "contact:website": "https://logazsv.ru",
+        "fuel:lpg": "yes",
+        "name": "ЛОГАЗ SV",
+        "opening_hours": "24/7",
+        "operator": "ООО «Пермь-ГАЗ-Гарант»"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2239673,
+          57.9979921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1584316736",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0971194,
+          58.0096785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1958230259",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Нефтехимпром",
+        "opening_hours": "24/7",
+        "operator": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3183765,
+          58.1078586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1966873281",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "operator": "Арсенал"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3217947,
+          58.1091534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2188577628",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Нефтехимпром-Канары"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.8939221,
+          58.0408097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2188610691",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Химпродукт"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0237291,
+          58.0392538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2268263084",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59094",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.9128711,
+          58.0052831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2268451780",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59075",
+        "shop": "convenience",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2941983,
+          57.9868886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2554236392",
+      "properties": {
+        "amenity": "fuel",
+        "check_date": "2026-05-03",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Нефтехимпром",
+        "opening_hours": "24/7",
+        "ref": "Трамвайная"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1379438,
+          58.0009759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2608201357",
+      "properties": {
+        "amenity": "fuel",
+        "name": "V\u0026V"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2211423,
+          57.9554042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2690708562",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Нефтехимпром",
+        "name": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2020158,
+          57.9665807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2690708563",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Ликом"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2035681,
+          57.9659439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2708398244",
+      "properties": {
+        "addr:housenumber": "95",
+        "addr:street": "улица Николая Островского",
+        "amenity": "fuel",
+        "name": "Ликом"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2699195,
+          58.0006319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3600632243",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Феникс Петролеум\"",
+        "ref": "502",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.4044993,
+          58.1330919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3937130347",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "HIMPRO GSM",
+        "fuel:diesel": "yes",
+        "fuel:octane_80": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "59 Регион",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1035218,
+          57.950408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4505712390",
+      "properties": {
+        "addr:housenumber": "330/4",
+        "addr:postcode": "614513",
+        "addr:street": "шоссе Космонавтов",
+        "amenity": "fuel",
+        "email": "torgproinvest@mail.ru",
+        "name": "Дизельное топливо",
+        "name:en": "Diesel",
+        "name:ru": "Дизельное топливо",
+        "opening_hours": "24/7",
+        "operator": "ООО Торгпроинвест",
+        "phone": "+7 963 8814252"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0771258,
+          57.9457963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4623906229",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "owner": "ПАО \"Лукойл\"",
+        "payment:cards": "yes",
+        "ref": "59008",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2403477,
+          57.9551245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4707382762",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Феникс Петролеум\"",
+        "ref": "504",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3095619,
+          58.0850323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4718221038",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "owner": "ПАО \"Лукойл\"",
+        "ref": "59073",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.4181742,
+          58.0437571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4794080928",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "ru:Газпром нефть",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Феникс Петролеум\"",
+        "owner": "ПАО \"Газпром нефть\"",
+        "ref": "551"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.247194,
+          57.9817047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5360763921",
+      "properties": {
+        "addr:housenumber": "15Д",
+        "addr:street": "Бродовский тракт",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "Газпром АГНКС",
+        "opening_hours": "24/7",
+        "operator": "ООО Газпром газомоторное топливо",
+        "phone": "+7 (800) 234-51-51",
+        "website": "https://gazprom-agnks.ru/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2868478,
+          57.9576411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5458114022",
+      "properties": {
+        "addr:city": "Пермь",
+        "addr:housenumber": "63",
+        "addr:postcode": "614058",
+        "addr:street": "улица Маяковского",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://uralnp.lukoil.ru/ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:экто": "yes",
+        "name": "Автоматическая АЗС № 59135 Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:fuel_cards": "yes",
+        "ref": "59135",
+        "self_service": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1046635,
+          58.0000791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5899952655",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "skornot@mail.ru",
+        "contact:phone": "+7 800 5508322;+7 950 4752440",
+        "contact:vk": "https://vk.com/agzs_perm",
+        "contact:website": "https://logazsv.ru",
+        "fuel:lpg": "yes",
+        "name": "Логаз SV",
+        "opening_hours": "24/7",
+        "operator": "АГЗС на Коломенской"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2794651,
+          57.98145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6095311604",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "АГЗС \"Экойл\""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2628313,
+          57.9765883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7019217195",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "59138"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3651539,
+          58.064903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7309478718",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "khudyakovpa@yandex.ru",
+        "contact:phone": "+7 800 5508322;+7 992 2093825",
+        "contact:vk": "https://vk.com/agzs_perm",
+        "contact:website": "https://logazsv.ru",
+        "name": "АГЗС на Гайве",
+        "opening_hours": "24/7",
+        "operator": "АГЗС на Ново-Гайвинской"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3171029,
+          58.092408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8370776278",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "agzs.tg@gmail.com",
+        "contact:instagram": "https://instagram.com/transportgas.agzs",
+        "contact:phone": "+7 922 6437443",
+        "contact:vk": "https://vk.com/transportgas.agzs",
+        "contact:website": "https://gas-avto.ru/",
+        "name": "Транспорт-Газ",
+        "opening_hours": "24/7",
+        "operator": "Транспорт-Газ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.260297,
+          57.984762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8370776284",
+      "properties": {
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "contact:email": "info@azsgp.ru",
+        "contact:instagram": "https://instagram.com/get.petrol.azs",
+        "contact:phone": "+7 800 5552102",
+        "contact:vk": "https://vk.com/azsgp",
+        "contact:website": "https://getpetrol.ru/",
+        "name": "Get Petrol",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.284384,
+          57.987621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8370776285",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "info@azsgp.ru",
+        "contact:instagram": "https://instagram.com/get.petrol.azs",
+        "contact:phone": "+7 800 5552102",
+        "contact:vk": "https://vk.com/azsgp",
+        "contact:website": "https://getpetrol.ru/",
+        "name": "Get Petrol",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.122643,
+          57.938592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8635422637",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "office@pggperm.ru",
+        "contact:phone": "+7 800 5508322;+7 950 4559015",
+        "contact:website": "https://logazsv.ru",
+        "name": "АГЗС на Алтайской",
+        "opening_hours": "Mo-Su 00:00-07:50,08:10-24:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1382486,
+          58.0034194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10100745727",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.150258,
+          57.9317662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10121547200",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Нефтехимпром",
+        "name": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.295332,
+          58.1264045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10613626933",
+      "properties": {
+        "access": "private",
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1217373,
+          58.0342233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11083639206",
+      "properties": {
+        "amenity": "fuel",
+        "contact:phone": "+7 912 5933014",
+        "fuel:cng": "yes",
+        "name": "АГЗС На Кокорятской",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.153924,
+          57.941275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11368542815",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "office@pggperm.ru",
+        "contact:phone": "+7 800 5508322",
+        "contact:website": "https://logazsv.ru",
+        "name": "Логаз Sv",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2920007,
+          57.9886243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12992945675",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпром Нефть",
+        "brand:en": "Gazprom Neft",
+        "brand:ru": "Газпром Нефть",
+        "brand:wikidata": "Q1461799",
+        "brand:wikipedia": "ru:Газпром нефть",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Феникс Петролеум\"",
+        "ref": "511"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0222,
+          58.03828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12992945676",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Феникс Петролеум\"",
+        "ref": "509",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.5779966,
+          58.047668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13140103979",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1236599,
+          57.9326952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/26382582",
+      "properties": {
+        "addr:housenumber": "29",
+        "addr:street": "улица Макаренко",
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "retail",
+        "building:levels": "1",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:lpg": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59150",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2922559,
+          58.0077353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/39662746",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "building": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Феникс Петролеум\"",
+        "ref": "512"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1814178,
+          57.9596161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/48466547",
+      "properties": {
+        "addr:housenumber": "3А",
+        "addr:street": "Локомотивная улица",
+        "amenity": "fuel",
+        "building": "roof",
+        "check_date": "2026-05-03",
+        "layer": "1",
+        "name": "Нефтехимпром",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1906867,
+          57.997761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/57355477",
+      "properties": {
+        "addr:country": "RU",
+        "addr:housenumber": "2А",
+        "addr:street": "улица Борцов Революции",
+        "amenity": "fuel",
+        "building": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2611827,
+          58.0376981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/58478681",
+      "properties": {
+        "addr:city": "Пермь",
+        "addr:housenumber": "19",
+        "addr:postcode": "614068",
+        "addr:street": "2-я Шоссейная улица",
+        "amenity": "fuel",
+        "building": "roof",
+        "layer": "1",
+        "name": "V\u0026V"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1834996,
+          58.0034078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/72972178",
+      "properties": {
+        "addr:housenumber": "3",
+        "addr:street": "Ижевская улица",
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "building": "retail",
+        "building:levels": "1",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Феникс Петролеум\"",
+        "ref": "510",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2614306,
+          57.9756164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/76164886",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Нефтехимпром",
+        "building": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2306641,
+          57.9716801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/79882620",
+      "properties": {
+        "addr:city": "Пермь",
+        "addr:housenumber": "70",
+        "addr:street": "улица Лянгасова",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "description": "Пункт автозаправки и обмена бытовых баллонов",
+        "fuel:cng": "yes",
+        "fuel:lpg": "yes",
+        "name": "Газпром АГНКС",
+        "opening_hours": "24/7",
+        "operator": "ООО Газпром газомоторное топливо",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "phone": "+7 800 2345151",
+        "website": "https://gazprom-agnks.ru/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3982348,
+          58.1077016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/83515512",
+      "properties": {
+        "addr:housenumber": "91",
+        "addr:street": "Восточный обход",
+        "amenity": "fuel",
+        "brand": "Нефтехимпром",
+        "building": "retail",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Нефтехимпром",
+        "operator": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.4326952,
+          58.0411789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/84778522",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "building": "yes",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 919 4400895",
+        "contact:website": "https://azs.teboil.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "payment:cards": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2308566,
+          57.9699257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/85994249",
+      "properties": {
+        "addr:housenumber": "51",
+        "addr:street": "Подлесная улица",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "fuel:lpg": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.176255,
+          57.9945446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/104291961",
+      "properties": {
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Нефтехимпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2454408,
+          57.9717039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/108355149",
+      "properties": {
+        "addr:housenumber": "97А/1",
+        "addr:street": "Рязанская улица",
+        "amenity": "fuel",
+        "building": "yes",
+        "contact:email": "skornot@mail.ru",
+        "contact:phone": "+7 800 5508322;+7 908 2470677",
+        "contact:website": "https://logazsv.ru",
+        "fuel:lpg": "yes",
+        "name": "Агзс",
+        "name:en": "Агзс",
+        "name:ru": "Агзс",
+        "opening_hours": "Mo-Su 00:00-07:50,08:10-00:00",
+        "operator": "ООО Синтез-Н"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1914419,
+          57.9710495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/108743967",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "V\u0026V",
+        "building": "yes",
+        "name": "V\u0026V"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.17785,
+          57.9940555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/132411741",
+      "properties": {
+        "addr:housenumber": "164",
+        "addr:street": "шоссе Космонавтов",
+        "amenity": "fuel",
+        "atm": "yes",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 919 4400185",
+        "contact:website": "https://azs.teboil.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "payment:cards": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1480739,
+          57.9680101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/135855128",
+      "properties": {
+        "amenity": "fuel",
+        "area:highway": "service",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59149",
+        "surface": "asphalt",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2645618,
+          58.0158778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/162332893",
+      "properties": {
+        "addr:housenumber": "40",
+        "addr:street": "Корсуньская улица",
+        "amenity": "fuel",
+        "brand": "Экойл",
+        "building": "yes",
+        "building:levels": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.4196721,
+          58.1523125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/242001755",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "roof",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59019",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1973982,
+          57.9630165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/288163054",
+      "properties": {
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:lpg": "yes",
+        "name": "пропан-бутан"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2599644,
+          57.9786768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/623402282",
+      "properties": {
+        "amenity": "fuel",
+        "atm": "yes",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "roof",
+        "check_date": "2026-05-03",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "licard",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "layer": "1",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59009",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1642919,
+          58.0063799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1105910633",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "ref": "59047",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.145655,
+          58.0372428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1106833162",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "yes",
+        "layer": "1",
+        "name": "лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0608504,
+          58.0465539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1106833186",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "building": "roof",
+        "building:levels": "1",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "layer": "1",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Уралнефтепродукт\"",
+        "payment:cards": "yes",
+        "ref": "59123"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1966072,
+          58.0028844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1148419581",
+      "properties": {
+        "amenity": "fuel",
+        "operator": "ООО «АТП «Кама»",
+        "self_service": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1624227,
+          57.8854563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1171909919",
+      "properties": {
+        "addr:city": "Пермь",
+        "addr:housenumber": "104В",
+        "addr:postcode": "614042",
+        "addr:street": "Ласьвинская улица",
+        "amenity": "fuel",
+        "brand": "Газпром газомоторное топливо",
+        "fuel:lpg": "yes",
+        "name": "АГНКС №4",
+        "operator": "ООО «Газпром газомоторное топливо»",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.8938502,
+          58.0166021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1282253416",
+      "properties": {
+        "addr:housenumber": "97А/1",
+        "addr:street": "улица Карпинского",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "fuel:lpg": "yes",
+        "name": "Старт-Автогаз"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2043571,
+          57.9692878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1340267627",
+      "properties": {
+        "addr:city": "Пермь",
+        "addr:housenumber": "325",
+        "addr:postcode": "614065",
+        "addr:street": "шоссе Космонавтов",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "building": "roof",
+        "layer": "1",
+        "name": "Газпромнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1343666,
+          57.9596037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1353215494",
+      "properties": {
+        "amenity": "fuel",
+        "building": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2914964,
+          58.1178983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1435273109",
+      "properties": {
+        "addr:city": "Пермь",
+        "addr:housenumber": "59",
+        "addr:postcode": "614081",
+        "addr:street": "шоссе Космонавтов",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "cafe": "yes",
+        "check_date": "2026-05-01",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7005151",
+        "contact:website": "https://gpnbonus.ru/",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Нам по пути",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпромнефть",
+        "name:en": "Gazpromneft",
+        "name:ru": "Газпромнефть",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Феникс Петролеум\"",
+        "ref": "501",
+        "self_service": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2165718,
+          57.9946334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1462474268",
+      "properties": {
+        "addr:city": "Пермь",
+        "addr:housenumber": "67",
+        "addr:postcode": "614088",
+        "addr:street": "улица Космонавта Леонова",
+        "amenity": "fuel",
+        "brand": "Логаз SV",
+        "fuel:methane": "yes",
+        "fuel:propane": "yes",
+        "landuse": "retail",
+        "level": "0",
+        "name": "Логаз SV",
+        "operator": "ООО «Пермь-ГАЗ-Гарант»",
+        "self_service": "yes",
+        "website": "https://logazsv.ru/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.1805544,
+          57.9539918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1490430439",
+      "properties": {
+        "addr:city": "Пермь",
+        "addr:housenumber": "104",
+        "addr:postcode": "614089",
+        "addr:street": "Братская улица",
+        "amenity": "fuel",
+        "landuse": "retail"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.3299535,
+          57.9752807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1493718882",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Экойл",
+        "fuel:cng": "yes",
+        "fuel:lpg": "yes",
+        "name": "Экойл",
+        "website": "https://ecoil.pro/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2389476,
+          57.9681303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1497676599",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.2850015,
+          58.0229949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1581990695",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "self_service": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0343048,
+          58.0322375
+        ]
+      }
+    }
+  ]
+}

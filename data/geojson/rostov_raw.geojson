@@ -1,0 +1,3023 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/270191552",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Shell",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "АЗС-35"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8199159,
+          47.268071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/274257322",
+      "properties": {
+        "addr:street": "Российская улица",
+        "amenity": "fuel",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 863 3180175",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.793861,
+          47.2568439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/599912420",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Авалон",
+        "operator": "Авалон"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.634167,
+          47.213543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/599923974",
+      "properties": {
+        "amenity": "fuel",
+        "operator": "Ростнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6470432,
+          47.2116151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/599924049",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Ростнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6468273,
+          47.2278776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/599924080",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6543897,
+          47.2227928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/602042146",
+      "properties": {
+        "addr:housenumber": "32",
+        "addr:street": "улица Малиновского",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "120",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.614221,
+          47.2115473
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/618567672",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Ростнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6404147,
+          47.240821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/667745278",
+      "properties": {
+        "addr:full": "Ростовская обл., г. Ростов-на-Дону, р-н Октябрьский, пр-кт Михаила Нагибина, 7б",
+        "addr:housenumber": "7Б",
+        "addr:street": "проспект Михаила Нагибина",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "category": "Земли поселений (земли населенных пунктов)",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "125",
+        "source": "rosreestr",
+        "utilization": "Для эксплуатации парковой зоны"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7128103,
+          47.242331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/667751048",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7171229,
+          47.2577649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/766979982",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "31",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.613014,
+          47.2040435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/800301883",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "ЭксонОйл",
+        "operator": "Эксон Ойл",
+        "self_service": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6133025,
+          47.2254679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/811527541",
+      "properties": {
+        "addr:housenumber": "166",
+        "addr:street": "Всесоюзная улица",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "106"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6365068,
+          47.1874961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/818573378",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "113",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6945419,
+          47.2129159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/818573380",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "9А",
+        "addr:street": "улица Вагулевского",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:de": "Rosneft",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "114",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6937152,
+          47.2138831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/822853906",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "operator": "Роснефть",
+        "website": "https://www.rosneft.ru/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7261902,
+          47.2055365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/825952434",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "compressed_air": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6867639,
+          47.2607819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/825952495",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Teboil",
+        "brand:wikidata": "Q7692079",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 863 2233336;+7 863 2780089",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6549394,
+          47.2609714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/828586480",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "115",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6942381,
+          47.2185595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/828593565",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6972433,
+          47.2169712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/864572146",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6128399,
+          47.2318468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/903972863",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Формула",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "АЗС №24 Формула",
+        "website": "https://vk.com/formulaazs"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8118495,
+          47.2633781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/903972888",
+      "properties": {
+        "addr:housenumber": "191Б",
+        "addr:street": "проспект Шолохова",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "123",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8024419,
+          47.2582821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/927945055",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпром",
+        "operator": "Газпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.5902793,
+          47.2371583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/989067020",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "2",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7865187,
+          47.2331394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/989067401",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7959021,
+          47.2351863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1104550375",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "АГЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7964067,
+          47.278262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1126010037",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "tnk",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "29"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7282217,
+          47.2031223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1141494422",
+      "properties": {
+        "amenity": "fuel",
+        "compressed_air": "no",
+        "name": "Ростнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6294928,
+          47.2322361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1191271497",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "10"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6868725,
+          47.2459604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1203022513",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Эксон ойл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6546271,
+          47.2473035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1226441302",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "61299",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.683491,
+          47.2663373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1226441331",
+      "properties": {
+        "amenity": "fuel",
+        "operator": "Ростнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6406259,
+          47.256598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1298568965",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7089811,
+          47.2006131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1323427833",
+      "properties": {
+        "addr:street": "Западный подъезд",
+        "amenity": "fuel",
+        "brand": "Башнефть",
+        "brand:en": "Bashneft",
+        "brand:ru": "Башнефть",
+        "brand:wikidata": "Q809985",
+        "name": "Shell",
+        "name:en": "Bashneft",
+        "name:ru": "Башнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6492182,
+          47.1642534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1454718243",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "АГЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8226809,
+          47.2700738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1465549638",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "hazmat": "no",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "126"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.696664,
+          47.2475895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1494286518",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Новатэк"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6414064,
+          47.1702579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1494287123",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6953104,
+          47.1980449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1562702647",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "ref": "61287",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6913263,
+          47.2204184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1573918760",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "6",
+        "addr:street": "Нефтяной переулок",
+        "amenity": "fuel",
+        "operator": "Ассоциация \"Прогресс\""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.627473,
+          47.258698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1804396041",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "134Б",
+        "addr:street": "улица Нансена",
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7191148,
+          47.2438503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1805340868",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Эксон Ойл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.798947,
+          47.2425925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1831420183",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Teboil",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "owner": "ООО \"Тебойл рус\"",
+        "ref": "3164 Konnoy Armii"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7563504,
+          47.2464433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1831488599",
+      "properties": {
+        "addr:street": "Змиёвский проезд",
+        "amenity": "fuel",
+        "brand": "Ассоциация \"Прогресс\"",
+        "name": "Прогресс"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6571881,
+          47.2470622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1833403004",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7211508,
+          47.2837022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2303398388",
+      "properties": {
+        "addr:street": "улица Вавилова",
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Метан ДонГазСнаб Ростов"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.685602,
+          47.2824988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2318574490",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Ростнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.683678,
+          47.2721842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2339676453",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "АГЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6966308,
+          47.2477632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2455326397",
+      "properties": {
+        "addr:housenumber": "11",
+        "addr:street": "Орбитальная улица",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "phone2": "8 800 2001070",
+        "ref": "129",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7218358,
+          47.3022913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2470542935",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "128",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.692035,
+          47.283916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2763680850",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "8Д",
+        "addr:street": "Каширская улица",
+        "amenity": "fuel",
+        "name": "Газпром",
+        "operator": "Газпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6253002,
+          47.1984412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2779823246",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "fuel:octane_98": "yes",
+        "name": "Газпром",
+        "operator": "Газпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7493579,
+          47.2394318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2835887827",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:cng": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6783665,
+          47.2950009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2950582112",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "8",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7334547,
+          47.2921393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2969826033",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 863 2017100",
+        "contact:website": "https://azs.teboil.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7880658,
+          47.2761711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3107222229",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Газпром",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпром",
+        "opening_hours": "24/7",
+        "shop": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.743916,
+          47.3207924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3230289952",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7836915,
+          47.2867887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3234749480",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Ростнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7037731,
+          47.2877212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3235390708",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "12"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.69815,
+          47.2419925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3260063908",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "Роснефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7389028,
+          47.1831313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3273466560",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "АГЗС",
+        "note": "газ по 18,15, не знаю какой"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6845599,
+          47.2796359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3273467366",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "note": "с подкачкой шин вроде",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "15"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.686091,
+          47.2751363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3793725150",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "302А",
+        "addr:postcode": "344009",
+        "addr:street": "проспект Шолохова",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "name": "АЗС №35 \"Лукойл\"",
+        "opening_hours": "24/7",
+        "operator": "ООО \"Аякс\""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8201339,
+          47.2683144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4212304790",
+      "properties": {
+        "addr:housenumber": "1А",
+        "addr:street": "площадь Страны Советов",
+        "amenity": "fuel",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7572513,
+          47.2481787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4342018193",
+      "properties": {
+        "addr:housenumber": "10",
+        "addr:street": "Дебальцевская улица",
+        "amenity": "fuel",
+        "name": "Темп"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6477527,
+          47.2654216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4558651970",
+      "properties": {
+        "addr:street": "Российская улица",
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Газпром",
+        "operator": "Газпром",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.794053,
+          47.2555474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4915561926",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "owner": "ПАО \"Лукойл\"",
+        "ref": "61286",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7333477,
+          47.2907995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4915561927",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "2/1",
+        "addr:postcode": "344065",
+        "addr:street": "переулок Алябьева",
+        "amenity": "fuel",
+        "brand": "Газпромнефть",
+        "brand:wikidata": "Q1461799",
+        "name": "Газпромнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7869763,
+          47.313014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5607801748",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "brand:wikipedia": "ru:Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "112",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6305275,
+          47.2220545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5610026621",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:lpg": "yes",
+        "name": "Пропан"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6966257,
+          47.2477525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11951750231",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "8/94",
+        "addr:street": "Силикатный переулок",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6617878,
+          47.2225357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12336683242",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "117",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6128824,
+          47.2539309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12336683243",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "99",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.765638,
+          47.259109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12462787004",
+      "properties": {
+        "addr:housenumber": "12",
+        "addr:street": "Курская улица",
+        "amenity": "fuel",
+        "email": "flashazs@yandex.ru",
+        "name": "FLASH",
+        "phone": "+7 800 5006601",
+        "website": "https://flashazs.ru/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6693344,
+          47.2428278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12581544781",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 863 3030983",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7138145,
+          47.2378191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13348516431",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "cafe": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:cng": "yes",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "МАЗК 161",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7517904,
+          47.3001806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/96783438",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "88632100435",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6979185,
+          47.2944331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/96784642",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "33",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.696553,
+          47.2936189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/96785234",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Прогресс",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Прогресс",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7010791,
+          47.2994949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/96812132",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Ростнефть",
+        "name": "Ростнефть",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7122657,
+          47.2957371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/96813727",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Прогресс",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7177688,
+          47.278072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/96814131",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "104",
+        "shop": "yes",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7165054,
+          47.278738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/96817399",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "14",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7194433,
+          47.2957107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/96939589",
+      "properties": {
+        "addr:country": "RU",
+        "addr:housenumber": "318",
+        "addr:street": "проспект Шолохова",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "61298",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8231818,
+          47.2727096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/97083910",
+      "properties": {
+        "addr:housenumber": "2А",
+        "addr:street": "улица Петрожицкого",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "17"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8449726,
+          47.2484459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/97384574",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "brand:en": "Lukoil",
+        "brand:ru": "Лукойл",
+        "brand:wikidata": "Q329347",
+        "brand:wikipedia": "ru:Лукойл",
+        "building": "yes",
+        "building:levels": "1",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "ref": "61376",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8423281,
+          47.2441726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/102592799",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "19"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7811965,
+          47.2371211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/102594405",
+      "properties": {
+        "amenity": "fuel",
+        "area": "yes",
+        "fuel:lpg": "yes",
+        "highway": "service",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6284768,
+          47.1906082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/108118252",
+      "properties": {
+        "addr:country": "RU",
+        "addr:housenumber": "10",
+        "addr:street": "проспект Шолохова",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "building": "yes",
+        "contact:phone": "+7 800 1000911;+7 988 9538675",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "61293",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7412556,
+          47.236534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/116540544",
+      "properties": {
+        "addr:country": "RU",
+        "addr:housenumber": "23А",
+        "addr:street": "проспект Шолохова",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "building": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "61296",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7513838,
+          47.2396737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/132510113",
+      "properties": {
+        "addr:housenumber": "116",
+        "addr:street": "Вятская улица",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "building": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:cng": "yes",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "27",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7677578,
+          47.2798463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/132555147",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "building": "roof",
+        "compressed_air": "no",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "layer": "1",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7268453,
+          47.2312926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/132918231",
+      "properties": {
+        "addr:housenumber": "118А",
+        "addr:street": "Вятская улица",
+        "amenity": "fuel",
+        "building": "roof",
+        "layer": "1",
+        "name": "Ростнефть"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7694408,
+          47.2795142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/141140448",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "121",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7751981,
+          47.2784243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/141140831",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7738369,
+          47.2628358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/141141506",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7676574,
+          47.2663492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/156842040",
+      "properties": {
+        "addr:full": "Ростовская обл., г. Ростов-на-Дону, ул. Всесоюзная, 5 \"б\"",
+        "addr:housenumber": "5Б",
+        "addr:street": "Всесоюзная улица",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Эксон Ойл",
+        "operator": "Эксон Ойл",
+        "source": "rosreestr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.613593,
+          47.1948145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/158421428",
+      "properties": {
+        "addr:full": "обл. Ростовская, г. Ростов-на-Дону,, ул. Вересаева, 102 \"б\"",
+        "addr:housenumber": "102Б",
+        "addr:street": "улица Вересаева",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "category": "Земли поселений (земли населенных пунктов)",
+        "fuel:lpg": "yes",
+        "name": "Новатэк",
+        "source": "rosreestr",
+        "utilization": "Для эксплуатации АГЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7983009,
+          47.2382221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/158421508",
+      "properties": {
+        "addr:full": "Ростовская обл., г. Ростов-на-Дону, пр-кт 40-летия Победы, 95/2",
+        "addr:housenumber": "95 к2",
+        "addr:street": "проспект 40-летия Победы",
+        "amenity": "fuel",
+        "building": "yes",
+        "building:levels": "1",
+        "category": "Земли поселений (земли населенных пунктов)",
+        "name": "ЭКСОН ОЙЛ",
+        "source": "rosreestr",
+        "utilization": "Для завершения проектных и строительных работ по реконструкции КАЗС в традиционную АЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8345637,
+          47.2413721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/171583122",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "compressed_air": "yes",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "hazmat": "no",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "20",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7051465,
+          47.2740931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172437038",
+      "properties": {
+        "addr:housenumber": "152",
+        "addr:street": "Фурмановская улица",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "building": "yes",
+        "cadastre:utilization": "для эксплуатации азс",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "118",
+        "shop": "yes",
+        "source:addr": "rosreestr.ru"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7339561,
+          47.274225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172447878",
+      "properties": {
+        "addr:housenumber": "229А",
+        "addr:street": "улица Текучёва",
+        "amenity": "fuel",
+        "building": "yes",
+        "cadastre:utilization": "для эксплуатации азс №1",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 863 2061885",
+        "contact:website": "https://azs.teboil.ru",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "source:addr": "rosreestr.ru"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7439182,
+          47.2421693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172447890",
+      "properties": {
+        "addr:housenumber": "62Б",
+        "addr:street": "Театральный проспект",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "building": "roof",
+        "cadastre:utilization": "для эксплуатации азс",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "layer": "1",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "32",
+        "source:addr": "rosreestr.ru"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7345502,
+          47.2423513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/179789084",
+      "properties": {
+        "amenity": "fuel",
+        "name": "Эксон Ойл"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7173521,
+          47.2739278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/183042174",
+      "properties": {
+        "addr:housenumber": "134",
+        "addr:street": "Таганрогская улица",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Газпром"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6336685,
+          47.2578021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/213838503",
+      "properties": {
+        "amenity": "fuel",
+        "building": "roof",
+        "fuel:lpg": "yes",
+        "layer": "1",
+        "name": "АГЗС"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7050748,
+          47.2747823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/218541773",
+      "properties": {
+        "addr:country": "RU",
+        "addr:housenumber": "151А",
+        "addr:street": "улица Текучёва",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "building": "roof",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "layer": "1",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "61289",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7193786,
+          47.2376486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/228663596",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "11А",
+        "addr:street": "Ейская улица",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "brand:en": "Rosneft",
+        "brand:ru": "Роснефть",
+        "brand:wikidata": "Q1141123",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:en": "Rosneft",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "105",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.649006,
+          47.2468212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/236155688",
+      "properties": {
+        "addr:country": "RU",
+        "addr:housenumber": "35",
+        "addr:street": "улица Малиновского",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "internet_access": "wlan",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "61295",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6125789,
+          47.2368274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/236155689",
+      "properties": {
+        "addr:country": "RU",
+        "addr:housenumber": "238 к2",
+        "addr:street": "Портовая улица",
+        "amenity": "fuel",
+        "brand": "Лукойл",
+        "building": "yes",
+        "contact:phone": "+7 800 1000911",
+        "contact:website": "https://lukoil.ru/",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Лукойл",
+        "name:en": "Lukoil",
+        "name:ru": "Лукойл",
+        "opening_hours": "24/7",
+        "operator": "ООО \"ЛУКОЙЛ-Югнефтепродукт\"",
+        "ref": "61294",
+        "shop": "yes",
+        "toilets": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6697032,
+          47.2022274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/258226620",
+      "properties": {
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "building": "roof",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "layer": "1",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "116",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6588849,
+          47.2280255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/477283599",
+      "properties": {
+        "addr:country": "RU",
+        "addr:housenumber": "175Б",
+        "addr:street": "Таганрогская улица",
+        "amenity": "fuel",
+        "brand": "Роснефть",
+        "building": "yes",
+        "building:levels": "1",
+        "contact:phone": "+7 800 7757588",
+        "contact:website": "https://rosneft-azs.ru",
+        "fuel:diesel": "yes",
+        "fuel:discount": "Семейная команда",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Роснефть",
+        "name:ru": "Роснефть",
+        "opening_hours": "24/7",
+        "operator": "АО \"РН -Ростовнефтепродукт\"",
+        "ref": "7",
+        "shop": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6397128,
+          47.2576433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/554208068",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:street": "улица Страны Советов",
+        "amenity": "fuel",
+        "building": "roof",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 863 2061248",
+        "contact:website": "https://azs.teboil.ru",
+        "layer": "1",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7529885,
+          47.2649507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/599907326",
+      "properties": {
+        "addr:full": "Ростовская обл, г Ростов-на-Дону, пр-кт 40-летия Победы, 105а",
+        "addr:housenumber": "105А",
+        "addr:street": "проспект 40-летия Победы",
+        "amenity": "fuel",
+        "brand": "Эксон",
+        "category": "Земли поселений (земли населенных пунктов)",
+        "fuel:lpg": "yes",
+        "operator": "Эксон-газ",
+        "payment:mastercard": "yes",
+        "payment:visa": "yes",
+        "phone": "+7 961 3308877",
+        "source": "rosreestr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8376006,
+          47.2425233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1018780887",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "31",
+        "addr:street": "Берберовская улица",
+        "amenity": "fuel",
+        "brand": "Flash",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Flash",
+        "opening_hours": "24/7",
+        "shop": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8213518,
+          47.2453831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1018780894",
+      "properties": {
+        "amenity": "fuel",
+        "fuel:cng": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7113061,
+          47.2038588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1018780897",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:street": "Всесоюзная улица",
+        "amenity": "fuel",
+        "brand": "Flash",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Flash",
+        "opening_hours": "24/7",
+        "shop": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.632323,
+          47.1896924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1018870910",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "14В",
+        "addr:street": "Орбитальная улица",
+        "amenity": "fuel",
+        "brand": "Flash",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Flash",
+        "opening_hours": "24/7",
+        "shop": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6986655,
+          47.2997264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1018870914",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "105",
+        "addr:street": "улица Нансена",
+        "amenity": "fuel",
+        "brand": "Flash",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Flash",
+        "opening_hours": "24/7",
+        "shop": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7056239,
+          47.2452902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1018870915",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "348",
+        "addr:street": "улица Текучёва",
+        "amenity": "fuel",
+        "brand": "Flash",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Flash",
+        "opening_hours": "24/7",
+        "shop": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.736846,
+          47.2406778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1018870917",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "7",
+        "addr:street": "улица Страны Советов",
+        "amenity": "fuel",
+        "brand": "Flash",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Flash",
+        "opening_hours": "24/7",
+        "shop": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7542536,
+          47.253579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1018870921",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "25",
+        "addr:street": "Орская улица",
+        "amenity": "fuel",
+        "brand": "Flash",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Flash",
+        "opening_hours": "24/7",
+        "shop": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7820775,
+          47.2858559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1018870924",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "32",
+        "addr:street": "улица Виталия Ходоша",
+        "amenity": "fuel",
+        "brand": "Flash",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_100": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "layer": "1",
+        "name": "Flash",
+        "opening_hours": "24/7",
+        "shop": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7921544,
+          47.3352723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1019184459",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:street": "улица Вавилова",
+        "amenity": "fuel",
+        "brand": "Flash",
+        "building": "roof",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Flash",
+        "opening_hours": "24/7",
+        "shop": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6787897,
+          47.2904083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1035145609",
+      "properties": {
+        "amenity": "fuel",
+        "contact:email": "info@teboil-azs.ru",
+        "contact:phone": "+7 863 3333988",
+        "contact:website": "https://azs.teboil.ru",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Teboil",
+        "opening_hours": "Mo-Su 00:10-03:45,04:00-23:55",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7912451,
+          47.2544901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1409133340",
+      "properties": {
+        "addr:city": "Ростов-на-Дону",
+        "addr:housenumber": "2Ц",
+        "addr:street": "Шоссейная улица",
+        "amenity": "fuel",
+        "brand": "Flash",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Flash",
+        "opening_hours": "24/7",
+        "shop": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7105427,
+          47.201506
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1443007102",
+      "properties": {
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6471116,
+          47.211532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1527524559",
+      "properties": {
+        "amenity": "fuel",
+        "building": "retail",
+        "name": "EcoOil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6008984,
+          47.2368524
+        ]
+      }
+    }
+  ]
+}
