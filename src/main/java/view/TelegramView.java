@@ -1,4 +1,4 @@
-package bot;
+package view;
 
 import core.City;
 import core.District;
@@ -7,7 +7,6 @@ import core.FuelType;
 import org.telegram.telegrambots.meta.api.methods.send.SendMessage;
 import org.telegram.telegrambots.meta.exceptions.TelegramApiException;
 import org.telegram.telegrambots.meta.generics.TelegramClient;
-import view.View;
 
 import java.util.ArrayList;
 import java.util.List;

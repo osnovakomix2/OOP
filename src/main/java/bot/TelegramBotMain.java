@@ -1,5 +1,6 @@
 package bot;
 
+import controller.TelegramBotController;
 import core.City;
 import core.FuelStation;
 import model.Model;
@@ -18,11 +19,12 @@ public final class TelegramBotMain {
     private record CitySource(City city, String path) {}
 
     public static void main(String[] args) throws Exception {
+        //This is a legacy Main for telegram. In actual version uses --telegram / --tg.
+        //Will be deleted after testing
         String token = System.getenv("TELEGRAM_BOT_TOKEN");
         if (token == null || token.isBlank()) {
             throw new IllegalStateException("Укажите токен бота в переменной окружения TELEGRAM_BOT_TOKEN");
         }
-
         List<CitySource> sources = List.of(
                 new CitySource(new City("ekb", "Екатеринбург"), "src/main/resources/ekbFinal.geojson"),
                 new CitySource(new City("perm", "Пермь"), "src/main/resources/permFinal.geojson"),
@@ -50,7 +52,6 @@ public final class TelegramBotMain {
             StationParser parser = new JsonStationParser(source.city());
             allStations.addAll(parser.parse(Path.of(source.path)));
         }
-
         Storage storage = new FuelStationStorage(allStations);
         Model model = new Model(storage);
 

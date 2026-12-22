@@ -29,7 +29,7 @@ public class JsonStationParser implements StationParser {
 
         var stations = new ArrayList<FuelStation>();
         var addresses = new HashSet<String>();
-        int id = 1;
+        var seenIds = new HashSet<String>();
 
         for (var element : jsonStations) {
             var station = element.getAsJsonObject();
@@ -38,6 +38,14 @@ public class JsonStationParser implements StationParser {
             }
 
             var properties = station.getAsJsonObject("properties");
+            String osmId = extractOsmId(station, properties);
+            if (osmId.isBlank()) {
+                continue;
+            }
+            String stationId = city.id() + "_" + osmId;
+            if (!seenIds.add(stationId)) {
+                continue;
+            }
             String brand = getValue(properties, "name");
             String district = getValue(properties, "addr:district");
             String street = getValue(properties, "addr:street");
@@ -50,11 +58,15 @@ public class JsonStationParser implements StationParser {
                 brand = "АЗС";
             }
 
-            String addressKey = (street + "_" + house).toLowerCase();
-            if (addresses.contains(addressKey)) {
+            String normalizedDistrict = normalizeDistrict(district);
+            if (normalizedDistrict.isBlank()) {
                 continue;
             }
-            addresses.add(addressKey);
+
+            String addressKey = (normalizedDistrict + "_" + street + "_" + house).toLowerCase();
+            if (!addresses.add(addressKey)) {
+                continue;
+            }
 
             List<FuelType> fuels = new ArrayList<>();
             for (var entry : jsonFuelToEnum.entrySet()) {
@@ -69,19 +81,20 @@ public class JsonStationParser implements StationParser {
                 fuels = List.of(FuelType.AI_92, FuelType.AI_95, FuelType.DT);
             }
 
-            String normalizedDistrict = normalizeDistrict(district);
-            if (normalizedDistrict.isBlank()) {
-                continue;
-            }
             District dist = new District(city, normalizedDistrict);
-
-            String stationId = city.id() + "_" + id;
             FuelStation st = new FuelStation(new Address(dist, street, house), fuels, brand, stationId);
-            id++;
             stations.add(st);
         }
         return stations;
     }
+
+    private String extractOsmId(JsonObject feature, JsonObject properties) {
+        if (feature.has("id") && feature.get("id").isJsonPrimitive()) {
+            return feature.get("id").getAsString().trim();
+        }
+        return getValue(properties, "@id");
+    }
+
     private String normalizeDistrict(String district) {
         if (district == null || district.isBlank()) {
             return "";
