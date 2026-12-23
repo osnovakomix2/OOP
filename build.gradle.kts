@@ -27,7 +27,7 @@ dependencies {
 }
 
 application {
-    mainClass.set("bot.TelegramBotMain")
+    mainClass.set("Main")
 }
 
 tasks.test {
